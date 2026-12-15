@@ -76,43 +76,58 @@ def load_supplier_risk_model():
 # ==============================
 
 def preprocess_features(data: Dict[str, Any]) -> pd.DataFrame:
+    """Convert API request fields into the exact numeric feature matrix
+    used by train_model.py. Keep this mapping in sync with its CATEGORY_MAPS.
     """
-    Convert raw input features into a DataFrame suitable for model prediction.
-    """
-    df = pd.DataFrame([data])
-    # Ensure all required features are present
-    for feature in FEATURES_FOR_DELAY:
-        if feature not in df.columns:
-            df[feature] = None  # handle missing as needed
-    
-    # Fill any missing values (should be handled by frontend)
-    df = df.ffill().bfill()
-    
-    # Encode categorical features using mapping (should match training)
-    # For now, we use simple label encoding based on known categories.
-    # In production, use saved encoders from training.
-    mapping_weather = {'Clear': 0, 'Rainy': 1, 'Storm': 2, 'Foggy': 3, 'Snowy': 4}
-    mapping_traffic = {'Low': 0, 'Medium': 1, 'High': 2}
-    mapping_priority = {'Low': 0, 'Medium': 1, 'High': 2}
-    
-    if 'Weather' in df.columns:
-        df['Weather'] = df['Weather'].map(mapping_weather).fillna(0)
-    if 'Traffic_Level' in df.columns:
-        df['Traffic_Level'] = df['Traffic_Level'].map(mapping_traffic).fillna(1)
-    if 'Delivery_Priority' in df.columns:
-        df['Delivery_Priority'] = df['Delivery_Priority'].map(mapping_priority).fillna(1)
-    
-    # Ensure numeric types
-    numeric_cols = ['Distance_km', 'Fuel_Price', 'Driver_Experience', 'Vehicle_Age', 'Package_Weight', 'Warehouse_Load']
-    # Warehouse_Load is categorical but can be encoded similarly
-    df['Warehouse_Load'] = df['Warehouse_Load'].map(mapping_traffic).fillna(1)
-    
-    # Convert all to float
-    for col in df.columns:
-        df[col] = pd.to_numeric(df[col], errors='coerce').fillna(0)
-    
-    # Return only the required features in correct order
-    return df[FEATURES_FOR_DELAY]
+    # Pydantic may provide Enum instances; normalize them to their values.
+    normalized = {
+        key: (value.value if hasattr(value, "value") else value)
+        for key, value in data.items()
+    }
+
+    # API schema names -> dataset/model feature names.
+    field_mapping = {
+        "distance_km": "Distance_km",
+        "weather": "Weather",
+        "traffic_level": "Traffic_Level",
+        "fuel_price": "Fuel_Price",
+        "driver_experience": "Driver_Experience",
+        "vehicle_age": "Vehicle_Age",
+        "package_weight": "Package_Weight",
+        "warehouse_load": "Warehouse_Load",
+        "delivery_priority": "Delivery_Priority",
+    }
+
+    category_maps = {
+        "Weather": {"Clear": 0, "Rainy": 1, "Storm": 2, "Foggy": 3, "Snowy": 4},
+        "Traffic_Level": {"Low": 0, "Medium": 1, "High": 2},
+        "Warehouse_Load": {"Low": 0, "Medium": 1, "High": 2},
+        "Delivery_Priority": {"Low": 0, "Medium": 1, "High": 2},
+    }
+
+    row = {}
+    for api_name, model_name in field_mapping.items():
+        if api_name not in normalized:
+            raise ValueError(f"Missing prediction input: {api_name}")
+        value = normalized[api_name]
+        if model_name in category_maps:
+            # Accept either the expected category label or an already encoded number.
+            mapping = category_maps[model_name]
+            if isinstance(value, str):
+                if value not in mapping:
+                    raise ValueError(f"Invalid {api_name}: {value}")
+                value = mapping[value]
+        try:
+            row[model_name] = float(value)
+        except (TypeError, ValueError):
+            raise ValueError(f"Invalid numeric value for {api_name}: {value}")
+
+    # Explicitly preserve the training feature order.
+    df = pd.DataFrame([[row[feature] for feature in FEATURES_FOR_DELAY]],
+                      columns=FEATURES_FOR_DELAY, dtype=float)
+    if not np.isfinite(df.to_numpy()).all():
+        raise ValueError("Prediction inputs must be finite numeric values.")
+    return df
 
 # ==============================
 # Delay Prediction
