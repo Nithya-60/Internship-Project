@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Twin - AI Supply Chain Digital Twin</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #0b1120; color: #e2e8f0; display: flex; min-height: 100vh; }
+        .sidebar {
+            width: 260px;
+            background: #111b2c;
+            border-right: 1px solid #1e2a3a;
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            padding: 1.5rem 1rem;
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+        }
+        .sidebar-brand { display: flex; align-items: center; gap: 0.75rem; font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 2rem; padding-left: 0.5rem; }
+        .sidebar-brand i { color: #4facfe; font-size: 1.75rem; }
+        .sidebar-nav { list-style: none; padding: 0; flex: 1; }
+        .sidebar-nav li { margin-bottom: 0.25rem; }
+        .sidebar-nav a { display: flex; align-items: center; gap: 0.75rem; padding: 0.7rem 1rem; border-radius: 12px; color: #94a3b8; text-decoration: none; transition: all 0.15s; }
+        .sidebar-nav a:hover, .sidebar-nav a.active { background: #1e2a3a; color: #fff; }
+        .sidebar-nav a i { width: 1.5rem; text-align: center; font-size: 1.1rem; }
+        .sidebar-nav a.active { background: linear-gradient(135deg, #1e2a3a, #2a3a4a); border-left: 3px solid #4facfe; }
+        .sidebar-footer { border-top: 1px solid #1e2a3a; padding-top: 1rem; margin-top: auto; }
+        .sidebar-footer a { color: #94a3b8; text-decoration: none; display: flex; align-items: center; gap: 0.75rem; padding: 0.5rem 1rem; border-radius: 12px; }
+        .sidebar-footer a:hover { background: #1e2a3a; color: #fff; }
+
+        .main-content { flex: 1; padding: 1.5rem 2rem 2rem 2rem; overflow-y: auto; }
+        .topbar { display: flex; justify-content: space-between; align-items: center; padding-bottom: 1.5rem; border-bottom: 1px solid #1e2a3a; margin-bottom: 1.5rem; }
+        .topbar h1 { font-size: 1.5rem; font-weight: 600; }
+        .topbar-right { display: flex; align-items: center; gap: 1.5rem; }
+        .avatar { width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(135deg, #4facfe, #00f2fe); display: flex; align-items: center; justify-content: center; font-weight: 600; color: #0b1120; }
+
+        .card-bg { background: #13202e; border: 1px solid #1e2a3a; border-radius: 16px; padding: 1.25rem; }
+        .form-control, .form-select {
+            background: #0f172a;
+            border: 1px solid #334155;
+            color: #e2e8f0;
+            border-radius: 12px;
+            padding: 0.5rem 0.75rem;
+        }
+        .form-control:focus, .form-select:focus {
+            background: #0f172a;
+            border-color: #4facfe;
+            box-shadow: 0 0 0 3px rgba(79,172,254,0.15);
+            color: #e2e8f0;
+        }
+        .form-label { color: #cbd5e1; font-weight: 500; font-size: 0.85rem; }
+
+        .btn-simulate {
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            border: none;
+            padding: 0.6rem 1.5rem;
+            border-radius: 12px;
+            font-weight: 600;
+            color: #0b1120;
+            transition: all 0.2s;
+            width: 100%;
+        }
+        .btn-simulate:hover { transform: scale(1.02); box-shadow: 0 8px 25px rgba(79,172,254,0.3); }
+        .btn-simulate:disabled { opacity: 0.6; cursor: not-allowed; }
+
+        .result-kpi { text-align: center; padding: 0.5rem; }
+        .result-kpi .value { font-size: 1.4rem; font-weight: 700; }
+        .result-kpi .label { color: #94a3b8; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px; }
+
+        .rec-list { list-style: none; padding: 0; }
+        .rec-list li { padding: 0.5rem 0; border-bottom: 1px solid #1a2636; font-size: 0.9rem; }
+        .rec-list li:last-child { border-bottom: none; }
+        .rec-list li i { color: #facc15; margin-right: 0.5rem; }
+
+        @media (max-width: 992px) {
+            .sidebar { width: 80px; padding: 1rem 0.5rem; }
+            .sidebar-brand span, .sidebar-nav a span, .sidebar-footer a span { display: none; }
+            .sidebar-nav a { justify-content: center; padding: 0.7rem; }
+            .sidebar-footer a { justify-content: center; }
+            .main-content { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- SIDEBAR -->
+    <nav class="sidebar">
+        <div class="sidebar-brand">
+            <i class="fas fa-cubes"></i>
+            <span>SupplyChain AI</span>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a href="/dashboard"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a></li>
+            <li><a href="/predict"><i class="fas fa-truck"></i><span>Predict Delay</span></a></li>
+            <li><a href="/forecast"><i class="fas fa-chart-line"></i><span>Demand Forecast</span></a></li>
+            <li><a href="/inventory"><i class="fas fa-boxes"></i><span>Inventory</span></a></li>
+            <li><a href="/suppliers"><i class="fas fa-handshake"></i><span>Suppliers</span></a></li>
+            <li><a href="/digital_twin" class="active"><i class="fas fa-microchip"></i><span>Digital Twin</span></a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <a href="#"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+        <div class="topbar">
+            <h1><i class="fas fa-microchip me-2" style="color:#4facfe;"></i> Digital Twin Simulator</h1>
+            <div class="topbar-right">
+                <span class="badge-notif" style="background:#1e2a3a; padding:0.5rem 0.75rem; border-radius:30px; color:#94a3b8; font-size:0.85rem;"><i class="fas fa-calendar-alt" style="color:#4facfe;"></i> {{ now.strftime('%b %d, %Y') if now else 'Today' }}</span>
+                <div class="avatar">JD</div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Controls -->
+            <div class="col-lg-5">
+                <div class="card-bg">
+                    <h5><i class="fas fa-sliders-h me-2" style="color:#4facfe;"></i> Simulation Parameters</h5>
+                    <form id="simulationForm">
+                        <div class="mb-3">
+                            <label class="form-label">Demand Multiplier</label>
+                            <input type="range" class="form-control" id="demandMultiplier" min="0.5" max="2.0" step="0.1" value="1.0" style="padding:0; background:transparent; accent-color:#4facfe;" />
+                            <span class="badge bg-secondary" id="demandDisplay">1.00</span>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Fuel Price Multiplier</label>
+                            <input type="range" class="form-control" id="fuelMultiplier" min="0.5" max="2.0" step="0.1" value="1.0" style="padding:0; background:transparent; accent-color:#4facfe;" />
+                            <span class="badge bg-secondary" id="fuelDisplay">1.00</span>
+                        </div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Traffic Level</label>
+                                <select class="form-select" id="trafficLevel">
+                                    <option value="Low">Low</option>
+                                    <option value="Medium" selected>Medium</option>
+                                    <option value="High">High</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Weather</label>
+                                <select class="form-select" id="weatherCondition">
+                                    <option value="Clear">Clear</option>
+                                    <option value="Rainy">Rainy</option>
+                                    <option value="Storm">Storm</option>
+                                    <option value="Foggy">Foggy</option>
+                                    <option value="Snowy">Snowy</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="row g-3 mt-1">
+                            <div class="col-md-6">
+                                <label class="form-label">Warehouse Load Multiplier</label>
+                                <input type="range" class="form-control" id="warehouseMultiplier" min="0.5" max="2.0" step="0.1" value="1.0" style="padding:0; background:transparent; accent-color:#4facfe;" />
+                                <span class="badge bg-secondary" id="warehouseDisplay">1.00</span>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Supplier Delay Multiplier</label>
+                                <input type="range" class="form-control" id="supplierMultiplier" min="0.5" max="2.0" step="0.1" value="1.0" style="padding:0; background:transparent; accent-color:#4facfe;" />
+                                <span class="badge bg-secondary" id="supplierDisplay">1.00</span>
+                            </div>
+                        </div>
+                        <div class="mb-3 mt-2">
+                            <label class="form-label">Vehicle Availability</label>
+                            <input type="range" class="form-control" id="vehicleAvailability" min="0.5" max="1.0" step="0.05" value="1.0" style="padding:0; background:transparent; accent-color:#4facfe;" />
+                            <span class="badge bg-secondary" id="vehicleDisplay">1.00</span>
+                        </div>
+                        <button type="submit" class="btn btn-simulate" id="simulateBtn">
+                            <i class="fas fa-play me-2"></i> Run Simulation
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Results -->
+            <div class="col-lg-7">
+                <div class="card-bg">
+                    <h5><i class="fas fa-chart-simple me-2" style="color:#00f2fe;"></i> Simulation Results</h5>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-3 result-kpi">
+                            <div class="label">Revenue</div>
+                            <div class="value" id="simRevenue">$0</div>
+                        </div>
+                        <div class="col-6 col-md-3 result-kpi">
+                            <div class="label">Profit</div>
+                            <div class="value" id="simProfit">$0</div>
+                        </div>
+                        <div class="col-6 col-md-3 result-kpi">
+                            <div class="label">Inventory Turnover</div>
+                            <div class="value" id="simTurnover">0.0</div>
+                        </div>
+                        <div class="col-6 col-md-3 result-kpi">
+                            <div class="label">Delay %</div>
+                            <div class="value" id="simDelay">0%</div>
+                        </div>
+                    </div>
+                    <hr style="border-color:#1e2a3a;" />
+                    <h6><i class="fas fa-lightbulb me-2" style="color:#facc15;"></i> Recommendations</h6>
+                    <ul class="rec-list" id="recommendationList">
+                        <li><i class="fas fa-info-circle"></i> Run simulation to see recommendations.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Display range values
+        document.getElementById('demandMultiplier').addEventListener('input', function() {
+            document.getElementById('demandDisplay').textContent = parseFloat(this.value).toFixed(2);
+        });
+        document.getElementById('fuelMultiplier').addEventListener('input', function() {
+            document.getElementById('fuelDisplay').textContent = parseFloat(this.value).toFixed(2);
+        });
+        document.getElementById('warehouseMultiplier').addEventListener('input', function() {
+            document.getElementById('warehouseDisplay').textContent = parseFloat(this.value).toFixed(2);
+        });
+        document.getElementById('supplierMultiplier').addEventListener('input', function() {
+            document.getElementById('supplierDisplay').textContent = parseFloat(this.value).toFixed(2);
+        });
+        document.getElementById('vehicleAvailability').addEventListener('input', function() {
+            document.getElementById('vehicleDisplay').textContent = parseFloat(this.value).toFixed(2);
+        });
+
+        async function runSimulation() {
+            const btn = document.getElementById('simulateBtn');
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i> Simulating...';
+
+            const payload = {
+                demand_multiplier: parseFloat(document.getElementById('demandMultiplier').value),
+                fuel_price_multiplier: parseFloat(document.getElementById('fuelMultiplier').value),
+                traffic_level: document.getElementById('trafficLevel').value,
+                weather: document.getElementById('weatherCondition').value,
+                warehouse_load_multiplier: parseFloat(document.getElementById('warehouseMultiplier').value),
+                supplier_delay_multiplier: parseFloat(document.getElementById('supplierMultiplier').value),
+                vehicle_availability: parseFloat(document.getElementById('vehicleAvailability').value)
+            };
+
+            try {
+                const res = await fetch('/api/digital_twin', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const data = await res.json();
+
+                // Update KPIs
+                document.getElementById('simRevenue').innerText = '$' + (data.revenue || 0).toLocaleString(undefined, {maximumFractionDigits:0});
+                document.getElementById('simProfit').innerText = '$' + (data.profit || 0).toLocaleString(undefined, {maximumFractionDigits:0});
+                document.getElementById('simTurnover').innerText = (data.inventory_turnover || 0).toFixed(2);
+                document.getElementById('simDelay').innerText = (data.delay_percentage || 0).toFixed(1) + '%';
+
+                // Render recommendations
+                const list = document.getElementById('recommendationList');
+                list.innerHTML = '';
+                if (data.recommendations && data.recommendations.length > 0) {
+                    data.recommendations.forEach(rec => {
+                        const li = document.createElement('li');
+                        li.innerHTML = `<i class="fas fa-arrow-right"></i> ${rec}`;
+                        list.appendChild(li);
+                    });
+                } else {
+                    list.innerHTML = '<li><i class="fas fa-info-circle"></i> No specific recommendations.</li>';
+                }
+
+            } catch (err) {
+                alert('Error: ' + err.message);
+                console.error(err);
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fas fa-play me-2"></i> Run Simulation';
+            }
+        }
+
+        document.getElementById('simulationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            runSimulation();
+        });
+
+        // Auto-run on load with default values
+        document.addEventListener('DOMContentLoaded', function() {
+            runSimulation();
+        });
+    </script>
+</body>
+</html>

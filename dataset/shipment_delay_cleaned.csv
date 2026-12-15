@@ -1,0 +1,1001 @@
+Shipment_ID,Order_Date,Dispatch_Date,Delivery_Date,Origin_City,Destination_City,Distance_km,Vehicle_Type,Carrier,Weather,Traffic_Level,Fuel_Price,Driver_Experience,Vehicle_Age,Package_Weight,Warehouse_Load,Delivery_Priority,Expected_Delivery_Hours,Delivery_Time_Hours,Delay_Hours,Delay_Status
+SHP0001,2025-03-24,2025-03-24,2025-03-25,Mumbai,Chennai,1667,Truck,FedEx,Rainy,Low,97.2,4.0,4,11.3,Medium,Low,46,46,0,No
+SHP0002,2025-05-25,2025-05-25,2025-05-25,Chennai,Mumbai,964,Truck,Ecom Express,Clear,Medium,106.89,19.0,5,50.6,High,Low,15,15,0,No
+SHP0003,2025-05-27,2025-05-28,2025-05-30,Pune,Bengaluru,2344,Bike,DHL,Rainy,Low,100.42,19.0,10,25.1,High,High,49,49,0,No
+SHP0004,2025-04-20,2025-04-21,2025-04-22,Mumbai,Bengaluru,1957,Bike,Delhivery,Clear,Medium,99.55,8.0,15,41.5,Medium,Medium,31,31,0,No
+SHP0005,2025-06-05,2025-06-05,2025-06-06,Kochi,Chennai,533,Bike,DHL,Clear,Low,104.82,5.0,10,94.8,Medium,Medium,33,33,0,No
+SHP0006,2025-06-27,2025-06-28,2025-06-28,Bengaluru,Chennai,2484,Bike,Delhivery,Clear,Medium,102.24,3.0,11,98.7,Medium,High,16,16,0,No
+SHP0007,2025-04-09,2025-04-11,2025-04-11,Chennai,Mumbai,1471,Van,Blue Dart,Clear,Medium,104.24,20.0,7,47.2,Medium,Low,22,22,0,No
+SHP0008,2025-02-12,2025-02-13,2025-02-15,Kochi,Pune,1695,Bike,FedEx,Clear,High,109.07,14.0,3,10.4,Low,Low,64,64,0,No
+SHP0009,2025-06-18,2025-06-18,2025-06-19,Pune,Pune,99,Truck,Ecom Express,Clear,Medium,108.9,10.0,11,81.3,Low,Medium,28,28,0,No
+SHP0010,2025-06-24,2025-06-26,2025-06-27,Bengaluru,Mumbai,1657,Van,Blue Dart,Clear,Low,90.42,13.0,10,6.8,High,High,42,42,0,No
+SHP0011,2025-02-08,2025-02-10,2025-02-10,Hyderabad,Delhi,465,Van,Ecom Express,Foggy,Medium,96.01,7.0,2,14.3,High,Medium,16,16,0,No
+SHP0012,2025-05-03,2025-05-04,2025-05-05,Hyderabad,Chennai,1327,Truck,Ecom Express,Clear,Low,95.96,9.0,12,65.4,Low,High,33,33,0,No
+SHP0013,2025-03-18,2025-03-20,2025-03-21,Mumbai,Pune,422,Bike,Blue Dart,Rainy,Low,101.49,6.0,13,118.2,Low,Low,35,35,0,No
+SHP0014,2025-04-13,2025-04-15,2025-04-17,Coimbatore,Delhi,978,Truck,Ecom Express,Clear,Medium,109.04,1.0,8,97.1,High,Medium,58,58,0,No
+SHP0015,2025-04-04,2025-04-04,2025-04-05,Chennai,Coimbatore,953,Bike,Delhivery,Clear,Medium,105.59,7.0,2,100.2,Low,Medium,33,33,0,No
+SHP0016,2025-02-21,2025-02-22,2025-02-22,Bengaluru,Hyderabad,781,Truck,Blue Dart,Clear,Medium,88.61,13.0,10,108.6,High,Low,17,17,0,No
+SHP0017,2025-06-06,2025-06-08,2025-06-09,Chennai,Bengaluru,1992,Bike,Blue Dart,Rainy,Low,97.54,18.0,14,23.8,Low,Low,47,47,0,No
+SHP0018,2025-03-06,2025-03-06,2025-03-07,Hyderabad,Chennai,1249,Bike,Delhivery,Clear,Medium,107.75,9.0,11,70.2,High,Medium,32,32,0,No
+SHP0019,2025-05-09,2025-05-09,2025-05-11,Chennai,Hyderabad,2228,Truck,Blue Dart,Clear,Medium,98.42,15.0,12,14.9,Low,Medium,67,67,0,No
+SHP0020,2025-06-24,2025-06-26,2025-06-26,Mumbai,Delhi,2223,Truck,DHL,Clear,Medium,99.17,18.0,9,3.8,High,Medium,18,18,0,No
+SHP0021,2025-03-25,2025-03-27,2025-03-28,Coimbatore,Mumbai,2120,Bike,Ecom Express,Clear,Low,107.28,15.0,15,31.5,High,Low,29,29,0,No
+SHP0022,2025-04-25,2025-04-25,2025-04-25,Mumbai,Delhi,1756,Truck,Blue Dart,Clear,Low,108.67,8.0,11,79.4,Low,Medium,16,16,0,No
+SHP0023,2025-02-05,2025-02-06,2025-02-08,Mumbai,Hyderabad,949,Bike,FedEx,Rainy,Low,109.87,16.0,7,41.0,Low,Medium,68,68,0,No
+SHP0024,2025-03-23,2025-03-23,2025-03-24,Delhi,Bengaluru,1548,Truck,Blue Dart,Clear,Medium,109.38,1.0,2,10.5,High,Low,40,40,0,No
+SHP0025,2025-02-16,2025-02-17,2025-02-19,Coimbatore,Pune,580,Truck,Delhivery,Rainy,Medium,89.27,9.0,12,22.4,Low,Medium,55,55,0,No
+SHP0026,2025-01-05,2025-01-07,2025-01-09,Bengaluru,Coimbatore,412,Truck,Delhivery,Rainy,Low,109.87,8.0,7,111.2,Medium,High,66,66,0,No
+SHP0027,2025-02-03,2025-02-03,2025-02-04,Delhi,Delhi,2208,Bike,Blue Dart,Rainy,High,94.38,9.0,9,80.8,Medium,Medium,22,26,4,Yes
+SHP0028,2025-01-05,2025-01-06,2025-01-07,Mumbai,Coimbatore,201,Truck,FedEx,Clear,Medium,102.44,7.0,9,100.2,Medium,High,47,47,0,No
+SHP0029,2025-03-20,2025-03-22,2025-03-24,Chennai,Hyderabad,931,Truck,DHL,Storm,Low,101.76,5.0,15,31.0,Low,Low,65,65,0,No
+SHP0030,2025-01-22,2025-01-24,2025-01-25,Chennai,Coimbatore,1610,Truck,Blue Dart,Foggy,Medium,93.92,20.0,1,32.0,Medium,High,30,30,0,No
+SHP0031,2025-03-24,2025-03-24,2025-03-25,Bengaluru,Coimbatore,191,Van,Ecom Express,Storm,Low,102.43,6.0,4,60.8,Low,Low,34,34,0,No
+SHP0032,2025-03-09,2025-03-09,2025-03-09,Mumbai,Bengaluru,639,Bike,Ecom Express,Clear,Low,106.77,10.0,3,79.1,High,High,13,13,0,No
+SHP0033,2025-04-10,2025-04-11,2025-04-13,Kochi,Hyderabad,2074,Bike,Ecom Express,Clear,Medium,100.51,5.0,14,96.7,High,High,53,53,0,No
+SHP0034,2025-06-24,2025-06-26,2025-06-28,Kochi,Coimbatore,991,Bike,DHL,Clear,Low,101.81,12.0,11,64.0,Low,Medium,52,52,0,No
+SHP0035,2025-03-09,2025-03-09,2025-03-11,Bengaluru,Coimbatore,1921,Van,DHL,Rainy,Medium,106.61,18.0,4,87.7,Low,Low,44,44,0,No
+SHP0036,2025-06-16,2025-06-17,2025-06-19,Mumbai,Bengaluru,2073,Bike,Blue Dart,Rainy,Low,95.3,10.0,11,89.3,Medium,High,70,70,0,No
+SHP0037,2025-05-26,2025-05-26,2025-05-28,Coimbatore,Delhi,101,Bike,Ecom Express,Clear,Medium,94.28,4.0,8,56.2,Low,High,55,55,0,No
+SHP0038,2025-02-21,2025-02-22,2025-02-23,Coimbatore,Delhi,401,Van,Blue Dart,Foggy,Low,108.16,3.0,15,25.7,High,Low,41,41,0,No
+SHP0039,2025-02-06,2025-02-08,2025-02-10,Bengaluru,Pune,2196,Truck,FedEx,Clear,Low,107.75,17.0,8,47.6,Low,Low,50,50,0,No
+SHP0040,2025-05-06,2025-05-08,2025-05-09,Bengaluru,Pune,1896,Truck,Delhivery,Clear,Medium,104.52,12.0,14,48.1,Low,High,38,38,0,No
+SHP0041,2025-01-04,2025-01-06,2025-01-07,Kochi,Delhi,1237,Truck,Delhivery,Clear,Low,90.24,19.0,14,79.6,High,Low,36,36,0,No
+SHP0042,2025-03-05,2025-03-06,2025-03-07,Kochi,Mumbai,1836,Bike,DHL,Clear,Low,89.09,14.0,12,49.6,High,Low,35,35,0,No
+SHP0043,2025-06-14,2025-06-15,2025-06-15,Delhi,Delhi,2038,Bike,Delhivery,Clear,High,96.94,6.0,4,36.4,High,High,20,20,0,No
+SHP0044,2025-04-11,2025-04-11,2025-04-12,Coimbatore,Pune,735,Van,FedEx,Clear,Low,91.07,16.0,4,29.7,High,Medium,44,44,0,No
+SHP0045,2025-05-23,2025-05-23,2025-05-25,Kochi,Kochi,1357,Van,Ecom Express,Clear,Low,92.62,7.0,5,40.9,Low,Medium,48,48,0,No
+SHP0046,2025-03-13,2025-03-15,2025-03-17,Mumbai,Kochi,1525,Van,FedEx,Clear,Medium,97.5,11.0,5,101.9,Low,Low,52,52,0,No
+SHP0047,2025-01-09,2025-01-10,2025-01-11,Coimbatore,Coimbatore,1988,Truck,DHL,Storm,Medium,92.92,13.0,3,62.9,High,Low,16,16,0,No
+SHP0048,2025-06-29,2025-07-01,2025-07-01,Chennai,Delhi,1923,Truck,Delhivery,Clear,Medium,99.62,5.0,7,84.0,Low,Low,12,12,0,No
+SHP0049,2025-01-19,2025-01-20,2025-01-21,Delhi,Coimbatore,2198,Van,Delhivery,Foggy,Low,102.18,8.0,15,29.5,High,Low,28,28,0,No
+SHP0050,2025-05-21,2025-05-21,2025-05-22,Mumbai,Coimbatore,169,Bike,FedEx,Storm,Medium,89.78,2.0,4,80.2,Medium,Low,31,31,0,No
+SHP0051,2025-05-07,2025-05-07,2025-05-08,Bengaluru,Mumbai,1434,Van,Blue Dart,Rainy,Low,94.86,7.0,14,23.7,Medium,Low,37,42,5,Yes
+SHP0052,2025-03-09,2025-03-10,2025-03-10,Chennai,Hyderabad,496,Van,DHL,Clear,Medium,92.68,8.0,10,17.5,Low,High,23,23,0,No
+SHP0053,2025-01-16,2025-01-16,2025-01-17,Pune,Mumbai,1661,Truck,Ecom Express,Clear,Medium,104.42,4.0,1,37.8,High,Medium,32,32,0,No
+SHP0054,2025-04-06,2025-04-07,2025-04-08,Bengaluru,Mumbai,1862,Van,Delhivery,Clear,Low,104.91,3.0,5,98.7,High,Low,29,29,0,No
+SHP0055,2025-01-13,2025-01-15,2025-01-16,Coimbatore,Chennai,1989,Bike,FedEx,Clear,Medium,93.46,7.0,11,92.1,Low,Medium,40,40,0,No
+SHP0056,2025-01-09,2025-01-10,2025-01-11,Pune,Pune,306,Van,Delhivery,Rainy,Low,109.07,3.0,10,5.7,High,High,24,24,0,No
+SHP0057,2025-06-26,2025-06-27,2025-06-29,Bengaluru,Coimbatore,1178,Bike,FedEx,Clear,Medium,108.99,3.0,7,94.9,Medium,Medium,50,50,0,No
+SHP0058,2025-02-03,2025-02-04,2025-02-05,Pune,Pune,799,Van,Delhivery,Clear,High,99.22,5.0,10,9.9,Low,Medium,31,31,0,No
+SHP0059,2025-02-10,2025-02-10,2025-02-11,Kochi,Bengaluru,1720,Truck,Delhivery,Clear,Low,101.74,18.0,4,12.0,Medium,High,47,47,0,No
+SHP0060,2025-04-25,2025-04-25,2025-04-27,Bengaluru,Delhi,1009,Van,Delhivery,Clear,Medium,100.47,8.0,6,30.9,Medium,Low,69,69,0,No
+SHP0061,2025-04-23,2025-04-23,2025-04-25,Bengaluru,Kochi,810,Van,Blue Dart,Clear,Low,99.16,19.0,4,78.1,Low,High,68,68,0,No
+SHP0062,2025-04-29,2025-04-29,2025-04-30,Chennai,Delhi,469,Truck,DHL,Clear,High,89.11,15.0,10,116.8,High,Low,26,26,0,No
+SHP0063,2025-01-20,2025-01-21,2025-01-22,Pune,Mumbai,2149,Truck,Delhivery,Foggy,Low,99.22,1.0,1,24.9,Medium,Low,28,30,2,Yes
+SHP0064,2025-06-03,2025-06-05,2025-06-06,Delhi,Bengaluru,883,Truck,DHL,Rainy,Medium,105.5,12.0,9,58.3,Medium,Low,38,38,0,No
+SHP0065,2025-04-12,2025-04-14,2025-04-16,Delhi,Kochi,2303,Van,Delhivery,Clear,Medium,97.19,6.0,1,37.8,High,Medium,53,53,0,No
+SHP0066,2025-04-17,2025-04-18,2025-04-19,Chennai,Kochi,124,Truck,FedEx,Foggy,High,90.5,7.0,2,49.0,Medium,Medium,35,35,0,No
+SHP0067,2025-02-11,2025-02-11,2025-02-13,Pune,Hyderabad,110,Truck,Delhivery,Clear,Low,94.23,13.0,9,21.0,Low,Low,63,63,0,No
+SHP0068,2025-04-09,2025-04-10,2025-04-10,Kochi,Bengaluru,858,Bike,Ecom Express,Clear,Medium,103.14,16.0,15,19.7,Low,High,14,14,0,No
+SHP0069,2025-04-14,2025-04-16,2025-04-17,Kochi,Pune,853,Truck,Blue Dart,Rainy,Low,93.44,2.0,12,98.0,Low,Low,25,25,0,No
+SHP0070,2025-05-24,2025-05-26,2025-05-27,Delhi,Kochi,206,Van,Ecom Express,Rainy,Low,93.48,20.0,7,79.2,Medium,High,36,36,0,No
+SHP0071,2025-04-23,2025-04-23,2025-04-24,Coimbatore,Hyderabad,145,Van,FedEx,Clear,High,90.36,8.0,3,43.3,Medium,Low,41,41,0,No
+SHP0072,2025-04-24,2025-04-26,2025-04-26,Bengaluru,Chennai,2139,Bike,FedEx,Rainy,Low,102.36,11.0,13,16.8,Low,High,20,20,0,No
+SHP0073,2025-06-27,2025-06-27,2025-06-28,Mumbai,Bengaluru,843,Van,Ecom Express,Clear,High,104.64,6.0,3,39.2,High,Medium,30,30,0,No
+SHP0074,2025-04-27,2025-04-27,2025-04-28,Mumbai,Pune,1091,Van,DHL,Clear,High,92.38,19.0,7,19.8,Medium,High,25,25,0,No
+SHP0075,2025-03-25,2025-03-26,2025-03-28,Pune,Coimbatore,741,Bike,Ecom Express,Rainy,Low,100.76,17.0,15,107.6,Medium,High,61,61,0,No
+SHP0076,2025-06-11,2025-06-12,2025-06-14,Coimbatore,Mumbai,1571,Truck,Ecom Express,Clear,High,104.36,5.0,1,35.9,High,Medium,48,48,0,No
+SHP0077,2025-03-21,2025-03-23,2025-03-25,Chennai,Mumbai,2449,Truck,Delhivery,Foggy,High,101.55,1.0,7,50.4,Medium,Low,58,70,12,Yes
+SHP0078,2025-02-03,2025-02-04,2025-02-04,Delhi,Bengaluru,980,Bike,Delhivery,Clear,Low,99.75,1.0,7,70.2,High,Low,15,15,0,No
+SHP0079,2025-02-22,2025-02-23,2025-02-25,Coimbatore,Bengaluru,1995,Truck,Blue Dart,Clear,Low,107.17,8.0,13,32.7,Medium,Low,63,63,0,No
+SHP0080,2025-01-15,2025-01-17,2025-01-19,Coimbatore,Mumbai,2353,Truck,DHL,Foggy,Medium,88.97,15.0,9,3.5,Low,Low,49,49,0,No
+SHP0081,2025-02-10,2025-02-10,2025-02-13,Mumbai,Kochi,479,Bike,Blue Dart,Clear,Medium,99.22,7.0,2,36.4,Low,High,72,72,0,No
+SHP0082,2025-05-03,2025-05-05,2025-05-07,Coimbatore,Hyderabad,2255,Truck,DHL,Clear,Medium,93.75,15.0,11,5.1,Medium,High,59,59,0,No
+SHP0083,2025-06-27,2025-06-28,2025-06-29,Delhi,Mumbai,265,Truck,Ecom Express,Clear,Medium,88.34,17.0,5,108.6,High,Low,39,39,0,No
+SHP0084,2025-02-10,2025-02-12,2025-02-14,Coimbatore,Coimbatore,1388,Bike,DHL,Clear,Low,106.87,8.0,7,114.7,Low,High,50,50,0,No
+SHP0085,2025-03-20,2025-03-20,2025-03-22,Chennai,Bengaluru,1653,Truck,Ecom Express,Clear,Low,99.22,6.0,6,117.3,High,Low,70,70,0,No
+SHP0086,2025-01-08,2025-01-08,2025-01-10,Pune,Mumbai,616,Bike,DHL,Rainy,Medium,107.35,3.0,13,109.8,Medium,Low,56,56,0,No
+SHP0087,2025-03-05,2025-03-05,2025-03-07,Delhi,Coimbatore,882,Truck,Blue Dart,Clear,Low,90.15,3.0,13,77.7,Medium,Medium,66,66,0,No
+SHP0088,2025-03-28,2025-03-29,2025-03-30,Pune,Pune,1119,Bike,Ecom Express,Clear,Low,98.47,2.0,5,74.4,Low,Medium,30,30,0,No
+SHP0089,2025-01-08,2025-01-09,2025-01-11,Bengaluru,Delhi,2174,Truck,FedEx,Rainy,Low,88.03,2.0,4,35.0,Low,Low,57,57,0,No
+SHP0090,2025-03-31,2025-04-01,2025-04-01,Delhi,Hyderabad,441,Van,Blue Dart,Clear,Medium,108.64,16.0,4,60.0,Low,High,23,23,0,No
+SHP0091,2025-01-21,2025-01-22,2025-01-23,Kochi,Bengaluru,2348,Van,DHL,Rainy,Medium,96.18,4.0,5,32.0,High,High,34,41,7,Yes
+SHP0092,2025-02-13,2025-02-14,2025-02-16,Pune,Pune,1006,Bike,Blue Dart,Foggy,Low,107.1,20.0,8,79.6,High,Medium,50,50,0,No
+SHP0093,2025-02-13,2025-02-14,2025-02-15,Mumbai,Mumbai,1847,Van,Delhivery,Rainy,Low,104.6,5.0,14,101.3,Low,High,26,26,0,No
+SHP0094,2025-02-09,2025-02-09,2025-02-10,Delhi,Bengaluru,1387,Truck,DHL,Clear,Low,92.3,11.0,3,118.1,Medium,High,27,27,0,No
+SHP0095,2025-03-18,2025-03-19,2025-03-19,Kochi,Coimbatore,1171,Truck,DHL,Clear,Medium,96.78,9.0,13,52.7,Low,High,18,18,0,No
+SHP0096,2025-06-11,2025-06-12,2025-06-14,Kochi,Kochi,1947,Truck,Ecom Express,Clear,Low,106.75,13.0,11,22.2,Low,Medium,59,59,0,No
+SHP0097,2025-04-21,2025-04-22,2025-04-23,Hyderabad,Delhi,1114,Van,FedEx,Clear,Low,98.01,8.0,10,103.1,High,High,38,38,0,No
+SHP0098,2025-06-19,2025-06-19,2025-06-21,Mumbai,Hyderabad,1393,Bike,Blue Dart,Rainy,Low,99.42,4.0,2,101.7,Medium,High,43,43,0,No
+SHP0099,2025-02-22,2025-02-24,2025-02-26,Kochi,Coimbatore,1998,Truck,Blue Dart,Clear,Medium,96.63,12.0,13,112.0,High,High,65,65,0,No
+SHP0100,2025-04-02,2025-04-04,2025-04-04,Kochi,Pune,281,Bike,Delhivery,Clear,Low,90.4,1.0,5,89.1,High,Low,15,15,0,No
+SHP0101,2025-04-11,2025-04-12,2025-04-12,Mumbai,Hyderabad,918,Van,FedEx,Clear,High,98.3,7.0,5,91.3,High,Low,16,16,0,No
+SHP0102,2025-05-01,2025-05-02,2025-05-03,Coimbatore,Chennai,993,Bike,Delhivery,Clear,Low,95.88,14.0,11,36.6,Medium,Medium,28,28,0,No
+SHP0103,2025-04-20,2025-04-22,2025-04-24,Chennai,Bengaluru,399,Bike,Delhivery,Rainy,Low,105.25,10.0,3,63.9,Medium,High,71,71,0,No
+SHP0104,2025-05-30,2025-05-30,2025-05-31,Hyderabad,Mumbai,97,Truck,FedEx,Clear,Low,95.62,11.0,3,25.4,Medium,High,30,30,0,No
+SHP0105,2025-02-12,2025-02-14,2025-02-16,Mumbai,Bengaluru,420,Bike,FedEx,Rainy,High,102.77,10.0,2,66.8,Medium,Medium,62,62,0,No
+SHP0106,2025-03-01,2025-03-01,2025-03-02,Mumbai,Coimbatore,1988,Truck,Ecom Express,Clear,Low,99.22,5.0,12,1.3,Medium,Medium,41,41,0,No
+SHP0107,2025-06-28,2025-06-30,2025-07-01,Bengaluru,Hyderabad,2088,Bike,Delhivery,Rainy,Medium,101.99,14.0,1,3.0,Low,High,35,35,0,No
+SHP0108,2025-03-26,2025-03-26,2025-03-27,Hyderabad,Pune,2141,Truck,Delhivery,Clear,Medium,95.51,2.0,13,63.3,Low,Medium,21,28,7,Yes
+SHP0109,2025-04-22,2025-04-23,2025-04-24,Coimbatore,Kochi,1780,Van,Ecom Express,Clear,Low,109.65,10.0,14,61.0,Low,High,30,30,0,No
+SHP0110,2025-05-07,2025-05-07,2025-05-07,Bengaluru,Chennai,1405,Van,Ecom Express,Clear,Medium,107.48,19.0,9,69.1,Medium,Medium,20,20,0,No
+SHP0111,2025-01-28,2025-01-28,2025-01-30,Kochi,Hyderabad,240,Bike,Ecom Express,Clear,High,107.28,2.0,2,25.9,High,High,50,50,0,No
+SHP0112,2025-04-28,2025-04-30,2025-04-30,Chennai,Pune,762,Truck,Delhivery,Clear,Low,100.37,11.0,5,103.6,Low,Medium,14,14,0,No
+SHP0113,2025-01-09,2025-01-10,2025-01-12,Chennai,Bengaluru,133,Van,Ecom Express,Clear,Medium,103.31,2.0,7,53.9,Low,High,71,71,0,No
+SHP0114,2025-04-10,2025-04-12,2025-04-13,Bengaluru,Bengaluru,2474,Bike,FedEx,Storm,Medium,92.67,16.0,3,75.4,Medium,Low,21,28,7,Yes
+SHP0115,2025-01-03,2025-01-05,2025-01-06,Coimbatore,Chennai,548,Van,Ecom Express,Storm,High,99.22,4.0,12,89.4,Low,Medium,25,28,3,Yes
+SHP0116,2025-06-27,2025-06-27,2025-06-28,Delhi,Chennai,395,Bike,DHL,Clear,Medium,88.25,15.0,1,106.1,High,High,43,43,0,No
+SHP0117,2025-01-21,2025-01-22,2025-01-24,Pune,Pune,1324,Bike,FedEx,Clear,Medium,98.34,16.0,3,17.8,Low,Medium,67,67,0,No
+SHP0118,2025-06-15,2025-06-15,2025-06-16,Pune,Delhi,1761,Van,DHL,Clear,Medium,101.68,9.0,11,84.5,High,Medium,40,40,0,No
+SHP0119,2025-06-05,2025-06-07,2025-06-08,Mumbai,Kochi,113,Van,FedEx,Rainy,Medium,101.24,19.0,15,28.5,Medium,Medium,31,31,0,No
+SHP0120,2025-06-26,2025-06-26,2025-06-28,Hyderabad,Hyderabad,1366,Van,Ecom Express,Clear,Low,103.06,2.0,15,60.2,High,Low,49,49,0,No
+SHP0121,2025-05-19,2025-05-21,2025-05-23,Chennai,Kochi,2035,Van,Blue Dart,Rainy,Low,108.37,8.0,10,90.3,Medium,Medium,60,60,0,No
+SHP0122,2025-05-19,2025-05-19,2025-05-20,Pune,Coimbatore,2246,Bike,Ecom Express,Rainy,Medium,92.44,13.0,4,23.5,Low,High,26,26,0,No
+SHP0123,2025-03-16,2025-03-17,2025-03-18,Coimbatore,Pune,2416,Truck,Delhivery,Clear,Low,101.92,5.0,13,10.3,Medium,High,45,45,0,No
+SHP0124,2025-01-08,2025-01-09,2025-01-09,Coimbatore,Mumbai,1199,Van,Delhivery,Clear,Low,97.37,7.0,8,92.2,High,Low,14,14,0,No
+SHP0125,2025-03-07,2025-03-07,2025-03-07,Pune,Coimbatore,1437,Van,DHL,Clear,Low,106.99,1.0,11,48.0,Low,High,17,17,0,No
+SHP0126,2025-01-24,2025-01-25,2025-01-27,Coimbatore,Hyderabad,1355,Van,Blue Dart,Clear,Medium,109.82,17.0,4,21.1,Medium,Medium,70,70,0,No
+SHP0127,2025-01-16,2025-01-18,2025-01-20,Coimbatore,Chennai,163,Truck,Blue Dart,Rainy,Low,99.22,17.0,1,112.8,High,High,62,62,0,No
+SHP0128,2025-03-18,2025-03-20,2025-03-21,Kochi,Bengaluru,2472,Van,FedEx,Clear,Medium,96.35,11.0,8,29.0,Low,High,42,42,0,No
+SHP0129,2025-01-04,2025-01-05,2025-01-07,Pune,Hyderabad,849,Van,DHL,Rainy,Low,108.37,8.0,7,101.1,High,Low,65,65,0,No
+SHP0130,2025-04-26,2025-04-27,2025-04-29,Mumbai,Chennai,1371,Truck,FedEx,Rainy,Medium,100.17,12.0,3,53.0,Low,Medium,52,52,0,No
+SHP0131,2025-04-18,2025-04-19,2025-04-21,Hyderabad,Delhi,1060,Van,DHL,Clear,Low,95.0,10.0,15,58.2,Low,High,65,65,0,No
+SHP0132,2025-01-15,2025-01-17,2025-01-17,Pune,Kochi,914,Van,Blue Dart,Clear,Medium,108.35,9.0,2,47.1,Medium,Low,19,19,0,No
+SHP0133,2025-01-15,2025-01-17,2025-01-18,Hyderabad,Coimbatore,1252,Truck,Ecom Express,Clear,Medium,94.3,17.0,6,52.5,Medium,Low,40,40,0,No
+SHP0134,2025-03-12,2025-03-14,2025-03-16,Mumbai,Bengaluru,790,Truck,Ecom Express,Clear,Low,104.08,8.0,13,33.2,Low,Low,61,61,0,No
+SHP0135,2025-06-06,2025-06-08,2025-06-08,Chennai,Pune,837,Van,Delhivery,Clear,Low,106.52,17.0,14,113.5,Low,Low,16,16,0,No
+SHP0136,2025-04-15,2025-04-16,2025-04-16,Pune,Chennai,595,Truck,Delhivery,Foggy,Low,100.65,19.0,14,1.1,High,Medium,23,23,0,No
+SHP0137,2025-05-13,2025-05-13,2025-05-15,Kochi,Chennai,544,Van,DHL,Clear,Low,108.99,11.0,8,53.8,Low,High,65,65,0,No
+SHP0138,2025-05-18,2025-05-18,2025-05-20,Delhi,Delhi,134,Bike,DHL,Clear,Low,88.43,6.0,15,84.0,Low,Medium,51,51,0,No
+SHP0139,2025-01-05,2025-01-07,2025-01-08,Hyderabad,Chennai,2411,Van,DHL,Clear,Low,98.23,4.0,10,60.3,Medium,Low,40,40,0,No
+SHP0140,2025-02-01,2025-02-01,2025-02-02,Coimbatore,Kochi,1711,Truck,DHL,Foggy,Medium,108.63,8.0,7,83.4,High,High,26,36,10,Yes
+SHP0141,2025-05-15,2025-05-15,2025-05-16,Kochi,Pune,1670,Van,Ecom Express,Storm,Low,89.18,11.0,9,18.0,High,Medium,35,35,0,No
+SHP0142,2025-03-05,2025-03-06,2025-03-06,Chennai,Mumbai,97,Truck,FedEx,Clear,Medium,109.33,11.0,13,119.7,Medium,High,16,16,0,No
+SHP0143,2025-01-12,2025-01-12,2025-01-14,Chennai,Bengaluru,190,Van,DHL,Foggy,Medium,99.45,20.0,7,28.8,Low,Medium,70,70,0,No
+SHP0144,2025-01-29,2025-01-30,2025-02-01,Bengaluru,Coimbatore,1473,Bike,Ecom Express,Clear,Low,108.5,17.0,8,15.3,Low,Medium,50,50,0,No
+SHP0145,2025-04-15,2025-04-17,2025-04-19,Coimbatore,Mumbai,1230,Bike,FedEx,Clear,Medium,92.43,18.0,12,44.3,High,Medium,59,59,0,No
+SHP0146,2025-06-06,2025-06-07,2025-06-08,Kochi,Kochi,1970,Truck,Delhivery,Rainy,Low,91.57,8.0,4,39.2,Medium,Medium,33,33,0,No
+SHP0147,2025-03-11,2025-03-12,2025-03-12,Pune,Coimbatore,935,Bike,DHL,Clear,Medium,99.37,18.0,14,53.1,High,Low,22,22,0,No
+SHP0148,2025-05-14,2025-05-14,2025-05-14,Delhi,Bengaluru,682,Bike,FedEx,Clear,Medium,93.91,7.0,11,85.2,High,Low,20,20,0,No
+SHP0149,2025-04-16,2025-04-16,2025-04-16,Hyderabad,Kochi,67,Van,Ecom Express,Clear,Medium,101.36,16.0,7,102.3,High,Medium,19,19,0,No
+SHP0150,2025-03-15,2025-03-17,2025-03-18,Pune,Chennai,1494,Bike,FedEx,Clear,Low,96.37,20.0,5,22.5,Medium,Low,47,47,0,No
+SHP0151,2025-04-22,2025-04-24,2025-04-26,Mumbai,Pune,1594,Truck,FedEx,Clear,Low,107.61,11.0,1,3.6,Medium,High,70,70,0,No
+SHP0152,2025-05-08,2025-05-09,2025-05-10,Kochi,Kochi,2247,Van,Delhivery,Rainy,Medium,88.9,17.0,11,42.5,Low,High,39,39,0,No
+SHP0153,2025-01-18,2025-01-20,2025-01-21,Hyderabad,Mumbai,989,Van,FedEx,Clear,Low,96.84,18.0,13,75.1,High,Medium,37,37,0,No
+SHP0154,2025-06-27,2025-06-29,2025-06-29,Bengaluru,Delhi,427,Bike,Delhivery,Clear,Low,106.05,10.0,9,106.6,High,High,16,16,0,No
+SHP0155,2025-02-10,2025-02-12,2025-02-14,Chennai,Bengaluru,1237,Van,Ecom Express,Rainy,Low,109.86,7.0,11,86.9,High,Medium,69,69,0,No
+SHP0156,2025-01-03,2025-01-03,2025-01-05,Bengaluru,Chennai,1306,Bike,DHL,Rainy,Medium,92.33,10.0,8,92.4,High,Medium,70,70,0,No
+SHP0157,2025-06-15,2025-06-17,2025-06-18,Hyderabad,Hyderabad,2156,Bike,Ecom Express,Storm,Medium,90.35,20.0,2,9.6,High,Medium,38,40,2,Yes
+SHP0158,2025-04-30,2025-05-02,2025-05-02,Mumbai,Pune,1813,Van,Blue Dart,Rainy,Low,88.72,19.0,11,12.4,High,Low,12,12,0,No
+SHP0159,2025-03-31,2025-03-31,2025-04-01,Chennai,Coimbatore,1892,Truck,Ecom Express,Clear,Low,93.24,13.0,4,5.8,High,Low,26,26,0,No
+SHP0160,2025-03-22,2025-03-22,2025-03-24,Bengaluru,Mumbai,1915,Bike,FedEx,Clear,Medium,102.85,16.0,10,27.0,Medium,Medium,68,68,0,No
+SHP0161,2025-05-05,2025-05-05,2025-05-06,Kochi,Pune,1046,Truck,Delhivery,Clear,Low,99.74,6.0,7,40.6,High,Low,36,41,5,Yes
+SHP0162,2025-02-01,2025-02-02,2025-02-03,Kochi,Chennai,1488,Van,DHL,Clear,Low,95.51,10.0,3,29.4,Low,Low,41,41,0,No
+SHP0163,2025-02-20,2025-02-21,2025-02-22,Mumbai,Hyderabad,2281,Van,Delhivery,Rainy,Low,92.76,15.0,7,45.5,High,Low,40,40,0,No
+SHP0164,2025-03-18,2025-03-19,2025-03-21,Coimbatore,Pune,2117,Bike,Blue Dart,Clear,High,96.89,5.0,9,25.9,Low,High,55,55,0,No
+SHP0165,2025-05-12,2025-05-12,2025-05-15,Hyderabad,Delhi,2272,Truck,FedEx,Foggy,Medium,103.64,13.0,12,21.7,Low,Medium,60,60,0,No
+SHP0166,2025-02-18,2025-02-20,2025-02-22,Mumbai,Bengaluru,496,Bike,Delhivery,Clear,High,89.93,17.0,5,15.6,High,Medium,63,63,0,No
+SHP0167,2025-03-14,2025-03-15,2025-03-17,Pune,Pune,1702,Van,DHL,Rainy,Medium,102.5,5.0,12,55.8,Medium,Medium,52,52,0,No
+SHP0168,2025-06-10,2025-06-10,2025-06-12,Chennai,Kochi,794,Truck,Ecom Express,Clear,Low,91.56,8.0,4,91.0,Low,Medium,50,50,0,No
+SHP0169,2025-01-11,2025-01-13,2025-01-15,Delhi,Kochi,1323,Bike,Ecom Express,Clear,High,95.68,8.0,1,13.9,High,Medium,48,48,0,No
+SHP0170,2025-01-11,2025-01-13,2025-01-13,Bengaluru,Kochi,243,Bike,FedEx,Storm,Medium,99.22,11.0,10,99.5,Medium,High,14,20,6,Yes
+SHP0171,2025-01-24,2025-01-25,2025-01-26,Mumbai,Kochi,1786,Bike,Ecom Express,Clear,Low,106.62,15.0,13,15.8,Low,Low,44,44,0,No
+SHP0172,2025-06-29,2025-07-01,2025-07-03,Mumbai,Chennai,1119,Truck,Delhivery,Clear,Low,95.64,8.0,2,24.6,Medium,Low,61,61,0,No
+SHP0173,2025-02-04,2025-02-06,2025-02-07,Pune,Delhi,2042,Truck,Blue Dart,Rainy,Low,100.93,1.0,4,40.4,Low,High,27,27,0,No
+SHP0174,2025-04-19,2025-04-19,2025-04-21,Bengaluru,Delhi,684,Truck,Delhivery,Clear,Medium,98.71,13.0,1,7.7,Medium,Medium,61,61,0,No
+SHP0175,2025-02-20,2025-02-20,2025-02-21,Pune,Delhi,1315,Truck,Ecom Express,Clear,Low,89.58,15.0,1,56.5,Medium,Low,32,32,0,No
+SHP0176,2025-03-26,2025-03-28,2025-03-29,Pune,Chennai,2358,Van,DHL,Clear,Medium,102.18,16.0,11,73.8,High,High,39,39,0,No
+SHP0177,2025-06-29,2025-06-30,2025-06-30,Delhi,Pune,1057,Truck,Ecom Express,Clear,Medium,106.61,13.0,15,82.0,Low,High,13,13,0,No
+SHP0178,2025-03-21,2025-03-23,2025-03-24,Hyderabad,Pune,1388,Van,Blue Dart,Clear,Medium,99.22,11.0,2,68.2,High,High,34,34,0,No
+SHP0179,2025-04-14,2025-04-14,2025-04-14,Bengaluru,Hyderabad,936,Bike,Blue Dart,Clear,Medium,91.6,10.0,8,76.6,Medium,Low,22,22,0,No
+SHP0180,2025-01-11,2025-01-12,2025-01-12,Kochi,Hyderabad,2013,Van,DHL,Clear,Medium,102.56,2.0,9,85.4,High,Low,12,12,0,No
+SHP0181,2025-04-23,2025-04-23,2025-04-24,Pune,Mumbai,772,Van,DHL,Foggy,Low,99.94,1.0,9,55.5,High,High,30,30,0,No
+SHP0182,2025-02-09,2025-02-10,2025-02-12,Delhi,Kochi,383,Van,FedEx,Rainy,Low,102.44,11.0,3,36.3,Medium,High,55,55,0,No
+SHP0183,2025-06-12,2025-06-12,2025-06-14,Pune,Kochi,823,Van,Ecom Express,Clear,Medium,93.29,3.0,8,47.9,Low,Low,56,56,0,No
+SHP0184,2025-02-16,2025-02-16,2025-02-18,Mumbai,Delhi,2295,Bike,FedEx,Rainy,Low,92.99,9.0,8,27.6,High,High,65,65,0,No
+SHP0185,2025-01-29,2025-01-31,2025-02-02,Hyderabad,Bengaluru,2152,Bike,Ecom Express,Foggy,Medium,90.25,14.0,14,82.5,High,Low,66,66,0,No
+SHP0186,2025-02-19,2025-02-21,2025-02-23,Mumbai,Chennai,1996,Van,DHL,Rainy,Low,88.33,20.0,10,114.7,Medium,Medium,61,61,0,No
+SHP0187,2025-01-31,2025-02-02,2025-02-04,Pune,Hyderabad,605,Van,Delhivery,Clear,High,105.69,7.0,12,81.8,Medium,Low,51,51,0,No
+SHP0188,2025-03-03,2025-03-04,2025-03-06,Pune,Bengaluru,2151,Van,Ecom Express,Rainy,High,95.2,16.0,10,14.0,High,Low,58,58,0,No
+SHP0189,2025-03-07,2025-03-08,2025-03-10,Chennai,Coimbatore,841,Truck,DHL,Rainy,Low,105.62,15.0,3,18.5,High,High,49,49,0,No
+SHP0190,2025-06-21,2025-06-22,2025-06-24,Chennai,Chennai,640,Van,Blue Dart,Clear,Low,98.72,9.0,8,104.8,Low,Low,56,56,0,No
+SHP0191,2025-02-16,2025-02-18,2025-02-20,Bengaluru,Pune,1657,Van,Ecom Express,Rainy,High,92.76,15.0,15,16.1,High,Low,56,56,0,No
+SHP0192,2025-02-24,2025-02-24,2025-02-25,Pune,Chennai,1528,Van,Ecom Express,Rainy,Low,98.64,13.0,4,3.0,High,High,41,41,0,No
+SHP0193,2025-01-12,2025-01-14,2025-01-15,Delhi,Pune,647,Bike,Ecom Express,Rainy,Low,99.62,11.0,3,119.1,Low,High,36,36,0,No
+SHP0194,2025-01-25,2025-01-25,2025-01-26,Mumbai,Hyderabad,1795,Bike,DHL,Clear,Medium,94.69,10.0,13,41.3,Medium,High,35,35,0,No
+SHP0195,2025-06-12,2025-06-12,2025-06-13,Pune,Pune,1485,Van,Ecom Express,Foggy,Medium,96.08,11.0,4,97.2,Medium,Low,33,33,0,No
+SHP0196,2025-02-04,2025-02-04,2025-02-05,Delhi,Hyderabad,79,Bike,DHL,Foggy,Medium,91.16,15.0,12,37.4,High,High,37,37,0,No
+SHP0197,2025-05-22,2025-05-24,2025-05-26,Delhi,Pune,1444,Van,Delhivery,Clear,Low,109.35,3.0,12,51.7,Low,Medium,71,71,0,No
+SHP0198,2025-03-23,2025-03-23,2025-03-25,Chennai,Mumbai,1179,Truck,FedEx,Foggy,Medium,99.22,6.0,15,72.5,High,High,60,60,0,No
+SHP0199,2025-01-26,2025-01-26,2025-01-28,Bengaluru,Pune,1040,Bike,Blue Dart,Rainy,High,99.22,2.0,5,64.7,Low,High,50,50,0,No
+SHP0200,2025-03-24,2025-03-24,2025-03-24,Pune,Hyderabad,919,Truck,FedEx,Clear,High,99.22,16.0,2,75.3,Medium,Medium,13,13,0,No
+SHP0201,2025-06-03,2025-06-04,2025-06-04,Chennai,Kochi,1102,Bike,Delhivery,Foggy,High,91.45,11.0,1,19.2,Low,High,13,13,0,No
+SHP0202,2025-01-24,2025-01-25,2025-01-27,Pune,Mumbai,1531,Bike,Ecom Express,Clear,Medium,93.67,18.0,12,57.6,Low,High,49,49,0,No
+SHP0203,2025-03-21,2025-03-23,2025-03-24,Delhi,Hyderabad,2300,Van,DHL,Storm,Medium,100.28,12.0,2,78.8,High,Low,29,29,0,No
+SHP0204,2025-06-10,2025-06-10,2025-06-10,Chennai,Mumbai,1691,Bike,Blue Dart,Rainy,Low,93.7,20.0,10,44.2,Low,Low,13,13,0,No
+SHP0205,2025-02-11,2025-02-13,2025-02-14,Pune,Kochi,168,Van,Blue Dart,Clear,Medium,95.12,16.0,15,3.7,High,High,40,40,0,No
+SHP0206,2025-01-04,2025-01-04,2025-01-05,Kochi,Mumbai,1695,Truck,Delhivery,Rainy,Low,88.46,19.0,12,52.3,Low,Medium,26,26,0,No
+SHP0207,2025-02-22,2025-02-23,2025-02-24,Hyderabad,Coimbatore,1793,Van,Blue Dart,Clear,Low,106.1,7.0,5,11.1,Low,Medium,43,43,0,No
+SHP0208,2025-03-05,2025-03-05,2025-03-06,Mumbai,Pune,1359,Truck,FedEx,Rainy,Medium,92.01,7.0,14,17.2,Medium,High,40,40,0,No
+SHP0209,2025-01-07,2025-01-07,2025-01-09,Pune,Bengaluru,672,Truck,FedEx,Storm,Low,103.02,10.0,2,50.0,High,High,70,70,0,No
+SHP0210,2025-04-12,2025-04-13,2025-04-15,Mumbai,Kochi,184,Bike,DHL,Clear,Low,104.03,1.0,1,118.9,Medium,Low,52,52,0,No
+SHP0211,2025-01-29,2025-01-29,2025-01-29,Hyderabad,Bengaluru,2046,Bike,Delhivery,Storm,Medium,106.47,6.0,15,9.7,Low,Low,12,16,4,Yes
+SHP0212,2025-01-19,2025-01-20,2025-01-20,Kochi,Pune,775,Van,DHL,Clear,Low,95.17,7.0,1,78.5,High,Medium,14,14,0,No
+SHP0213,2025-05-21,2025-05-22,2025-05-24,Kochi,Pune,1730,Bike,FedEx,Storm,High,96.43,9.0,3,46.8,Medium,Medium,57,57,0,No
+SHP0214,2025-02-06,2025-02-08,2025-02-09,Mumbai,Mumbai,71,Bike,DHL,Clear,Medium,89.91,20.0,10,94.2,High,Low,28,28,0,No
+SHP0215,2025-04-14,2025-04-16,2025-04-17,Chennai,Coimbatore,2337,Bike,FedEx,Clear,Medium,99.22,11.0,10,65.8,Medium,Low,47,47,0,No
+SHP0216,2025-06-11,2025-06-13,2025-06-14,Pune,Bengaluru,1601,Bike,Ecom Express,Clear,Low,102.61,9.0,15,73.7,Medium,Medium,45,45,0,No
+SHP0217,2025-05-02,2025-05-04,2025-05-05,Pune,Mumbai,1474,Bike,Blue Dart,Clear,Medium,105.89,5.0,4,81.0,Low,High,26,26,0,No
+SHP0218,2025-04-28,2025-04-28,2025-04-30,Hyderabad,Delhi,227,Van,DHL,Clear,Low,99.22,14.0,11,96.5,High,Medium,67,67,0,No
+SHP0219,2025-04-26,2025-04-28,2025-04-29,Coimbatore,Hyderabad,410,Bike,Blue Dart,Clear,Low,88.13,4.0,3,44.3,High,High,40,40,0,No
+SHP0220,2025-03-02,2025-03-04,2025-03-05,Chennai,Hyderabad,1568,Van,Ecom Express,Clear,Medium,94.04,1.0,6,31.0,Medium,Medium,28,28,0,No
+SHP0221,2025-01-24,2025-01-26,2025-01-27,Chennai,Coimbatore,2070,Van,Delhivery,Foggy,Low,88.92,10.0,13,35.8,Medium,Medium,39,39,0,No
+SHP0222,2025-06-15,2025-06-17,2025-06-19,Mumbai,Pune,1101,Truck,Blue Dart,Clear,Low,95.25,5.0,2,10.1,Medium,Medium,49,49,0,No
+SHP0223,2025-04-11,2025-04-13,2025-04-15,Coimbatore,Coimbatore,1748,Bike,FedEx,Clear,High,97.13,1.0,8,21.6,Low,Medium,60,60,0,No
+SHP0224,2025-04-12,2025-04-13,2025-04-15,Kochi,Chennai,604,Bike,Delhivery,Clear,Medium,100.18,8.0,13,46.8,Medium,Low,54,54,0,No
+SHP0225,2025-01-24,2025-01-24,2025-01-25,Mumbai,Coimbatore,365,Truck,Blue Dart,Clear,Low,103.64,3.0,8,103.6,High,High,43,43,0,No
+SHP0226,2025-04-17,2025-04-19,2025-04-21,Chennai,Hyderabad,624,Bike,Delhivery,Storm,Medium,99.44,11.0,2,37.9,Medium,High,67,71,4,Yes
+SHP0227,2025-03-18,2025-03-20,2025-03-20,Kochi,Kochi,1667,Bike,Delhivery,Clear,Low,94.71,10.0,3,6.7,High,High,15,15,0,No
+SHP0228,2025-04-06,2025-04-07,2025-04-09,Chennai,Pune,2052,Truck,Ecom Express,Rainy,Low,89.49,11.0,10,98.9,Low,Medium,71,71,0,No
+SHP0229,2025-02-26,2025-02-27,2025-03-01,Coimbatore,Mumbai,1244,Truck,DHL,Clear,Low,91.96,20.0,14,76.9,Low,Low,49,49,0,No
+SHP0230,2025-01-19,2025-01-21,2025-01-22,Delhi,Mumbai,2086,Bike,Blue Dart,Clear,High,91.21,6.0,15,86.0,High,Low,47,47,0,No
+SHP0231,2025-04-30,2025-04-30,2025-05-01,Coimbatore,Kochi,875,Truck,DHL,Clear,High,108.32,8.0,3,5.5,Medium,Medium,38,38,0,No
+SHP0232,2025-03-01,2025-03-03,2025-03-04,Mumbai,Hyderabad,1355,Bike,Blue Dart,Rainy,Medium,96.61,9.0,1,39.7,Low,High,31,31,0,No
+SHP0233,2025-03-16,2025-03-16,2025-03-16,Kochi,Bengaluru,2285,Truck,Delhivery,Clear,Low,90.69,6.0,15,25.7,High,High,21,21,0,No
+SHP0234,2025-05-15,2025-05-15,2025-05-17,Bengaluru,Mumbai,1240,Van,Delhivery,Clear,Low,107.01,16.0,10,70.3,Low,Low,62,62,0,No
+SHP0235,2025-02-05,2025-02-06,2025-02-08,Delhi,Chennai,1160,Bike,Ecom Express,Rainy,Medium,90.21,8.0,1,41.6,Low,High,69,69,0,No
+SHP0236,2025-03-18,2025-03-18,2025-03-19,Hyderabad,Bengaluru,754,Van,DHL,Clear,Low,103.92,11.0,8,11.9,High,Low,27,27,0,No
+SHP0237,2025-02-11,2025-02-13,2025-02-14,Hyderabad,Kochi,1660,Bike,Delhivery,Clear,Low,89.68,19.0,12,79.7,Low,Medium,44,44,0,No
+SHP0238,2025-02-13,2025-02-15,2025-02-17,Delhi,Bengaluru,418,Truck,Blue Dart,Clear,Medium,90.58,16.0,8,32.8,High,Low,67,67,0,No
+SHP0239,2025-03-25,2025-03-26,2025-03-27,Mumbai,Delhi,1057,Van,Ecom Express,Clear,Medium,92.48,9.0,3,109.1,High,High,44,44,0,No
+SHP0240,2025-05-09,2025-05-09,2025-05-10,Mumbai,Bengaluru,439,Truck,Blue Dart,Clear,High,106.5,19.0,1,51.2,High,High,43,43,0,No
+SHP0241,2025-01-29,2025-01-30,2025-02-01,Chennai,Mumbai,2383,Truck,Ecom Express,Foggy,Low,95.42,7.0,2,5.4,High,High,49,49,0,No
+SHP0242,2025-02-14,2025-02-15,2025-02-17,Kochi,Chennai,1451,Truck,Blue Dart,Clear,Medium,91.26,6.0,9,81.6,Low,Medium,49,49,0,No
+SHP0243,2025-02-05,2025-02-05,2025-02-07,Coimbatore,Chennai,861,Van,Ecom Express,Foggy,Medium,105.14,3.0,15,8.8,High,High,57,57,0,No
+SHP0244,2025-01-17,2025-01-17,2025-01-17,Coimbatore,Coimbatore,256,Truck,Delhivery,Rainy,Medium,106.23,11.0,15,36.7,Low,High,17,17,0,No
+SHP0245,2025-04-30,2025-05-02,2025-05-04,Bengaluru,Bengaluru,2468,Van,Blue Dart,Clear,Low,93.28,17.0,10,55.2,Low,Medium,52,52,0,No
+SHP0246,2025-05-28,2025-05-30,2025-06-01,Kochi,Bengaluru,255,Truck,Delhivery,Clear,Medium,102.59,11.0,15,100.4,Medium,Low,62,62,0,No
+SHP0247,2025-03-18,2025-03-19,2025-03-20,Hyderabad,Pune,116,Bike,Blue Dart,Storm,High,89.83,14.0,7,101.4,High,Low,42,42,0,No
+SHP0248,2025-03-16,2025-03-17,2025-03-19,Mumbai,Bengaluru,410,Truck,DHL,Storm,Low,96.26,15.0,15,22.5,Medium,Medium,68,68,0,No
+SHP0249,2025-02-08,2025-02-09,2025-02-11,Pune,Mumbai,735,Truck,FedEx,Clear,High,99.6,13.0,1,102.5,Low,Low,51,51,0,No
+SHP0250,2025-04-27,2025-04-29,2025-04-30,Hyderabad,Delhi,1077,Bike,FedEx,Rainy,Medium,89.67,17.0,10,40.1,Medium,Medium,47,47,0,No
+SHP0251,2025-04-03,2025-04-04,2025-04-04,Chennai,Chennai,1589,Bike,DHL,Foggy,Medium,100.26,16.0,8,37.7,High,Low,15,15,0,No
+SHP0252,2025-06-05,2025-06-07,2025-06-07,Hyderabad,Mumbai,1929,Bike,Ecom Express,Clear,Low,99.18,1.0,7,21.2,High,High,20,20,0,No
+SHP0253,2025-03-13,2025-03-15,2025-03-16,Bengaluru,Kochi,1040,Van,Delhivery,Clear,Medium,103.2,18.0,5,39.2,High,Medium,38,38,0,No
+SHP0254,2025-01-13,2025-01-15,2025-01-18,Hyderabad,Delhi,1472,Truck,Ecom Express,Foggy,Low,94.55,2.0,7,93.4,Medium,High,63,75,12,Yes
+SHP0255,2025-02-17,2025-02-18,2025-02-20,Delhi,Pune,1317,Van,Delhivery,Foggy,Medium,96.48,11.0,8,32.4,Low,High,51,51,0,No
+SHP0256,2025-04-26,2025-04-28,2025-04-29,Coimbatore,Kochi,1722,Truck,Delhivery,Clear,Medium,96.62,2.0,12,110.1,High,Medium,32,32,0,No
+SHP0257,2025-06-11,2025-06-11,2025-06-12,Pune,Delhi,1113,Truck,DHL,Clear,Low,99.22,19.0,2,90.6,High,Medium,46,46,0,No
+SHP0258,2025-01-29,2025-01-30,2025-02-01,Pune,Kochi,729,Van,FedEx,Clear,High,105.73,4.0,6,103.9,High,Low,52,52,0,No
+SHP0259,2025-05-17,2025-05-19,2025-05-20,Bengaluru,Kochi,2184,Truck,Ecom Express,Clear,High,88.07,5.0,10,80.3,High,Medium,30,41,11,Yes
+SHP0260,2025-04-14,2025-04-14,2025-04-16,Mumbai,Bengaluru,2399,Van,DHL,Rainy,Medium,104.35,5.0,14,111.7,Medium,Medium,55,66,11,Yes
+SHP0261,2025-02-03,2025-02-05,2025-02-05,Delhi,Mumbai,1624,Truck,Delhivery,Clear,Low,90.06,20.0,11,68.5,Low,Medium,16,16,0,No
+SHP0262,2025-01-06,2025-01-08,2025-01-09,Hyderabad,Coimbatore,2168,Van,Ecom Express,Clear,Medium,89.3,7.0,8,71.0,High,Low,32,32,0,No
+SHP0263,2025-01-11,2025-01-13,2025-01-15,Mumbai,Mumbai,1965,Bike,Blue Dart,Clear,Low,94.2,11.0,13,69.5,High,Low,52,52,0,No
+SHP0264,2025-02-27,2025-02-27,2025-02-28,Delhi,Bengaluru,166,Bike,DHL,Rainy,Low,96.8,3.0,9,114.6,Medium,Low,35,35,0,No
+SHP0265,2025-06-20,2025-06-20,2025-06-21,Coimbatore,Hyderabad,1571,Van,FedEx,Storm,Low,109.32,3.0,15,85.2,Medium,Low,28,28,0,No
+SHP0266,2025-03-29,2025-03-31,2025-04-02,Chennai,Coimbatore,827,Truck,Blue Dart,Clear,Low,105.01,7.0,4,67.5,High,Medium,60,60,0,No
+SHP0267,2025-01-06,2025-01-08,2025-01-08,Pune,Hyderabad,114,Bike,Delhivery,Clear,Low,109.81,18.0,5,13.1,High,Low,12,12,0,No
+SHP0268,2025-06-26,2025-06-27,2025-06-28,Bengaluru,Hyderabad,1774,Van,FedEx,Foggy,Medium,98.69,11.0,2,109.5,Medium,Medium,41,41,0,No
+SHP0269,2025-02-02,2025-02-02,2025-02-03,Chennai,Mumbai,2213,Bike,Delhivery,Clear,Medium,108.8,12.0,9,52.7,High,High,25,25,0,No
+SHP0270,2025-04-09,2025-04-09,2025-04-10,Chennai,Chennai,1838,Truck,FedEx,Clear,Low,105.17,11.0,4,106.7,High,Low,25,25,0,No
+SHP0271,2025-03-24,2025-03-25,2025-03-27,Pune,Kochi,2342,Truck,DHL,Foggy,Medium,101.01,7.0,3,113.4,Medium,Medium,52,52,0,No
+SHP0272,2025-05-27,2025-05-29,2025-05-31,Hyderabad,Kochi,1850,Bike,Blue Dart,Rainy,Medium,103.77,2.0,8,83.2,Medium,High,58,58,0,No
+SHP0273,2025-02-06,2025-02-06,2025-02-07,Mumbai,Chennai,2089,Truck,DHL,Clear,Low,107.98,8.0,4,96.4,Low,Medium,27,27,0,No
+SHP0274,2025-01-13,2025-01-14,2025-01-16,Kochi,Delhi,1034,Truck,Blue Dart,Foggy,High,98.29,2.0,8,91.0,Low,High,61,70,9,Yes
+SHP0275,2025-01-25,2025-01-25,2025-01-26,Kochi,Chennai,636,Truck,DHL,Rainy,Low,100.23,11.0,14,10.7,High,High,44,44,0,No
+SHP0276,2025-06-06,2025-06-08,2025-06-09,Kochi,Chennai,2251,Bike,Blue Dart,Clear,Low,88.53,20.0,14,61.1,Medium,Low,46,46,0,No
+SHP0277,2025-02-01,2025-02-03,2025-02-05,Pune,Bengaluru,898,Truck,Blue Dart,Rainy,High,106.69,3.0,14,118.0,Low,Medium,51,51,0,No
+SHP0278,2025-03-12,2025-03-13,2025-03-15,Mumbai,Chennai,1316,Truck,DHL,Rainy,Low,88.96,19.0,11,83.2,High,Low,50,50,0,No
+SHP0279,2025-05-14,2025-05-15,2025-05-17,Bengaluru,Chennai,1916,Truck,DHL,Storm,High,102.74,7.0,3,102.1,Medium,Low,48,60,12,Yes
+SHP0280,2025-02-16,2025-02-18,2025-02-19,Chennai,Pune,1251,Van,DHL,Clear,Medium,91.57,10.0,3,117.7,High,High,28,28,0,No
+SHP0281,2025-05-02,2025-05-04,2025-05-05,Mumbai,Pune,1385,Van,DHL,Clear,Low,104.95,18.0,13,29.0,Medium,Low,38,38,0,No
+SHP0282,2025-05-17,2025-05-17,2025-05-18,Bengaluru,Coimbatore,479,Truck,Blue Dart,Clear,High,99.68,11.0,11,79.8,High,Medium,39,39,0,No
+SHP0283,2025-05-13,2025-05-15,2025-05-17,Kochi,Bengaluru,417,Truck,Ecom Express,Clear,Low,97.64,1.0,11,20.4,High,Medium,60,60,0,No
+SHP0284,2025-04-11,2025-04-11,2025-04-13,Hyderabad,Bengaluru,1449,Bike,DHL,Clear,Low,103.29,7.0,5,9.8,High,Low,56,56,0,No
+SHP0285,2025-05-18,2025-05-18,2025-05-18,Delhi,Coimbatore,350,Truck,DHL,Clear,Low,93.61,16.0,7,49.4,High,Low,19,19,0,No
+SHP0286,2025-04-24,2025-04-26,2025-04-27,Mumbai,Bengaluru,438,Truck,Delhivery,Foggy,Medium,102.76,7.0,5,75.2,Low,Low,32,32,0,No
+SHP0287,2025-01-23,2025-01-23,2025-01-23,Chennai,Kochi,2454,Van,DHL,Clear,Low,100.53,5.0,4,7.9,Medium,Low,14,14,0,No
+SHP0288,2025-03-10,2025-03-10,2025-03-10,Delhi,Pune,1505,Van,Blue Dart,Clear,Medium,99.51,12.0,2,104.8,Low,Medium,20,20,0,No
+SHP0289,2025-04-08,2025-04-08,2025-04-10,Mumbai,Coimbatore,967,Van,DHL,Clear,High,89.11,13.0,11,45.6,Medium,Low,60,60,0,No
+SHP0290,2025-03-14,2025-03-14,2025-03-15,Bengaluru,Kochi,1985,Truck,FedEx,Clear,Low,98.55,18.0,3,109.2,Medium,Medium,41,41,0,No
+SHP0291,2025-01-16,2025-01-16,2025-01-17,Chennai,Bengaluru,831,Bike,Blue Dart,Clear,Low,98.65,8.0,4,67.8,Medium,Low,42,42,0,No
+SHP0292,2025-01-16,2025-01-17,2025-01-18,Bengaluru,Coimbatore,2199,Van,FedEx,Clear,Medium,108.33,11.0,8,94.3,Low,Low,44,44,0,No
+SHP0293,2025-04-26,2025-04-28,2025-04-30,Coimbatore,Coimbatore,1351,Van,Blue Dart,Clear,Low,99.21,12.0,11,78.5,High,Low,62,62,0,No
+SHP0294,2025-06-14,2025-06-15,2025-06-16,Pune,Hyderabad,181,Van,Delhivery,Clear,Low,104.29,20.0,14,103.0,High,High,43,43,0,No
+SHP0295,2025-02-16,2025-02-18,2025-02-20,Delhi,Coimbatore,979,Truck,Blue Dart,Clear,Medium,94.7,3.0,6,70.2,Low,Medium,58,58,0,No
+SHP0296,2025-01-07,2025-01-09,2025-01-10,Coimbatore,Mumbai,726,Bike,Blue Dart,Clear,High,92.23,3.0,8,24.6,High,Medium,26,26,0,No
+SHP0297,2025-02-27,2025-02-28,2025-03-02,Hyderabad,Mumbai,180,Truck,Blue Dart,Clear,Low,101.37,1.0,5,73.0,Medium,High,54,54,0,No
+SHP0298,2025-05-21,2025-05-23,2025-05-23,Hyderabad,Hyderabad,1633,Bike,Blue Dart,Clear,Low,100.79,9.0,15,90.5,High,Low,19,19,0,No
+SHP0299,2025-04-19,2025-04-19,2025-04-20,Mumbai,Hyderabad,378,Bike,Delhivery,Clear,Medium,109.29,9.0,12,49.2,Low,Medium,38,38,0,No
+SHP0300,2025-01-27,2025-01-27,2025-01-27,Kochi,Delhi,1236,Bike,Ecom Express,Clear,Medium,100.83,5.0,8,29.6,High,High,23,23,0,No
+SHP0301,2025-05-31,2025-06-02,2025-06-03,Delhi,Kochi,1563,Truck,Delhivery,Foggy,High,102.16,14.0,7,44.3,High,Medium,24,24,0,No
+SHP0302,2025-06-23,2025-06-23,2025-06-25,Chennai,Coimbatore,283,Van,Delhivery,Clear,Medium,102.91,11.0,12,114.7,Low,Medium,55,55,0,No
+SHP0303,2025-03-25,2025-03-25,2025-03-26,Mumbai,Pune,1813,Bike,Delhivery,Clear,High,96.36,14.0,8,92.1,Low,Low,46,46,0,No
+SHP0304,2025-06-13,2025-06-13,2025-06-15,Bengaluru,Coimbatore,1139,Bike,FedEx,Clear,Medium,108.73,13.0,10,65.4,Medium,High,68,68,0,No
+SHP0305,2025-04-22,2025-04-23,2025-04-25,Bengaluru,Delhi,768,Bike,Blue Dart,Rainy,Medium,101.96,6.0,12,71.3,Low,Medium,55,55,0,No
+SHP0306,2025-03-19,2025-03-21,2025-03-22,Chennai,Kochi,1097,Bike,Ecom Express,Clear,Low,93.99,19.0,2,95.9,Low,Low,41,41,0,No
+SHP0307,2025-06-28,2025-06-28,2025-06-30,Bengaluru,Bengaluru,66,Truck,Blue Dart,Clear,Low,98.34,8.0,2,62.9,Medium,Medium,69,69,0,No
+SHP0308,2025-04-17,2025-04-19,2025-04-22,Hyderabad,Delhi,2011,Truck,DHL,Foggy,Low,101.73,3.0,12,116.8,Low,High,71,71,0,No
+SHP0309,2025-03-26,2025-03-27,2025-03-29,Hyderabad,Kochi,2105,Van,Delhivery,Clear,Low,103.77,18.0,4,37.7,Low,Medium,71,71,0,No
+SHP0310,2025-01-25,2025-01-25,2025-01-26,Mumbai,Bengaluru,2451,Bike,FedEx,Clear,Medium,100.43,15.0,3,2.1,High,Low,40,40,0,No
+SHP0311,2025-01-28,2025-01-30,2025-01-31,Chennai,Chennai,1923,Truck,DHL,Clear,Low,92.86,17.0,5,25.8,High,High,39,39,0,No
+SHP0312,2025-04-27,2025-04-29,2025-04-30,Chennai,Mumbai,837,Van,Delhivery,Foggy,Low,106.19,9.0,12,81.9,High,Medium,31,31,0,No
+SHP0313,2025-04-12,2025-04-13,2025-04-15,Chennai,Pune,2191,Bike,Blue Dart,Rainy,Low,91.33,11.0,15,75.7,Low,Medium,50,50,0,No
+SHP0314,2025-01-08,2025-01-08,2025-01-09,Coimbatore,Delhi,1363,Truck,DHL,Clear,Medium,102.5,12.0,10,46.7,Medium,Low,45,45,0,No
+SHP0315,2025-03-06,2025-03-08,2025-03-09,Pune,Coimbatore,2153,Bike,Delhivery,Clear,Low,101.61,14.0,2,92.4,Low,High,42,42,0,No
+SHP0316,2025-03-13,2025-03-13,2025-03-15,Chennai,Delhi,203,Bike,DHL,Foggy,High,106.75,5.0,11,92.6,Medium,High,47,58,11,Yes
+SHP0317,2025-01-22,2025-01-22,2025-01-24,Delhi,Hyderabad,1663,Bike,DHL,Rainy,Medium,103.4,2.0,6,20.1,High,High,59,60,1,Yes
+SHP0318,2025-04-15,2025-04-15,2025-04-16,Mumbai,Coimbatore,1031,Bike,DHL,Clear,Medium,90.02,11.0,12,112.8,High,Medium,39,39,0,No
+SHP0319,2025-05-02,2025-05-02,2025-05-03,Hyderabad,Mumbai,807,Van,DHL,Clear,Low,107.08,13.0,9,41.0,High,Low,41,41,0,No
+SHP0320,2025-03-07,2025-03-09,2025-03-11,Pune,Mumbai,1971,Bike,FedEx,Rainy,Medium,89.24,20.0,1,103.6,High,Medium,66,69,3,Yes
+SHP0321,2025-01-03,2025-01-04,2025-01-05,Delhi,Pune,211,Van,Delhivery,Foggy,High,101.59,8.0,7,45.7,Low,Low,32,32,0,No
+SHP0322,2025-01-04,2025-01-06,2025-01-08,Chennai,Hyderabad,1731,Truck,Delhivery,Rainy,Medium,93.57,8.0,11,39.4,Medium,Medium,48,48,0,No
+SHP0323,2025-02-04,2025-02-04,2025-02-04,Pune,Hyderabad,2258,Bike,Ecom Express,Rainy,Medium,102.35,12.0,1,95.3,High,Medium,15,15,0,No
+SHP0324,2025-03-28,2025-03-29,2025-03-30,Bengaluru,Pune,1941,Truck,DHL,Rainy,High,93.0,11.0,2,74.0,Medium,High,25,25,0,No
+SHP0325,2025-01-14,2025-01-14,2025-01-15,Coimbatore,Pune,1942,Van,Delhivery,Clear,Low,104.26,13.0,6,69.0,Low,High,42,42,0,No
+SHP0326,2025-05-31,2025-06-02,2025-06-04,Pune,Pune,330,Bike,DHL,Clear,Low,102.41,8.0,10,4.7,High,High,68,68,0,No
+SHP0327,2025-04-21,2025-04-21,2025-04-22,Pune,Bengaluru,586,Truck,Ecom Express,Clear,Low,105.64,10.0,4,44.3,High,Medium,45,45,0,No
+SHP0328,2025-02-10,2025-02-11,2025-02-12,Hyderabad,Coimbatore,365,Bike,Ecom Express,Foggy,Low,88.24,11.0,14,17.6,Medium,High,31,31,0,No
+SHP0329,2025-02-12,2025-02-12,2025-02-14,Chennai,Mumbai,121,Bike,DHL,Foggy,Medium,107.83,4.0,14,107.9,High,Low,60,60,0,No
+SHP0330,2025-05-11,2025-05-12,2025-05-14,Kochi,Hyderabad,682,Bike,Delhivery,Clear,Low,101.29,15.0,4,50.7,High,High,52,52,0,No
+SHP0331,2025-04-30,2025-04-30,2025-05-02,Mumbai,Delhi,428,Truck,Ecom Express,Rainy,Medium,106.08,6.0,4,72.5,Low,High,69,69,0,No
+SHP0332,2025-01-29,2025-01-31,2025-02-01,Chennai,Coimbatore,1943,Truck,DHL,Clear,Medium,107.75,14.0,9,81.5,High,Medium,29,29,0,No
+SHP0333,2025-04-28,2025-04-28,2025-04-30,Kochi,Pune,936,Bike,FedEx,Storm,Low,94.67,8.0,3,76.4,Medium,Low,61,61,0,No
+SHP0334,2025-02-06,2025-02-06,2025-02-06,Coimbatore,Coimbatore,2465,Van,Delhivery,Clear,Medium,98.37,11.0,4,56.9,High,Low,23,23,0,No
+SHP0335,2025-05-09,2025-05-09,2025-05-09,Kochi,Pune,1004,Van,FedEx,Clear,Medium,102.2,11.0,8,103.8,High,High,16,16,0,No
+SHP0336,2025-01-02,2025-01-02,2025-01-04,Delhi,Hyderabad,2002,Bike,DHL,Clear,Medium,108.88,13.0,3,75.4,High,Medium,70,70,0,No
+SHP0337,2025-03-25,2025-03-27,2025-03-30,Kochi,Hyderabad,2390,Van,DHL,Rainy,Low,90.99,6.0,15,96.2,Low,High,72,72,0,No
+SHP0338,2025-03-24,2025-03-25,2025-03-28,Pune,Coimbatore,1855,Truck,Delhivery,Clear,Low,93.6,1.0,10,73.3,Medium,Low,69,69,0,No
+SHP0339,2025-04-05,2025-04-06,2025-04-08,Delhi,Coimbatore,325,Truck,FedEx,Clear,High,88.48,1.0,4,25.6,High,Low,46,52,6,Yes
+SHP0340,2025-02-07,2025-02-08,2025-02-08,Bengaluru,Hyderabad,983,Van,Blue Dart,Clear,Low,88.88,4.0,8,103.1,Medium,Medium,19,19,0,No
+SHP0341,2025-01-24,2025-01-26,2025-01-26,Chennai,Chennai,785,Van,Blue Dart,Clear,High,90.47,3.0,3,13.3,Low,High,14,14,0,No
+SHP0342,2025-04-02,2025-04-04,2025-04-05,Delhi,Coimbatore,861,Truck,FedEx,Clear,High,109.44,11.0,11,84.9,Low,Low,39,39,0,No
+SHP0343,2025-02-16,2025-02-16,2025-02-17,Chennai,Coimbatore,1487,Bike,Ecom Express,Clear,Medium,88.3,17.0,8,105.8,High,High,40,40,0,No
+SHP0344,2025-03-28,2025-03-30,2025-03-30,Coimbatore,Hyderabad,1671,Bike,FedEx,Clear,Low,91.45,18.0,11,1.0,High,High,15,15,0,No
+SHP0345,2025-01-02,2025-01-03,2025-01-04,Coimbatore,Hyderabad,1746,Van,FedEx,Rainy,Low,92.2,14.0,15,25.7,High,High,36,36,0,No
+SHP0346,2025-01-02,2025-01-04,2025-01-05,Coimbatore,Delhi,1386,Truck,FedEx,Clear,Medium,108.46,20.0,13,6.0,Medium,Low,28,28,0,No
+SHP0347,2025-05-27,2025-05-28,2025-05-30,Hyderabad,Bengaluru,1254,Van,Delhivery,Clear,Low,107.28,1.0,10,104.6,Medium,High,71,71,0,No
+SHP0348,2025-03-07,2025-03-07,2025-03-08,Delhi,Delhi,1888,Van,Blue Dart,Clear,Low,108.24,10.0,9,119.7,Medium,High,43,43,0,No
+SHP0349,2025-06-27,2025-06-29,2025-06-30,Chennai,Hyderabad,1187,Bike,Delhivery,Clear,High,89.18,11.0,14,65.1,High,Low,37,37,0,No
+SHP0350,2025-04-01,2025-04-03,2025-04-05,Coimbatore,Chennai,1592,Truck,DHL,Clear,Low,106.73,2.0,15,106.1,Low,Medium,44,52,8,Yes
+SHP0351,2025-06-03,2025-06-04,2025-06-06,Hyderabad,Bengaluru,379,Bike,Blue Dart,Rainy,Low,106.44,20.0,5,40.7,High,Low,71,71,0,No
+SHP0352,2025-05-02,2025-05-02,2025-05-02,Bengaluru,Kochi,1074,Bike,Ecom Express,Clear,Low,106.81,20.0,8,25.9,Medium,Medium,22,22,0,No
+SHP0353,2025-03-22,2025-03-24,2025-03-25,Mumbai,Delhi,297,Truck,Ecom Express,Rainy,Low,103.05,16.0,9,38.5,Low,Low,41,41,0,No
+SHP0354,2025-05-01,2025-05-02,2025-05-02,Pune,Hyderabad,2069,Van,DHL,Foggy,Medium,96.09,18.0,2,117.8,Low,Medium,18,18,0,No
+SHP0355,2025-05-30,2025-05-31,2025-06-01,Bengaluru,Delhi,1402,Van,Delhivery,Clear,Medium,99.22,1.0,11,83.6,Medium,High,32,32,0,No
+SHP0356,2025-02-20,2025-02-22,2025-02-23,Mumbai,Bengaluru,766,Van,DHL,Clear,Medium,92.61,10.0,2,25.1,High,High,31,31,0,No
+SHP0357,2025-01-31,2025-01-31,2025-02-01,Chennai,Delhi,502,Truck,FedEx,Rainy,High,89.93,11.0,5,37.9,High,High,24,24,0,No
+SHP0358,2025-01-03,2025-01-05,2025-01-07,Hyderabad,Mumbai,1752,Truck,Blue Dart,Clear,Medium,108.51,6.0,5,70.5,High,High,46,50,4,Yes
+SHP0359,2025-03-24,2025-03-26,2025-03-26,Kochi,Bengaluru,1623,Bike,Delhivery,Clear,Medium,99.32,20.0,7,44.0,High,Low,16,16,0,No
+SHP0360,2025-01-07,2025-01-07,2025-01-07,Hyderabad,Pune,1801,Van,Delhivery,Clear,Medium,99.96,12.0,3,19.4,Low,Low,22,22,0,No
+SHP0361,2025-05-31,2025-05-31,2025-05-31,Coimbatore,Chennai,705,Bike,DHL,Clear,Medium,99.22,18.0,3,28.8,Low,Low,18,18,0,No
+SHP0362,2025-04-02,2025-04-02,2025-04-03,Chennai,Mumbai,429,Bike,DHL,Rainy,Medium,97.96,11.0,9,29.0,Low,High,39,39,0,No
+SHP0363,2025-02-16,2025-02-16,2025-02-18,Bengaluru,Kochi,334,Van,DHL,Clear,Medium,99.27,3.0,15,53.9,High,Low,60,60,0,No
+SHP0364,2025-02-14,2025-02-15,2025-02-17,Chennai,Coimbatore,1819,Truck,Blue Dart,Clear,High,106.01,17.0,13,7.5,High,Low,57,57,0,No
+SHP0365,2025-03-27,2025-03-27,2025-03-28,Mumbai,Mumbai,469,Van,Delhivery,Clear,Medium,102.55,17.0,2,29.2,Medium,Low,24,24,0,No
+SHP0366,2025-06-29,2025-06-29,2025-06-30,Pune,Mumbai,1681,Van,Delhivery,Clear,Low,92.9,10.0,7,50.3,Medium,Low,46,46,0,No
+SHP0367,2025-02-09,2025-02-09,2025-02-10,Coimbatore,Delhi,338,Truck,DHL,Clear,Low,102.74,11.0,8,67.7,Medium,Medium,28,28,0,No
+SHP0368,2025-01-17,2025-01-19,2025-01-20,Chennai,Hyderabad,1989,Bike,DHL,Clear,Low,105.37,5.0,13,96.2,Low,Medium,39,39,0,No
+SHP0369,2025-03-03,2025-03-03,2025-03-04,Pune,Kochi,955,Bike,Delhivery,Clear,Medium,91.56,6.0,8,52.8,Low,Low,34,34,0,No
+SHP0370,2025-01-24,2025-01-26,2025-01-26,Kochi,Bengaluru,1814,Bike,Blue Dart,Foggy,Medium,88.08,9.0,1,105.0,Low,Medium,21,21,0,No
+SHP0371,2025-06-01,2025-06-02,2025-06-04,Mumbai,Coimbatore,2339,Bike,Delhivery,Foggy,Medium,90.78,19.0,6,61.5,High,Low,53,53,0,No
+SHP0372,2025-06-08,2025-06-09,2025-06-10,Delhi,Delhi,2109,Truck,FedEx,Clear,Low,105.18,20.0,9,57.4,High,High,39,39,0,No
+SHP0373,2025-05-19,2025-05-20,2025-05-22,Mumbai,Coimbatore,2278,Van,Delhivery,Clear,Low,99.22,2.0,2,90.7,High,High,57,57,0,No
+SHP0374,2025-02-23,2025-02-23,2025-02-25,Chennai,Pune,1820,Van,FedEx,Rainy,Medium,88.71,12.0,10,63.2,High,Medium,52,52,0,No
+SHP0375,2025-02-28,2025-03-01,2025-03-03,Pune,Mumbai,1430,Van,FedEx,Clear,Medium,88.95,6.0,3,107.5,Medium,Medium,59,59,0,No
+SHP0376,2025-03-15,2025-03-16,2025-03-16,Chennai,Mumbai,686,Van,DHL,Clear,High,106.74,6.0,15,6.9,Medium,Low,23,23,0,No
+SHP0377,2025-02-08,2025-02-09,2025-02-10,Delhi,Chennai,2135,Van,FedEx,Clear,High,92.09,17.0,13,1.8,Medium,Low,40,40,0,No
+SHP0378,2025-03-24,2025-03-25,2025-03-26,Mumbai,Delhi,569,Truck,Blue Dart,Rainy,Medium,103.58,7.0,14,109.2,Low,Medium,24,24,0,No
+SHP0379,2025-05-31,2025-06-02,2025-06-03,Coimbatore,Bengaluru,1368,Truck,Blue Dart,Clear,Medium,97.69,20.0,7,109.9,Low,Low,45,45,0,No
+SHP0380,2025-01-30,2025-01-31,2025-02-01,Chennai,Delhi,1686,Van,FedEx,Clear,High,105.08,11.0,8,56.4,Low,Low,27,27,0,No
+SHP0381,2025-06-19,2025-06-20,2025-06-22,Kochi,Hyderabad,1942,Truck,Delhivery,Clear,Medium,104.69,20.0,12,53.1,Low,Medium,61,61,0,No
+SHP0382,2025-04-29,2025-04-29,2025-04-30,Coimbatore,Delhi,58,Bike,Delhivery,Clear,High,99.35,12.0,12,20.7,High,High,23,23,0,No
+SHP0383,2025-05-07,2025-05-07,2025-05-08,Pune,Delhi,1572,Van,DHL,Clear,Medium,101.6,13.0,12,44.6,Low,Medium,26,26,0,No
+SHP0384,2025-06-18,2025-06-20,2025-06-20,Chennai,Pune,1391,Truck,FedEx,Clear,Medium,88.08,11.0,11,24.1,High,Medium,19,19,0,No
+SHP0385,2025-04-03,2025-04-04,2025-04-05,Pune,Chennai,1108,Truck,FedEx,Clear,Medium,92.83,6.0,6,82.0,High,Low,41,41,0,No
+SHP0386,2025-05-08,2025-05-10,2025-05-10,Hyderabad,Hyderabad,1984,Bike,Ecom Express,Rainy,Medium,107.13,6.0,5,66.3,Low,High,16,16,0,No
+SHP0387,2025-05-04,2025-05-06,2025-05-08,Mumbai,Coimbatore,505,Bike,Delhivery,Clear,Low,99.22,7.0,13,102.4,Medium,Medium,55,55,0,No
+SHP0388,2025-05-21,2025-05-21,2025-05-23,Hyderabad,Delhi,293,Truck,Blue Dart,Rainy,Low,107.93,20.0,9,3.3,High,Low,51,51,0,No
+SHP0389,2025-04-23,2025-04-23,2025-04-24,Chennai,Hyderabad,1909,Van,Delhivery,Clear,High,89.45,11.0,2,3.2,High,Low,24,24,0,No
+SHP0390,2025-01-13,2025-01-13,2025-01-15,Coimbatore,Delhi,1248,Bike,DHL,Rainy,Low,105.84,3.0,12,34.7,Medium,Low,59,59,0,No
+SHP0391,2025-06-19,2025-06-21,2025-06-21,Coimbatore,Mumbai,2032,Truck,Delhivery,Clear,High,93.96,13.0,14,61.5,Low,High,21,21,0,No
+SHP0392,2025-03-20,2025-03-21,2025-03-23,Pune,Coimbatore,236,Truck,Ecom Express,Clear,Low,104.58,12.0,12,95.7,High,Medium,62,62,0,No
+SHP0393,2025-04-13,2025-04-13,2025-04-15,Hyderabad,Kochi,705,Truck,FedEx,Clear,Medium,99.22,13.0,4,94.5,Low,High,54,54,0,No
+SHP0394,2025-03-05,2025-03-06,2025-03-07,Coimbatore,Delhi,2389,Van,Ecom Express,Rainy,Low,100.73,12.0,4,38.2,Low,Medium,29,29,0,No
+SHP0395,2025-03-07,2025-03-07,2025-03-09,Hyderabad,Delhi,2311,Bike,DHL,Clear,Medium,105.3,5.0,11,52.5,Medium,Medium,69,69,0,No
+SHP0396,2025-06-22,2025-06-24,2025-06-25,Hyderabad,Pune,1839,Truck,FedEx,Clear,Low,96.54,6.0,3,12.4,High,High,38,38,0,No
+SHP0397,2025-02-18,2025-02-18,2025-02-20,Bengaluru,Chennai,1995,Truck,FedEx,Clear,Low,88.84,17.0,13,77.7,Low,High,53,53,0,No
+SHP0398,2025-04-22,2025-04-22,2025-04-25,Pune,Pune,1305,Truck,FedEx,Clear,Medium,105.75,19.0,11,19.3,Medium,Low,72,72,0,No
+SHP0399,2025-03-06,2025-03-08,2025-03-10,Mumbai,Bengaluru,464,Van,Delhivery,Clear,Medium,106.34,2.0,5,59.0,Medium,Low,69,69,0,No
+SHP0400,2025-03-18,2025-03-19,2025-03-21,Mumbai,Chennai,964,Truck,Delhivery,Clear,Medium,104.49,14.0,8,83.8,Low,Low,58,58,0,No
+SHP0401,2025-02-23,2025-02-24,2025-02-26,Delhi,Kochi,200,Truck,Ecom Express,Clear,Low,108.85,18.0,9,89.9,High,Medium,53,53,0,No
+SHP0402,2025-05-30,2025-06-01,2025-06-03,Chennai,Mumbai,1999,Van,Ecom Express,Clear,Medium,107.85,14.0,9,61.3,Low,Low,69,69,0,No
+SHP0403,2025-06-25,2025-06-26,2025-06-28,Coimbatore,Hyderabad,1814,Van,FedEx,Storm,Low,103.68,16.0,12,112.0,Low,High,52,52,0,No
+SHP0404,2025-04-11,2025-04-13,2025-04-14,Mumbai,Pune,60,Truck,Blue Dart,Clear,Low,89.07,11.0,2,34.8,Medium,Medium,40,40,0,No
+SHP0405,2025-05-20,2025-05-22,2025-05-22,Pune,Hyderabad,715,Bike,FedEx,Clear,Medium,102.01,10.0,12,50.1,Low,Low,16,16,0,No
+SHP0406,2025-05-14,2025-05-15,2025-05-15,Kochi,Mumbai,1279,Van,FedEx,Clear,Low,102.22,14.0,14,45.8,High,High,18,18,0,No
+SHP0407,2025-03-13,2025-03-13,2025-03-15,Kochi,Delhi,2451,Van,Blue Dart,Clear,Low,101.27,7.0,3,51.3,Medium,Low,67,67,0,No
+SHP0408,2025-02-01,2025-02-03,2025-02-04,Coimbatore,Bengaluru,118,Truck,DHL,Clear,Low,96.91,10.0,9,86.0,Low,Medium,40,40,0,No
+SHP0409,2025-04-04,2025-04-04,2025-04-05,Bengaluru,Mumbai,1988,Bike,Ecom Express,Clear,Low,89.55,8.0,5,98.6,Medium,Medium,44,44,0,No
+SHP0410,2025-03-06,2025-03-08,2025-03-10,Delhi,Chennai,1037,Truck,DHL,Clear,High,97.41,4.0,10,83.4,High,High,48,48,0,No
+SHP0411,2025-03-13,2025-03-15,2025-03-15,Pune,Delhi,2085,Bike,Delhivery,Clear,Medium,102.05,10.0,9,10.7,High,Medium,13,13,0,No
+SHP0412,2025-03-29,2025-03-29,2025-03-30,Pune,Mumbai,1560,Van,Ecom Express,Clear,Medium,94.02,10.0,10,107.2,Medium,Medium,44,44,0,No
+SHP0413,2025-03-07,2025-03-09,2025-03-10,Hyderabad,Pune,885,Van,Ecom Express,Clear,Medium,108.45,18.0,7,55.8,High,High,20,25,5,Yes
+SHP0414,2025-01-25,2025-01-26,2025-01-27,Mumbai,Kochi,477,Van,FedEx,Clear,Medium,92.31,14.0,11,83.7,High,High,45,45,0,No
+SHP0415,2025-03-15,2025-03-16,2025-03-17,Pune,Coimbatore,2382,Truck,DHL,Clear,Low,93.29,5.0,12,9.6,High,Low,36,36,0,No
+SHP0416,2025-04-03,2025-04-04,2025-04-05,Hyderabad,Hyderabad,1930,Truck,Blue Dart,Clear,Low,107.63,6.0,9,25.8,Medium,Low,35,35,0,No
+SHP0417,2025-05-15,2025-05-15,2025-05-17,Delhi,Delhi,637,Truck,Delhivery,Rainy,Low,92.53,11.0,15,1.9,Medium,Low,66,66,0,No
+SHP0418,2025-04-08,2025-04-09,2025-04-11,Mumbai,Kochi,101,Van,Blue Dart,Clear,Medium,88.53,1.0,2,55.7,Medium,High,62,62,0,No
+SHP0419,2025-06-20,2025-06-22,2025-06-22,Chennai,Bengaluru,419,Bike,DHL,Clear,Low,101.83,12.0,10,97.2,High,Medium,15,15,0,No
+SHP0420,2025-05-21,2025-05-21,2025-05-22,Mumbai,Bengaluru,1682,Bike,Ecom Express,Clear,Medium,99.22,12.0,11,75.6,High,Medium,29,29,0,No
+SHP0421,2025-02-19,2025-02-20,2025-02-21,Chennai,Pune,2371,Van,Delhivery,Rainy,Low,102.58,12.0,15,51.9,High,Medium,44,44,0,No
+SHP0422,2025-04-26,2025-04-27,2025-04-27,Bengaluru,Mumbai,1963,Bike,Blue Dart,Rainy,Low,92.61,20.0,4,59.4,Medium,Low,19,19,0,No
+SHP0423,2025-03-27,2025-03-29,2025-03-31,Chennai,Hyderabad,1875,Van,DHL,Clear,Low,99.22,6.0,1,2.6,Medium,High,65,65,0,No
+SHP0424,2025-04-16,2025-04-18,2025-04-20,Mumbai,Pune,402,Van,FedEx,Clear,Medium,97.15,2.0,1,77.6,High,Low,61,61,0,No
+SHP0425,2025-03-24,2025-03-24,2025-03-24,Kochi,Coimbatore,1816,Bike,FedEx,Clear,Low,109.25,1.0,14,12.3,Medium,High,12,12,0,No
+SHP0426,2025-03-22,2025-03-22,2025-03-22,Kochi,Bengaluru,1620,Van,DHL,Clear,Low,96.9,16.0,2,60.0,Medium,High,16,16,0,No
+SHP0427,2025-06-03,2025-06-03,2025-06-05,Kochi,Delhi,524,Bike,DHL,Rainy,Medium,106.17,10.0,15,107.8,Medium,High,61,61,0,No
+SHP0428,2025-04-30,2025-05-01,2025-05-03,Mumbai,Kochi,473,Bike,DHL,Clear,Medium,97.47,2.0,15,66.5,High,High,51,51,0,No
+SHP0429,2025-02-07,2025-02-09,2025-02-09,Chennai,Mumbai,2007,Truck,Blue Dart,Clear,High,105.61,10.0,4,88.1,Low,High,14,20,6,Yes
+SHP0430,2025-06-30,2025-07-02,2025-07-04,Bengaluru,Mumbai,2215,Van,Ecom Express,Storm,Medium,107.5,19.0,6,18.8,Medium,Low,51,51,0,No
+SHP0431,2025-05-23,2025-05-24,2025-05-25,Chennai,Kochi,1568,Bike,DHL,Clear,Low,95.18,11.0,2,19.1,Low,Medium,43,43,0,No
+SHP0432,2025-05-19,2025-05-21,2025-05-23,Hyderabad,Coimbatore,215,Truck,Blue Dart,Clear,Low,107.52,15.0,3,97.3,Low,Low,63,63,0,No
+SHP0433,2025-01-14,2025-01-15,2025-01-16,Pune,Hyderabad,449,Truck,Delhivery,Foggy,Low,103.54,17.0,7,82.3,High,High,40,40,0,No
+SHP0434,2025-04-25,2025-04-26,2025-04-28,Mumbai,Chennai,1080,Bike,DHL,Clear,Low,92.44,12.0,5,92.1,Medium,Medium,51,51,0,No
+SHP0435,2025-01-26,2025-01-28,2025-01-30,Bengaluru,Pune,1204,Van,Blue Dart,Foggy,Medium,91.56,18.0,2,112.0,Low,Low,63,63,0,No
+SHP0436,2025-06-20,2025-06-21,2025-06-21,Bengaluru,Chennai,391,Van,Delhivery,Clear,Medium,92.42,14.0,10,94.7,High,Medium,15,15,0,No
+SHP0437,2025-04-27,2025-04-29,2025-04-30,Delhi,Bengaluru,1533,Truck,FedEx,Rainy,Low,95.16,3.0,5,22.9,High,Medium,36,36,0,No
+SHP0438,2025-03-19,2025-03-20,2025-03-22,Delhi,Coimbatore,416,Van,FedEx,Foggy,Low,90.27,15.0,9,84.3,High,Low,48,48,0,No
+SHP0439,2025-05-11,2025-05-12,2025-05-13,Bengaluru,Kochi,831,Bike,Blue Dart,Storm,Medium,94.77,11.0,9,15.8,Medium,Medium,36,36,0,No
+SHP0440,2025-04-30,2025-05-01,2025-05-01,Chennai,Kochi,2464,Bike,DHL,Clear,High,94.04,6.0,9,98.4,Medium,Low,20,20,0,No
+SHP0441,2025-04-20,2025-04-20,2025-04-22,Mumbai,Delhi,1968,Van,Blue Dart,Storm,Medium,97.12,3.0,10,79.6,High,Medium,56,58,2,Yes
+SHP0442,2025-06-12,2025-06-13,2025-06-14,Coimbatore,Kochi,1547,Bike,Delhivery,Clear,Low,100.55,17.0,11,21.0,High,High,31,31,0,No
+SHP0443,2025-05-10,2025-05-12,2025-05-13,Coimbatore,Mumbai,1794,Bike,DHL,Clear,Low,105.89,15.0,1,41.8,High,Low,43,43,0,No
+SHP0444,2025-03-02,2025-03-03,2025-03-05,Hyderabad,Mumbai,1273,Bike,DHL,Clear,Medium,96.37,3.0,15,63.5,High,Medium,46,46,0,No
+SHP0445,2025-04-03,2025-04-03,2025-04-04,Coimbatore,Pune,630,Truck,FedEx,Clear,Medium,101.76,4.0,5,44.9,Low,Medium,26,26,0,No
+SHP0446,2025-02-17,2025-02-18,2025-02-21,Hyderabad,Kochi,793,Bike,DHL,Clear,Medium,92.19,12.0,6,80.8,High,Low,72,72,0,No
+SHP0447,2025-06-13,2025-06-13,2025-06-16,Kochi,Pune,2322,Van,FedEx,Clear,Low,93.11,11.0,12,26.8,Low,High,65,65,0,No
+SHP0448,2025-06-12,2025-06-13,2025-06-15,Chennai,Kochi,2348,Bike,Delhivery,Rainy,Medium,98.95,13.0,7,94.2,High,High,64,65,1,Yes
+SHP0449,2025-02-23,2025-02-24,2025-02-25,Delhi,Delhi,199,Bike,Blue Dart,Clear,High,102.0,16.0,8,96.3,High,High,32,32,0,No
+SHP0450,2025-02-22,2025-02-23,2025-02-25,Kochi,Pune,2241,Truck,DHL,Clear,Low,94.53,7.0,15,87.7,High,Low,70,70,0,No
+SHP0451,2025-02-14,2025-02-15,2025-02-16,Kochi,Delhi,1219,Bike,FedEx,Clear,Medium,108.64,4.0,5,91.9,High,High,21,21,0,No
+SHP0452,2025-05-24,2025-05-25,2025-05-27,Pune,Mumbai,1094,Van,Blue Dart,Rainy,High,105.55,1.0,5,107.8,Low,High,58,58,0,No
+SHP0453,2025-06-15,2025-06-16,2025-06-17,Bengaluru,Pune,1204,Van,DHL,Clear,High,99.18,5.0,7,30.4,High,Medium,29,29,0,No
+SHP0454,2025-05-08,2025-05-09,2025-05-11,Delhi,Hyderabad,1549,Van,FedEx,Clear,Medium,95.25,2.0,3,29.7,Medium,High,58,68,10,Yes
+SHP0455,2025-06-26,2025-06-26,2025-06-26,Coimbatore,Pune,1014,Van,Delhivery,Foggy,High,102.64,7.0,4,80.0,High,Medium,14,14,0,No
+SHP0456,2025-05-13,2025-05-14,2025-05-14,Coimbatore,Hyderabad,818,Bike,Ecom Express,Clear,Low,107.53,9.0,13,75.9,High,High,17,17,0,No
+SHP0457,2025-02-08,2025-02-09,2025-02-10,Coimbatore,Pune,568,Van,Blue Dart,Clear,Medium,109.07,16.0,6,2.9,Medium,Medium,33,33,0,No
+SHP0458,2025-02-21,2025-02-21,2025-02-23,Bengaluru,Pune,2285,Truck,DHL,Clear,High,92.19,15.0,9,86.9,Medium,Medium,56,56,0,No
+SHP0459,2025-06-25,2025-06-25,2025-06-26,Coimbatore,Coimbatore,1731,Van,Delhivery,Clear,Medium,94.63,13.0,9,99.8,Low,Medium,31,31,0,No
+SHP0460,2025-02-15,2025-02-15,2025-02-16,Bengaluru,Chennai,886,Bike,Blue Dart,Foggy,Medium,88.35,7.0,15,58.8,High,High,39,39,0,No
+SHP0461,2025-03-06,2025-03-07,2025-03-08,Coimbatore,Mumbai,169,Bike,Blue Dart,Clear,Medium,93.35,2.0,1,107.8,High,High,45,45,0,No
+SHP0462,2025-05-30,2025-05-31,2025-06-02,Chennai,Bengaluru,587,Van,Ecom Express,Clear,Low,106.51,1.0,12,104.8,Medium,High,69,69,0,No
+SHP0463,2025-02-04,2025-02-05,2025-02-06,Kochi,Delhi,2062,Van,DHL,Clear,Medium,93.26,5.0,8,111.3,Medium,High,37,37,0,No
+SHP0464,2025-01-26,2025-01-28,2025-01-29,Mumbai,Pune,2240,Truck,DHL,Clear,High,89.04,11.0,3,4.6,Medium,Medium,25,31,6,Yes
+SHP0465,2025-06-18,2025-06-20,2025-06-22,Coimbatore,Coimbatore,914,Truck,DHL,Rainy,Low,95.57,7.0,14,25.5,Medium,Low,58,58,0,No
+SHP0466,2025-02-23,2025-02-24,2025-02-25,Hyderabad,Chennai,486,Bike,Delhivery,Clear,Medium,100.95,17.0,8,69.5,Medium,High,33,33,0,No
+SHP0467,2025-01-14,2025-01-14,2025-01-15,Pune,Kochi,1400,Truck,FedEx,Clear,Low,93.75,8.0,5,116.6,Low,Medium,39,39,0,No
+SHP0468,2025-01-05,2025-01-06,2025-01-08,Mumbai,Chennai,517,Truck,DHL,Clear,Low,108.66,4.0,5,104.5,High,Medium,49,49,0,No
+SHP0469,2025-01-15,2025-01-15,2025-01-17,Bengaluru,Mumbai,1037,Truck,Delhivery,Clear,Medium,90.52,16.0,10,98.2,High,High,67,67,0,No
+SHP0470,2025-04-28,2025-04-28,2025-04-30,Coimbatore,Hyderabad,297,Truck,Ecom Express,Clear,Low,88.17,15.0,7,30.3,High,High,58,58,0,No
+SHP0471,2025-02-01,2025-02-03,2025-02-05,Hyderabad,Pune,987,Bike,DHL,Clear,Low,95.2,11.0,10,2.8,Medium,Medium,69,69,0,No
+SHP0472,2025-06-09,2025-06-09,2025-06-09,Hyderabad,Delhi,2098,Bike,Ecom Express,Clear,Low,91.27,11.0,9,32.5,High,High,19,19,0,No
+SHP0473,2025-03-12,2025-03-13,2025-03-14,Mumbai,Coimbatore,689,Truck,Blue Dart,Clear,Medium,103.95,20.0,3,47.7,Medium,Medium,25,25,0,No
+SHP0474,2025-05-02,2025-05-03,2025-05-04,Pune,Mumbai,683,Van,Delhivery,Rainy,High,106.17,9.0,3,106.3,High,High,39,39,0,No
+SHP0475,2025-04-28,2025-04-30,2025-05-02,Delhi,Chennai,2207,Bike,FedEx,Clear,Low,99.22,11.0,5,11.4,Low,Medium,53,53,0,No
+SHP0476,2025-05-21,2025-05-22,2025-05-24,Chennai,Bengaluru,1388,Bike,DHL,Clear,High,99.22,9.0,10,31.3,High,Low,64,64,0,No
+SHP0477,2025-06-11,2025-06-13,2025-06-14,Delhi,Delhi,1810,Truck,FedEx,Clear,Medium,102.37,11.0,6,94.0,High,Medium,46,46,0,No
+SHP0478,2025-01-26,2025-01-28,2025-01-30,Delhi,Delhi,864,Bike,DHL,Storm,High,93.15,11.0,13,5.7,High,Medium,50,55,5,Yes
+SHP0479,2025-03-31,2025-04-02,2025-04-03,Delhi,Hyderabad,814,Bike,DHL,Rainy,Low,100.16,8.0,1,29.4,High,High,29,29,0,No
+SHP0480,2025-05-02,2025-05-02,2025-05-04,Bengaluru,Chennai,2317,Bike,Delhivery,Storm,Low,106.41,15.0,1,72.5,Low,Low,49,55,6,Yes
+SHP0481,2025-03-19,2025-03-20,2025-03-22,Delhi,Pune,494,Truck,Blue Dart,Clear,Low,97.88,14.0,8,48.6,Low,Medium,69,69,0,No
+SHP0482,2025-04-09,2025-04-09,2025-04-10,Coimbatore,Bengaluru,2308,Bike,Ecom Express,Clear,Low,105.33,3.0,10,104.2,High,Medium,35,35,0,No
+SHP0483,2025-06-06,2025-06-06,2025-06-07,Kochi,Delhi,672,Van,DHL,Foggy,Low,91.2,1.0,13,33.2,Low,Medium,38,38,0,No
+SHP0484,2025-03-30,2025-03-31,2025-04-02,Bengaluru,Pune,679,Truck,Delhivery,Foggy,Medium,103.65,2.0,9,48.7,Medium,High,53,53,0,No
+SHP0485,2025-05-23,2025-05-25,2025-05-25,Mumbai,Kochi,1534,Truck,DHL,Clear,Low,105.82,10.0,9,34.3,High,Low,16,16,0,No
+SHP0486,2025-04-16,2025-04-18,2025-04-18,Chennai,Mumbai,2255,Truck,Blue Dart,Clear,High,88.23,5.0,4,90.6,Low,Medium,18,18,0,No
+SHP0487,2025-05-17,2025-05-17,2025-05-19,Delhi,Chennai,690,Truck,Delhivery,Foggy,High,94.69,11.0,12,94.1,Low,Medium,60,60,0,No
+SHP0488,2025-04-22,2025-04-22,2025-04-24,Chennai,Coimbatore,1895,Bike,Ecom Express,Clear,Medium,91.27,17.0,6,57.6,Medium,Medium,54,54,0,No
+SHP0489,2025-05-26,2025-05-26,2025-05-26,Delhi,Coimbatore,2071,Bike,DHL,Clear,Low,97.78,3.0,9,100.7,High,Medium,16,16,0,No
+SHP0490,2025-05-29,2025-05-30,2025-06-01,Bengaluru,Kochi,2222,Truck,Ecom Express,Clear,Low,95.6,7.0,3,65.3,High,Low,66,66,0,No
+SHP0491,2025-03-03,2025-03-03,2025-03-04,Kochi,Delhi,1034,Bike,Ecom Express,Clear,Low,96.57,10.0,12,36.3,High,High,29,29,0,No
+SHP0492,2025-06-26,2025-06-28,2025-06-29,Coimbatore,Pune,745,Truck,Ecom Express,Clear,Medium,107.34,13.0,14,86.8,Medium,Low,30,30,0,No
+SHP0493,2025-03-01,2025-03-02,2025-03-03,Pune,Kochi,1562,Bike,DHL,Rainy,High,108.81,11.0,15,40.9,High,Medium,19,25,6,Yes
+SHP0494,2025-03-20,2025-03-20,2025-03-22,Pune,Mumbai,770,Bike,DHL,Rainy,Low,88.05,3.0,4,119.9,High,Medium,66,66,0,No
+SHP0495,2025-03-26,2025-03-27,2025-03-28,Kochi,Delhi,2241,Truck,Delhivery,Clear,High,97.16,18.0,5,30.9,Medium,Low,28,28,0,No
+SHP0496,2025-05-29,2025-05-29,2025-05-30,Delhi,Pune,1019,Truck,Blue Dart,Clear,Medium,109.08,4.0,12,119.7,Medium,Medium,41,41,0,No
+SHP0497,2025-03-02,2025-03-02,2025-03-03,Kochi,Mumbai,2231,Truck,DHL,Rainy,High,99.94,16.0,14,69.2,Low,Medium,33,33,0,No
+SHP0498,2025-03-29,2025-03-29,2025-03-30,Hyderabad,Hyderabad,1722,Van,FedEx,Clear,Medium,105.77,7.0,14,81.7,High,Low,39,41,2,Yes
+SHP0499,2025-01-02,2025-01-02,2025-01-03,Bengaluru,Coimbatore,1543,Truck,DHL,Clear,Low,102.07,8.0,4,13.4,Low,Low,28,28,0,No
+SHP0500,2025-04-23,2025-04-25,2025-04-26,Coimbatore,Hyderabad,513,Van,FedEx,Clear,Low,105.52,6.0,3,64.5,High,High,42,42,0,No
+SHP0501,2025-01-25,2025-01-26,2025-01-28,Hyderabad,Bengaluru,2348,Bike,FedEx,Foggy,Low,98.4,8.0,8,45.6,Low,High,59,59,0,No
+SHP0502,2025-04-19,2025-04-20,2025-04-20,Hyderabad,Pune,812,Van,Blue Dart,Foggy,Low,101.11,20.0,14,88.7,Low,Medium,18,18,0,No
+SHP0503,2025-06-26,2025-06-27,2025-06-29,Pune,Bengaluru,2112,Truck,Delhivery,Foggy,Low,90.59,5.0,3,89.5,High,High,53,53,0,No
+SHP0504,2025-04-30,2025-04-30,2025-05-01,Hyderabad,Mumbai,1701,Van,FedEx,Clear,Low,95.16,7.0,4,43.3,High,Low,39,39,0,No
+SHP0505,2025-05-19,2025-05-20,2025-05-21,Chennai,Chennai,876,Bike,Delhivery,Rainy,Low,88.3,11.0,12,97.2,Low,Low,27,27,0,No
+SHP0506,2025-04-10,2025-04-12,2025-04-14,Coimbatore,Hyderabad,1774,Bike,DHL,Rainy,Low,91.47,1.0,14,80.9,High,Medium,65,65,0,No
+SHP0507,2025-03-22,2025-03-24,2025-03-25,Pune,Pune,1144,Truck,DHL,Rainy,High,104.96,1.0,2,108.4,Low,High,41,46,5,Yes
+SHP0508,2025-04-17,2025-04-17,2025-04-19,Chennai,Kochi,2014,Truck,Ecom Express,Rainy,Medium,106.24,4.0,9,114.7,Medium,Low,62,62,0,No
+SHP0509,2025-01-31,2025-02-02,2025-02-03,Hyderabad,Chennai,1380,Truck,Blue Dart,Clear,Medium,104.51,14.0,4,21.3,Medium,Medium,45,45,0,No
+SHP0510,2025-01-16,2025-01-17,2025-01-19,Chennai,Mumbai,1831,Van,FedEx,Rainy,Medium,92.53,16.0,8,84.5,Low,Medium,64,69,5,Yes
+SHP0511,2025-01-11,2025-01-12,2025-01-14,Bengaluru,Bengaluru,1638,Van,Ecom Express,Clear,Low,90.71,13.0,1,103.7,Low,High,48,48,0,No
+SHP0512,2025-06-27,2025-06-29,2025-07-01,Kochi,Kochi,181,Truck,Delhivery,Clear,Medium,95.6,20.0,11,103.8,High,Medium,64,64,0,No
+SHP0513,2025-02-14,2025-02-15,2025-02-17,Coimbatore,Delhi,1132,Bike,Ecom Express,Storm,Medium,100.87,10.0,13,66.5,High,Low,66,66,0,No
+SHP0514,2025-05-19,2025-05-21,2025-05-23,Hyderabad,Coimbatore,568,Truck,DHL,Clear,High,99.93,5.0,6,46.2,Low,Medium,59,59,0,No
+SHP0515,2025-01-01,2025-01-02,2025-01-03,Hyderabad,Chennai,1048,Bike,Delhivery,Foggy,Low,104.24,12.0,8,79.7,High,Low,28,28,0,No
+SHP0516,2025-01-21,2025-01-22,2025-01-24,Coimbatore,Bengaluru,1922,Truck,Delhivery,Rainy,Medium,92.05,5.0,9,81.0,High,High,42,51,9,Yes
+SHP0517,2025-06-08,2025-06-09,2025-06-11,Delhi,Bengaluru,2222,Truck,Blue Dart,Clear,Low,99.22,19.0,2,24.4,Medium,Medium,65,65,0,No
+SHP0518,2025-02-20,2025-02-21,2025-02-22,Bengaluru,Kochi,1709,Bike,Blue Dart,Clear,Medium,91.58,9.0,14,33.7,High,High,26,26,0,No
+SHP0519,2025-06-13,2025-06-13,2025-06-14,Mumbai,Hyderabad,2199,Truck,FedEx,Rainy,Medium,89.69,16.0,6,83.5,Medium,High,25,25,0,No
+SHP0520,2025-06-19,2025-06-19,2025-06-19,Bengaluru,Bengaluru,947,Van,Blue Dart,Clear,High,108.57,1.0,7,63.8,Medium,Medium,13,13,0,No
+SHP0521,2025-04-12,2025-04-14,2025-04-16,Chennai,Delhi,1783,Truck,Blue Dart,Clear,High,91.62,6.0,7,53.0,Low,Medium,56,56,0,No
+SHP0522,2025-05-01,2025-05-01,2025-05-03,Kochi,Delhi,345,Bike,FedEx,Clear,Low,103.31,9.0,1,53.9,Medium,High,57,57,0,No
+SHP0523,2025-01-07,2025-01-09,2025-01-10,Hyderabad,Coimbatore,1975,Van,Delhivery,Clear,Medium,98.52,4.0,5,63.8,Medium,High,31,31,0,No
+SHP0524,2025-02-04,2025-02-05,2025-02-06,Pune,Pune,125,Bike,FedEx,Clear,Low,98.85,10.0,13,98.5,Low,Low,35,35,0,No
+SHP0525,2025-02-22,2025-02-23,2025-02-25,Chennai,Mumbai,971,Van,DHL,Clear,Low,103.85,15.0,3,64.4,High,High,48,48,0,No
+SHP0526,2025-01-18,2025-01-20,2025-01-21,Pune,Mumbai,1312,Van,Ecom Express,Clear,Medium,107.67,13.0,4,58.4,Low,Medium,30,30,0,No
+SHP0527,2025-05-21,2025-05-21,2025-05-22,Delhi,Bengaluru,911,Truck,DHL,Clear,High,95.85,17.0,14,27.3,Low,Medium,38,38,0,No
+SHP0528,2025-04-05,2025-04-06,2025-04-08,Mumbai,Coimbatore,667,Bike,Blue Dart,Foggy,Low,92.94,6.0,5,56.5,Low,Medium,65,65,0,No
+SHP0529,2025-03-09,2025-03-11,2025-03-13,Chennai,Delhi,1010,Bike,Blue Dart,Clear,Medium,108.07,4.0,11,16.9,High,High,67,67,0,No
+SHP0530,2025-04-28,2025-04-28,2025-04-30,Delhi,Chennai,1975,Van,FedEx,Clear,Low,89.52,18.0,7,30.9,Low,Medium,62,62,0,No
+SHP0531,2025-01-30,2025-01-30,2025-02-01,Pune,Coimbatore,1060,Van,Ecom Express,Clear,High,96.33,15.0,3,22.7,Medium,Medium,68,68,0,No
+SHP0532,2025-01-04,2025-01-06,2025-01-07,Bengaluru,Mumbai,2028,Truck,DHL,Clear,Medium,95.12,6.0,11,9.6,Medium,High,39,39,0,No
+SHP0533,2025-04-01,2025-04-01,2025-04-02,Coimbatore,Pune,190,Truck,Delhivery,Rainy,Low,103.21,11.0,2,48.3,Medium,Low,44,44,0,No
+SHP0534,2025-03-02,2025-03-03,2025-03-04,Mumbai,Coimbatore,2486,Truck,Blue Dart,Clear,High,92.75,12.0,3,1.1,Low,High,33,33,0,No
+SHP0535,2025-06-26,2025-06-26,2025-06-28,Bengaluru,Bengaluru,90,Van,Blue Dart,Clear,Low,100.37,9.0,10,99.5,Low,High,48,48,0,No
+SHP0536,2025-02-20,2025-02-22,2025-02-22,Hyderabad,Chennai,1775,Truck,DHL,Clear,Medium,94.35,4.0,12,95.7,High,Medium,19,23,4,Yes
+SHP0537,2025-04-02,2025-04-03,2025-04-05,Pune,Kochi,183,Van,Ecom Express,Clear,Low,96.38,15.0,10,76.8,Low,Low,48,48,0,No
+SHP0538,2025-05-30,2025-05-31,2025-05-31,Coimbatore,Coimbatore,2436,Bike,DHL,Clear,Medium,94.35,17.0,5,16.1,Low,High,13,13,0,No
+SHP0539,2025-02-27,2025-02-28,2025-02-28,Pune,Mumbai,2096,Van,DHL,Clear,Low,100.91,10.0,10,3.5,High,Medium,20,20,0,No
+SHP0540,2025-03-28,2025-03-30,2025-03-31,Bengaluru,Coimbatore,1858,Bike,DHL,Clear,Low,90.57,11.0,9,31.2,Low,Medium,36,36,0,No
+SHP0541,2025-06-13,2025-06-15,2025-06-17,Pune,Delhi,2396,Truck,FedEx,Clear,Medium,89.18,14.0,8,47.5,High,Medium,56,56,0,No
+SHP0542,2025-02-20,2025-02-20,2025-02-22,Bengaluru,Kochi,129,Truck,Delhivery,Clear,Medium,103.42,8.0,10,12.7,High,High,71,71,0,No
+SHP0543,2025-01-12,2025-01-12,2025-01-14,Bengaluru,Bengaluru,1618,Bike,Blue Dart,Clear,Medium,92.24,5.0,14,111.0,High,Low,50,50,0,No
+SHP0544,2025-03-10,2025-03-11,2025-03-13,Chennai,Bengaluru,1737,Truck,Ecom Express,Clear,Low,106.62,19.0,13,74.3,Low,High,67,67,0,No
+SHP0545,2025-05-28,2025-05-29,2025-05-31,Mumbai,Hyderabad,794,Truck,DHL,Clear,High,105.3,15.0,10,65.4,Medium,Medium,69,69,0,No
+SHP0546,2025-01-21,2025-01-22,2025-01-24,Pune,Delhi,759,Bike,Delhivery,Rainy,Medium,103.62,5.0,8,67.9,Medium,Medium,58,58,0,No
+SHP0547,2025-05-19,2025-05-19,2025-05-21,Delhi,Coimbatore,706,Truck,Delhivery,Clear,Medium,107.25,13.0,11,37.0,Low,Low,54,54,0,No
+SHP0548,2025-05-05,2025-05-05,2025-05-07,Mumbai,Hyderabad,1363,Truck,FedEx,Clear,Medium,90.84,14.0,5,35.5,Low,High,51,51,0,No
+SHP0549,2025-05-11,2025-05-13,2025-05-14,Delhi,Bengaluru,1955,Bike,Delhivery,Clear,Low,91.48,1.0,14,29.4,Medium,Low,47,47,0,No
+SHP0550,2025-06-16,2025-06-16,2025-06-18,Kochi,Pune,1145,Van,Ecom Express,Clear,Medium,89.69,8.0,15,68.8,Medium,Medium,65,65,0,No
+SHP0551,2025-04-22,2025-04-24,2025-04-25,Hyderabad,Chennai,2141,Van,Delhivery,Foggy,Low,106.5,3.0,13,80.6,Medium,Low,34,34,0,No
+SHP0552,2025-06-09,2025-06-11,2025-06-11,Bengaluru,Coimbatore,1441,Truck,Delhivery,Clear,Medium,108.99,4.0,14,111.8,Low,High,18,18,0,No
+SHP0553,2025-06-03,2025-06-03,2025-06-04,Delhi,Pune,331,Bike,Delhivery,Rainy,Medium,107.69,13.0,6,25.8,High,High,25,25,0,No
+SHP0554,2025-06-17,2025-06-19,2025-06-21,Chennai,Mumbai,354,Bike,Blue Dart,Clear,Low,89.35,12.0,9,61.9,High,Low,58,58,0,No
+SHP0555,2025-02-03,2025-02-04,2025-02-05,Hyderabad,Pune,603,Truck,Delhivery,Foggy,Medium,98.59,15.0,12,93.9,Medium,Medium,47,47,0,No
+SHP0556,2025-05-18,2025-05-18,2025-05-18,Pune,Kochi,265,Van,DHL,Clear,Low,99.72,11.0,11,106.6,High,Medium,16,16,0,No
+SHP0557,2025-05-22,2025-05-23,2025-05-24,Kochi,Kochi,2202,Truck,DHL,Rainy,High,96.97,5.0,15,16.9,High,Low,25,25,0,No
+SHP0558,2025-06-16,2025-06-18,2025-06-18,Kochi,Pune,648,Van,Ecom Express,Foggy,Medium,99.22,11.0,1,114.4,Low,High,18,18,0,No
+SHP0559,2025-02-03,2025-02-05,2025-02-06,Delhi,Kochi,1488,Truck,Delhivery,Clear,Low,99.8,12.0,2,34.1,High,Medium,34,34,0,No
+SHP0560,2025-04-16,2025-04-18,2025-04-19,Kochi,Kochi,1402,Truck,Delhivery,Clear,Medium,90.47,12.0,3,42.2,High,Low,47,47,0,No
+SHP0561,2025-06-19,2025-06-20,2025-06-21,Delhi,Bengaluru,1007,Truck,FedEx,Foggy,Low,97.43,6.0,10,92.0,High,Medium,27,27,0,No
+SHP0562,2025-01-24,2025-01-25,2025-01-27,Kochi,Bengaluru,1998,Van,Delhivery,Foggy,Low,96.18,3.0,9,118.9,Low,Low,52,52,0,No
+SHP0563,2025-02-02,2025-02-02,2025-02-04,Kochi,Chennai,2136,Truck,Blue Dart,Clear,Low,109.47,15.0,14,34.8,Medium,High,67,67,0,No
+SHP0564,2025-03-22,2025-03-23,2025-03-24,Bengaluru,Delhi,614,Van,Ecom Express,Clear,Low,100.81,16.0,13,35.6,High,High,47,47,0,No
+SHP0565,2025-03-12,2025-03-12,2025-03-13,Hyderabad,Coimbatore,354,Bike,Blue Dart,Clear,Medium,96.28,11.0,9,37.0,Low,Low,47,47,0,No
+SHP0566,2025-02-25,2025-02-27,2025-03-01,Bengaluru,Coimbatore,616,Van,FedEx,Clear,Low,103.48,18.0,1,50.7,High,High,57,57,0,No
+SHP0567,2025-01-12,2025-01-13,2025-01-16,Kochi,Chennai,2424,Bike,Blue Dart,Foggy,Low,99.88,6.0,3,88.4,Low,High,72,72,0,No
+SHP0568,2025-05-10,2025-05-10,2025-05-12,Kochi,Hyderabad,1642,Truck,FedEx,Clear,Low,109.08,20.0,8,104.4,Low,Low,53,53,0,No
+SHP0569,2025-05-02,2025-05-02,2025-05-04,Chennai,Coimbatore,937,Truck,FedEx,Clear,Medium,103.18,11.0,10,10.4,Medium,High,49,49,0,No
+SHP0570,2025-03-17,2025-03-18,2025-03-20,Mumbai,Delhi,229,Van,DHL,Clear,High,109.31,19.0,3,40.9,Low,High,64,64,0,No
+SHP0571,2025-05-05,2025-05-07,2025-05-09,Mumbai,Chennai,2441,Truck,Blue Dart,Clear,Low,98.22,11.0,2,63.9,High,Low,62,62,0,No
+SHP0572,2025-01-10,2025-01-12,2025-01-14,Chennai,Pune,971,Bike,Ecom Express,Clear,Low,90.43,14.0,7,55.7,Medium,Low,60,60,0,No
+SHP0573,2025-06-26,2025-06-28,2025-06-30,Pune,Pune,506,Truck,Ecom Express,Rainy,Low,90.03,11.0,9,90.6,High,High,52,52,0,No
+SHP0574,2025-02-16,2025-02-17,2025-02-20,Mumbai,Coimbatore,1962,Van,Delhivery,Rainy,Medium,99.22,16.0,8,47.3,Medium,Medium,66,72,6,Yes
+SHP0575,2025-02-27,2025-02-28,2025-03-02,Mumbai,Pune,1832,Van,Ecom Express,Rainy,Low,94.36,16.0,3,25.2,Low,Low,54,54,0,No
+SHP0576,2025-02-22,2025-02-23,2025-02-23,Pune,Hyderabad,676,Bike,Delhivery,Foggy,Low,92.14,2.0,8,67.3,High,Low,21,21,0,No
+SHP0577,2025-01-29,2025-01-31,2025-02-02,Hyderabad,Hyderabad,2179,Van,Blue Dart,Clear,Medium,89.87,18.0,12,97.3,Low,High,63,63,0,No
+SHP0578,2025-04-17,2025-04-17,2025-04-18,Delhi,Bengaluru,1208,Bike,FedEx,Storm,Medium,93.81,18.0,2,63.9,High,Low,44,44,0,No
+SHP0579,2025-02-13,2025-02-14,2025-02-16,Chennai,Hyderabad,709,Truck,DHL,Clear,Medium,88.77,12.0,13,7.3,Low,Medium,58,58,0,No
+SHP0580,2025-01-02,2025-01-04,2025-01-05,Coimbatore,Bengaluru,557,Van,Ecom Express,Clear,Low,106.56,16.0,3,59.6,Low,Low,44,44,0,No
+SHP0581,2025-05-25,2025-05-27,2025-05-27,Pune,Chennai,2208,Van,DHL,Clear,Low,104.89,8.0,10,112.4,Medium,Low,19,19,0,No
+SHP0582,2025-04-03,2025-04-04,2025-04-06,Delhi,Hyderabad,2129,Truck,Delhivery,Clear,High,105.94,13.0,14,2.4,High,High,71,71,0,No
+SHP0583,2025-03-10,2025-03-12,2025-03-13,Bengaluru,Hyderabad,387,Van,Ecom Express,Clear,Medium,103.4,18.0,8,25.1,Low,Medium,42,42,0,No
+SHP0584,2025-06-08,2025-06-09,2025-06-10,Bengaluru,Coimbatore,65,Van,Delhivery,Rainy,Low,99.18,1.0,9,74.9,Low,Low,47,47,0,No
+SHP0585,2025-05-08,2025-05-08,2025-05-09,Delhi,Mumbai,1296,Truck,Ecom Express,Clear,Low,103.11,1.0,8,47.6,Medium,High,37,37,0,No
+SHP0586,2025-02-12,2025-02-14,2025-02-15,Mumbai,Delhi,2205,Van,Blue Dart,Clear,Low,106.61,11.0,12,33.5,Low,High,43,43,0,No
+SHP0587,2025-06-13,2025-06-15,2025-06-16,Mumbai,Pune,790,Van,DHL,Rainy,Low,89.71,10.0,5,54.8,Low,Low,40,40,0,No
+SHP0588,2025-03-18,2025-03-20,2025-03-22,Pune,Chennai,1734,Truck,DHL,Foggy,Low,88.1,14.0,5,49.9,Low,Low,71,71,0,No
+SHP0589,2025-05-24,2025-05-26,2025-05-28,Chennai,Bengaluru,835,Bike,Blue Dart,Rainy,Medium,103.19,17.0,6,27.7,Medium,High,65,65,0,No
+SHP0590,2025-04-23,2025-04-25,2025-04-26,Bengaluru,Coimbatore,776,Bike,Blue Dart,Clear,Low,93.86,3.0,12,15.9,High,High,42,43,1,Yes
+SHP0591,2025-03-22,2025-03-24,2025-03-25,Delhi,Delhi,2408,Van,FedEx,Storm,Medium,106.77,17.0,11,107.0,High,Low,36,36,0,No
+SHP0592,2025-02-16,2025-02-18,2025-02-18,Pune,Bengaluru,2462,Truck,FedEx,Clear,Medium,107.37,10.0,10,73.2,Medium,Medium,18,18,0,No
+SHP0593,2025-04-27,2025-04-27,2025-04-28,Bengaluru,Chennai,2253,Truck,Blue Dart,Rainy,Medium,103.5,10.0,1,108.6,High,Medium,40,43,3,Yes
+SHP0594,2025-03-15,2025-03-16,2025-03-17,Hyderabad,Bengaluru,2097,Bike,Delhivery,Clear,Low,108.31,1.0,3,15.1,Low,High,44,44,0,No
+SHP0595,2025-01-11,2025-01-13,2025-01-14,Bengaluru,Coimbatore,2067,Truck,DHL,Rainy,Medium,109.0,4.0,4,15.6,High,Low,31,38,7,Yes
+SHP0596,2025-05-30,2025-05-30,2025-06-01,Mumbai,Kochi,1787,Van,Blue Dart,Clear,Low,96.5,10.0,11,78.5,High,Low,54,54,0,No
+SHP0597,2025-01-16,2025-01-17,2025-01-19,Delhi,Mumbai,2159,Bike,Blue Dart,Clear,Medium,98.07,18.0,7,62.7,High,Low,59,59,0,No
+SHP0598,2025-02-23,2025-02-25,2025-02-25,Coimbatore,Chennai,2131,Bike,DHL,Rainy,Medium,105.25,15.0,11,51.7,High,Medium,15,15,0,No
+SHP0599,2025-04-16,2025-04-17,2025-04-18,Delhi,Pune,1222,Bike,Ecom Express,Clear,Medium,108.34,15.0,3,92.5,Medium,Medium,30,30,0,No
+SHP0600,2025-05-14,2025-05-14,2025-05-16,Pune,Coimbatore,1360,Bike,FedEx,Rainy,Medium,107.67,14.0,15,60.6,Medium,Low,50,50,0,No
+SHP0601,2025-04-05,2025-04-05,2025-04-07,Coimbatore,Hyderabad,78,Bike,FedEx,Clear,Low,92.96,6.0,6,82.5,Medium,Medium,70,70,0,No
+SHP0602,2025-01-07,2025-01-07,2025-01-09,Chennai,Mumbai,1253,Truck,DHL,Foggy,Low,94.23,5.0,7,76.2,High,Low,37,37,0,No
+SHP0603,2025-06-08,2025-06-10,2025-06-12,Mumbai,Bengaluru,368,Truck,Ecom Express,Rainy,Low,103.93,6.0,4,23.0,Low,Low,62,62,0,No
+SHP0604,2025-01-23,2025-01-24,2025-01-24,Bengaluru,Chennai,676,Bike,Delhivery,Storm,Low,105.57,3.0,6,90.0,Low,Low,20,20,0,No
+SHP0605,2025-05-21,2025-05-23,2025-05-24,Mumbai,Bengaluru,566,Truck,Blue Dart,Clear,Medium,103.96,13.0,1,71.2,High,Medium,24,24,0,No
+SHP0606,2025-02-10,2025-02-12,2025-02-14,Chennai,Hyderabad,148,Bike,Delhivery,Clear,Low,107.35,12.0,3,78.3,High,High,52,52,0,No
+SHP0607,2025-05-13,2025-05-14,2025-05-16,Chennai,Mumbai,2056,Van,Blue Dart,Storm,Low,107.48,14.0,8,27.3,High,Low,43,43,0,No
+SHP0608,2025-01-22,2025-01-24,2025-01-25,Coimbatore,Bengaluru,937,Van,DHL,Rainy,Medium,88.67,15.0,3,48.9,Medium,High,36,36,0,No
+SHP0609,2025-02-07,2025-02-09,2025-02-11,Hyderabad,Mumbai,2383,Truck,Delhivery,Clear,Medium,103.52,5.0,12,92.5,High,Medium,63,63,0,No
+SHP0610,2025-05-05,2025-05-06,2025-05-08,Pune,Bengaluru,1691,Van,FedEx,Foggy,Low,103.9,2.0,2,104.1,Low,High,61,61,0,No
+SHP0611,2025-06-01,2025-06-01,2025-06-01,Kochi,Hyderabad,2282,Bike,Delhivery,Clear,Low,108.61,6.0,9,22.2,Medium,Medium,21,21,0,No
+SHP0612,2025-06-18,2025-06-18,2025-06-18,Delhi,Pune,373,Bike,Blue Dart,Clear,Low,88.67,6.0,2,23.4,Low,Medium,20,20,0,No
+SHP0613,2025-01-11,2025-01-11,2025-01-13,Chennai,Kochi,2422,Truck,Blue Dart,Clear,Low,99.87,2.0,6,112.0,Medium,High,62,62,0,No
+SHP0614,2025-01-07,2025-01-09,2025-01-10,Kochi,Bengaluru,1967,Van,Blue Dart,Clear,Low,109.71,18.0,7,98.3,High,Medium,45,45,0,No
+SHP0615,2025-04-12,2025-04-14,2025-04-15,Chennai,Mumbai,97,Truck,Delhivery,Clear,Medium,95.75,11.0,12,14.7,Low,Low,24,24,0,No
+SHP0616,2025-03-31,2025-04-02,2025-04-05,Pune,Pune,325,Truck,DHL,Foggy,Low,89.83,1.0,9,47.9,High,High,66,66,0,No
+SHP0617,2025-04-18,2025-04-18,2025-04-18,Coimbatore,Kochi,2375,Van,Ecom Express,Clear,Low,90.74,11.0,2,68.6,Low,Medium,23,23,0,No
+SHP0618,2025-04-03,2025-04-05,2025-04-08,Mumbai,Chennai,2031,Van,Delhivery,Clear,High,99.22,11.0,12,65.3,High,Medium,69,74,5,Yes
+SHP0619,2025-04-18,2025-04-20,2025-04-21,Kochi,Pune,649,Bike,DHL,Clear,Medium,100.07,11.0,3,70.8,High,Low,24,24,0,No
+SHP0620,2025-01-24,2025-01-24,2025-01-25,Delhi,Mumbai,1607,Bike,Blue Dart,Rainy,High,93.16,2.0,6,111.1,Low,High,35,35,0,No
+SHP0621,2025-05-30,2025-05-30,2025-06-01,Coimbatore,Pune,2044,Truck,Delhivery,Rainy,Low,103.22,12.0,3,97.4,Medium,Medium,56,56,0,No
+SHP0622,2025-04-03,2025-04-04,2025-04-06,Kochi,Coimbatore,531,Truck,DHL,Clear,Medium,103.33,16.0,6,62.5,Low,High,55,55,0,No
+SHP0623,2025-01-11,2025-01-12,2025-01-12,Pune,Pune,838,Bike,Delhivery,Clear,Low,88.41,5.0,4,11.0,High,Medium,23,23,0,No
+SHP0624,2025-01-27,2025-01-27,2025-01-29,Kochi,Mumbai,2392,Truck,DHL,Foggy,High,97.76,2.0,7,88.3,High,High,63,63,0,No
+SHP0625,2025-02-03,2025-02-03,2025-02-05,Hyderabad,Coimbatore,1220,Truck,Delhivery,Clear,Medium,99.22,16.0,5,75.6,High,High,60,60,0,No
+SHP0626,2025-02-20,2025-02-22,2025-02-25,Coimbatore,Bengaluru,256,Truck,Ecom Express,Clear,Medium,104.44,1.0,7,3.4,Low,High,72,72,0,No
+SHP0627,2025-03-06,2025-03-06,2025-03-08,Pune,Bengaluru,2424,Bike,DHL,Foggy,Medium,102.55,11.0,9,73.1,High,Low,63,63,0,No
+SHP0628,2025-06-02,2025-06-03,2025-06-04,Chennai,Bengaluru,960,Van,FedEx,Clear,Medium,93.77,15.0,15,43.3,High,High,30,30,0,No
+SHP0629,2025-05-21,2025-05-22,2025-05-23,Kochi,Delhi,1092,Bike,Blue Dart,Clear,Low,92.43,11.0,3,82.4,Low,Medium,34,34,0,No
+SHP0630,2025-04-28,2025-04-28,2025-04-28,Kochi,Delhi,1364,Bike,FedEx,Clear,Medium,102.46,16.0,3,63.5,Medium,Low,20,20,0,No
+SHP0631,2025-01-16,2025-01-18,2025-01-19,Chennai,Mumbai,2337,Bike,Delhivery,Rainy,Medium,99.51,15.0,4,116.2,Medium,Low,37,40,3,Yes
+SHP0632,2025-05-05,2025-05-05,2025-05-06,Pune,Mumbai,2041,Bike,Blue Dart,Storm,High,103.0,13.0,15,52.2,Low,Low,16,16,0,No
+SHP0633,2025-03-23,2025-03-24,2025-03-26,Chennai,Pune,1751,Bike,Ecom Express,Rainy,High,88.73,13.0,14,41.4,High,High,60,64,4,Yes
+SHP0634,2025-03-23,2025-03-24,2025-03-25,Delhi,Delhi,1278,Van,FedEx,Rainy,High,101.58,6.0,8,19.0,Low,High,35,35,0,No
+SHP0635,2025-01-25,2025-01-27,2025-01-28,Delhi,Mumbai,670,Bike,FedEx,Clear,Low,94.98,19.0,2,30.0,Medium,High,36,36,0,No
+SHP0636,2025-02-07,2025-02-07,2025-02-09,Hyderabad,Delhi,983,Bike,DHL,Clear,Low,99.22,11.0,12,58.3,Medium,Medium,48,48,0,No
+SHP0637,2025-04-01,2025-04-03,2025-04-03,Coimbatore,Coimbatore,135,Bike,FedEx,Clear,Medium,109.84,16.0,2,28.0,High,Low,12,12,0,No
+SHP0638,2025-06-10,2025-06-11,2025-06-13,Bengaluru,Chennai,273,Van,Ecom Express,Clear,Low,108.85,10.0,7,15.9,Low,Medium,51,51,0,No
+SHP0639,2025-02-13,2025-02-15,2025-02-17,Chennai,Chennai,1871,Truck,FedEx,Rainy,Medium,94.82,3.0,3,17.5,Low,Medium,45,56,11,Yes
+SHP0640,2025-04-29,2025-05-01,2025-05-01,Chennai,Delhi,339,Truck,Blue Dart,Clear,Medium,91.34,16.0,12,5.5,Low,High,20,20,0,No
+SHP0641,2025-06-08,2025-06-09,2025-06-10,Bengaluru,Delhi,143,Van,Ecom Express,Clear,Low,95.24,11.0,13,97.1,Medium,Medium,32,32,0,No
+SHP0642,2025-02-26,2025-02-26,2025-02-28,Coimbatore,Mumbai,1801,Truck,FedEx,Clear,Medium,93.79,5.0,12,96.4,Medium,Medium,63,63,0,No
+SHP0643,2025-06-30,2025-06-30,2025-07-01,Hyderabad,Chennai,2227,Van,FedEx,Storm,Low,99.22,17.0,1,84.9,Low,High,33,33,0,No
+SHP0644,2025-06-22,2025-06-23,2025-06-25,Hyderabad,Kochi,2049,Van,Delhivery,Rainy,Low,99.22,16.0,8,81.7,High,Medium,48,48,0,No
+SHP0645,2025-03-27,2025-03-29,2025-03-30,Bengaluru,Kochi,911,Van,FedEx,Clear,Medium,107.65,1.0,10,4.5,High,Medium,36,36,0,No
+SHP0646,2025-05-13,2025-05-13,2025-05-14,Bengaluru,Mumbai,2393,Bike,Blue Dart,Clear,Low,103.87,2.0,4,73.1,Medium,High,37,37,0,No
+SHP0647,2025-04-04,2025-04-05,2025-04-06,Chennai,Kochi,1924,Bike,Ecom Express,Clear,Medium,104.81,6.0,11,88.9,Medium,High,27,27,0,No
+SHP0648,2025-06-23,2025-06-23,2025-06-25,Mumbai,Chennai,1563,Van,DHL,Rainy,Medium,99.55,4.0,11,27.2,High,Medium,49,54,5,Yes
+SHP0649,2025-05-05,2025-05-06,2025-05-07,Pune,Hyderabad,1649,Van,Blue Dart,Clear,High,106.65,12.0,1,22.3,Low,High,27,27,0,No
+SHP0650,2025-05-11,2025-05-13,2025-05-15,Mumbai,Delhi,2325,Truck,Ecom Express,Clear,Medium,102.13,13.0,8,88.0,High,Low,67,67,0,No
+SHP0651,2025-01-01,2025-01-02,2025-01-02,Pune,Mumbai,2406,Bike,FedEx,Clear,Low,92.32,11.0,10,101.2,High,High,15,15,0,No
+SHP0652,2025-05-29,2025-05-30,2025-05-31,Kochi,Pune,2297,Truck,FedEx,Rainy,Low,101.12,14.0,1,99.1,Low,Medium,45,45,0,No
+SHP0653,2025-05-27,2025-05-27,2025-05-28,Delhi,Delhi,2017,Van,Ecom Express,Rainy,Low,107.04,4.0,11,21.0,Medium,Low,28,30,2,Yes
+SHP0654,2025-04-06,2025-04-06,2025-04-06,Coimbatore,Bengaluru,1346,Truck,DHL,Clear,Medium,95.04,10.0,6,8.3,Low,High,21,21,0,No
+SHP0655,2025-01-26,2025-01-26,2025-01-26,Chennai,Coimbatore,1698,Bike,Delhivery,Clear,Low,99.24,12.0,11,112.4,Medium,Medium,17,17,0,No
+SHP0656,2025-04-14,2025-04-16,2025-04-17,Mumbai,Coimbatore,2241,Truck,Delhivery,Storm,Low,90.41,13.0,10,92.9,Low,High,39,39,0,No
+SHP0657,2025-05-05,2025-05-07,2025-05-09,Delhi,Pune,818,Van,FedEx,Clear,Medium,108.49,8.0,12,24.5,Medium,High,65,65,0,No
+SHP0658,2025-05-06,2025-05-06,2025-05-08,Chennai,Mumbai,1665,Bike,Ecom Express,Clear,Medium,96.76,10.0,12,60.1,Medium,Medium,56,56,0,No
+SHP0659,2025-03-06,2025-03-07,2025-03-10,Bengaluru,Bengaluru,2498,Truck,Ecom Express,Rainy,High,90.18,8.0,11,114.7,Medium,Medium,72,72,0,No
+SHP0660,2025-01-27,2025-01-29,2025-01-29,Bengaluru,Delhi,1366,Van,Ecom Express,Clear,High,89.15,15.0,11,70.2,Low,Low,17,17,0,No
+SHP0661,2025-02-18,2025-02-19,2025-02-21,Chennai,Bengaluru,701,Van,Blue Dart,Clear,Low,103.1,4.0,7,26.7,Low,Low,50,50,0,No
+SHP0662,2025-02-04,2025-02-04,2025-02-05,Pune,Bengaluru,2262,Truck,DHL,Clear,Low,91.32,1.0,7,114.3,Medium,Low,44,44,0,No
+SHP0663,2025-01-30,2025-02-01,2025-02-01,Coimbatore,Hyderabad,2157,Bike,Ecom Express,Foggy,Low,107.96,3.0,15,40.0,Medium,Low,16,19,3,Yes
+SHP0664,2025-05-12,2025-05-13,2025-05-13,Hyderabad,Hyderabad,593,Van,Blue Dart,Clear,Low,95.75,9.0,4,83.1,Medium,High,14,14,0,No
+SHP0665,2025-01-27,2025-01-29,2025-01-29,Delhi,Chennai,1546,Bike,Delhivery,Clear,Medium,89.65,14.0,13,16.4,Low,Medium,21,21,0,No
+SHP0666,2025-04-04,2025-04-05,2025-04-08,Bengaluru,Coimbatore,533,Bike,DHL,Storm,Medium,106.61,4.0,7,91.5,High,Low,72,79,7,Yes
+SHP0667,2025-04-12,2025-04-12,2025-04-14,Kochi,Chennai,1303,Truck,FedEx,Clear,Low,108.34,13.0,9,103.4,High,Medium,66,66,0,No
+SHP0668,2025-01-12,2025-01-12,2025-01-14,Delhi,Hyderabad,1278,Bike,DHL,Rainy,Medium,99.22,5.0,14,77.1,Medium,High,63,63,0,No
+SHP0669,2025-03-13,2025-03-14,2025-03-14,Coimbatore,Delhi,2040,Truck,Ecom Express,Clear,Medium,100.0,10.0,1,110.7,Low,High,15,15,0,No
+SHP0670,2025-04-19,2025-04-19,2025-04-20,Bengaluru,Coimbatore,666,Bike,Ecom Express,Clear,Low,90.55,1.0,11,111.1,High,Low,36,36,0,No
+SHP0671,2025-05-25,2025-05-25,2025-05-27,Hyderabad,Hyderabad,529,Bike,Delhivery,Rainy,Low,98.41,15.0,14,64.6,Medium,High,60,60,0,No
+SHP0672,2025-06-16,2025-06-16,2025-06-17,Hyderabad,Coimbatore,2124,Bike,DHL,Clear,Medium,95.34,3.0,1,26.0,High,Low,35,35,0,No
+SHP0673,2025-02-07,2025-02-09,2025-02-11,Hyderabad,Coimbatore,2210,Van,Ecom Express,Clear,Low,102.96,17.0,13,40.4,Low,High,52,52,0,No
+SHP0674,2025-05-03,2025-05-05,2025-05-08,Coimbatore,Delhi,2152,Van,FedEx,Foggy,High,98.84,4.0,7,10.2,Medium,Medium,71,81,10,Yes
+SHP0675,2025-02-20,2025-02-21,2025-02-22,Pune,Chennai,631,Bike,Blue Dart,Clear,Low,103.43,17.0,8,16.1,Low,High,45,45,0,No
+SHP0676,2025-01-15,2025-01-16,2025-01-17,Pune,Kochi,1715,Bike,Delhivery,Clear,Medium,105.21,4.0,12,11.7,Medium,Medium,31,31,0,No
+SHP0677,2025-02-14,2025-02-14,2025-02-16,Coimbatore,Bengaluru,1479,Bike,DHL,Storm,High,107.19,1.0,7,38.4,High,High,57,63,6,Yes
+SHP0678,2025-04-29,2025-04-30,2025-05-02,Chennai,Mumbai,672,Bike,Blue Dart,Rainy,High,99.22,19.0,5,88.4,Medium,High,55,55,0,No
+SHP0679,2025-05-30,2025-05-30,2025-05-31,Hyderabad,Mumbai,1567,Van,Ecom Express,Clear,Low,106.88,14.0,3,21.6,Low,Low,28,28,0,No
+SHP0680,2025-05-26,2025-05-28,2025-05-29,Hyderabad,Pune,2039,Truck,DHL,Clear,Medium,101.11,3.0,7,41.7,Medium,Low,46,46,0,No
+SHP0681,2025-05-25,2025-05-25,2025-05-26,Delhi,Bengaluru,1682,Van,Ecom Express,Clear,Medium,102.75,9.0,10,1.7,High,Medium,36,36,0,No
+SHP0682,2025-06-07,2025-06-08,2025-06-10,Chennai,Pune,1871,Van,Blue Dart,Clear,Medium,91.17,19.0,2,48.9,Low,Low,68,68,0,No
+SHP0683,2025-02-28,2025-03-01,2025-03-01,Delhi,Coimbatore,933,Van,Blue Dart,Clear,Low,97.16,19.0,12,22.1,High,Medium,12,12,0,No
+SHP0684,2025-04-23,2025-04-25,2025-04-27,Hyderabad,Pune,1021,Bike,DHL,Rainy,Low,93.1,17.0,7,56.5,Low,Medium,57,57,0,No
+SHP0685,2025-01-31,2025-01-31,2025-01-31,Mumbai,Kochi,688,Bike,Blue Dart,Clear,High,107.43,18.0,6,96.7,Medium,Low,18,18,0,No
+SHP0686,2025-01-19,2025-01-21,2025-01-23,Delhi,Hyderabad,1481,Van,Delhivery,Clear,Low,102.78,19.0,12,108.9,Medium,High,56,56,0,No
+SHP0687,2025-04-27,2025-04-27,2025-04-28,Kochi,Coimbatore,1398,Van,FedEx,Clear,Low,102.97,6.0,6,97.1,Medium,High,43,43,0,No
+SHP0688,2025-04-23,2025-04-24,2025-04-25,Chennai,Delhi,1865,Van,Ecom Express,Clear,Low,99.74,1.0,1,5.3,Low,Low,26,26,0,No
+SHP0689,2025-01-27,2025-01-29,2025-01-31,Coimbatore,Bengaluru,1160,Truck,FedEx,Clear,Medium,90.34,10.0,4,1.7,Low,Medium,66,66,0,No
+SHP0690,2025-05-06,2025-05-07,2025-05-09,Bengaluru,Coimbatore,464,Van,DHL,Clear,Low,98.56,9.0,2,25.5,Low,Medium,64,64,0,No
+SHP0691,2025-04-22,2025-04-23,2025-04-25,Pune,Delhi,470,Truck,Ecom Express,Clear,Medium,95.59,4.0,11,66.5,High,Medium,55,55,0,No
+SHP0692,2025-03-30,2025-03-30,2025-03-31,Pune,Hyderabad,1865,Van,Ecom Express,Clear,Medium,97.8,17.0,15,92.5,High,Low,35,35,0,No
+SHP0693,2025-05-26,2025-05-27,2025-05-29,Kochi,Hyderabad,1447,Truck,DHL,Clear,Low,106.3,8.0,11,77.8,Low,Medium,64,64,0,No
+SHP0694,2025-04-22,2025-04-22,2025-04-23,Kochi,Pune,2209,Truck,FedEx,Rainy,Low,99.22,4.0,7,72.0,Medium,Low,44,44,0,No
+SHP0695,2025-04-05,2025-04-05,2025-04-07,Kochi,Delhi,1469,Van,Ecom Express,Clear,Medium,101.58,5.0,5,73.0,Medium,Medium,63,63,0,No
+SHP0696,2025-01-01,2025-01-01,2025-01-02,Bengaluru,Chennai,572,Van,DHL,Clear,Medium,98.78,15.0,12,57.1,High,High,41,41,0,No
+SHP0697,2025-02-26,2025-02-28,2025-02-28,Kochi,Delhi,1271,Truck,Blue Dart,Clear,High,106.31,10.0,11,97.0,Medium,High,17,17,0,No
+SHP0698,2025-05-01,2025-05-01,2025-05-02,Bengaluru,Bengaluru,152,Bike,DHL,Rainy,Low,95.74,20.0,8,92.9,High,Low,41,41,0,No
+SHP0699,2025-06-22,2025-06-22,2025-06-23,Hyderabad,Coimbatore,1965,Bike,Ecom Express,Rainy,Low,97.43,14.0,3,2.5,High,Low,37,37,0,No
+SHP0700,2025-02-12,2025-02-14,2025-02-14,Pune,Hyderabad,223,Bike,Ecom Express,Clear,Medium,96.33,17.0,12,11.7,Low,Medium,19,19,0,No
+SHP0701,2025-04-23,2025-04-23,2025-04-25,Mumbai,Hyderabad,1962,Van,DHL,Clear,Medium,105.19,12.0,8,29.3,High,Low,58,58,0,No
+SHP0702,2025-02-21,2025-02-23,2025-02-25,Delhi,Kochi,327,Truck,FedEx,Clear,Low,102.42,3.0,14,111.2,Low,Medium,49,49,0,No
+SHP0703,2025-05-25,2025-05-25,2025-05-27,Kochi,Chennai,1907,Truck,Delhivery,Rainy,Medium,109.68,17.0,7,62.2,High,Medium,52,52,0,No
+SHP0704,2025-02-14,2025-02-15,2025-02-16,Mumbai,Delhi,1636,Bike,Delhivery,Foggy,Low,99.17,7.0,6,56.6,Low,Medium,39,46,7,Yes
+SHP0705,2025-06-26,2025-06-27,2025-06-28,Mumbai,Delhi,1250,Bike,FedEx,Clear,Low,93.26,17.0,15,47.6,Medium,Medium,40,40,0,No
+SHP0706,2025-02-17,2025-02-19,2025-02-19,Kochi,Coimbatore,1967,Truck,Delhivery,Foggy,Medium,109.21,20.0,2,37.1,High,Low,19,19,0,No
+SHP0707,2025-06-15,2025-06-17,2025-06-18,Kochi,Mumbai,1421,Truck,Delhivery,Clear,Low,96.0,18.0,6,85.1,Medium,Medium,33,33,0,No
+SHP0708,2025-05-15,2025-05-16,2025-05-16,Chennai,Coimbatore,865,Bike,FedEx,Rainy,Low,109.27,19.0,14,23.0,Medium,Medium,20,20,0,No
+SHP0709,2025-05-16,2025-05-17,2025-05-19,Pune,Coimbatore,1542,Bike,Blue Dart,Rainy,Medium,97.25,17.0,15,114.2,High,High,58,58,0,No
+SHP0710,2025-05-24,2025-05-26,2025-05-28,Mumbai,Delhi,472,Bike,Delhivery,Rainy,Medium,94.16,8.0,9,93.1,Low,Low,68,68,0,No
+SHP0711,2025-03-04,2025-03-06,2025-03-06,Bengaluru,Hyderabad,1050,Truck,Delhivery,Clear,Medium,96.87,17.0,13,35.7,Medium,High,23,23,0,No
+SHP0712,2025-05-31,2025-05-31,2025-06-01,Mumbai,Hyderabad,647,Truck,Ecom Express,Clear,Low,100.05,8.0,15,60.4,Medium,Low,31,31,0,No
+SHP0713,2025-03-01,2025-03-03,2025-03-05,Mumbai,Pune,912,Van,DHL,Clear,Low,108.39,18.0,9,41.7,Low,High,56,56,0,No
+SHP0714,2025-03-04,2025-03-04,2025-03-04,Kochi,Delhi,2055,Van,FedEx,Clear,Low,98.62,1.0,3,2.4,Medium,Medium,13,13,0,No
+SHP0715,2025-03-17,2025-03-18,2025-03-18,Delhi,Kochi,1565,Truck,Blue Dart,Clear,Low,89.15,14.0,3,48.3,High,High,16,16,0,No
+SHP0716,2025-05-16,2025-05-17,2025-05-19,Hyderabad,Hyderabad,978,Truck,Blue Dart,Clear,Low,104.75,15.0,7,110.7,Low,Low,50,50,0,No
+SHP0717,2025-06-02,2025-06-02,2025-06-04,Hyderabad,Bengaluru,1361,Van,FedEx,Rainy,Low,102.21,2.0,1,104.9,Low,Medium,48,48,0,No
+SHP0718,2025-02-28,2025-02-28,2025-03-01,Kochi,Kochi,693,Bike,FedEx,Rainy,Medium,95.32,1.0,3,31.9,Low,Medium,20,20,0,No
+SHP0719,2025-03-13,2025-03-13,2025-03-15,Chennai,Bengaluru,625,Truck,FedEx,Foggy,Low,93.7,10.0,11,30.7,Low,Medium,60,60,0,No
+SHP0720,2025-03-27,2025-03-28,2025-03-30,Kochi,Delhi,583,Van,Blue Dart,Clear,Medium,102.26,4.0,7,110.1,Medium,High,56,56,0,No
+SHP0721,2025-05-30,2025-06-01,2025-06-02,Bengaluru,Chennai,954,Truck,FedEx,Storm,High,97.11,10.0,3,86.2,Medium,High,14,14,0,No
+SHP0722,2025-06-10,2025-06-11,2025-06-11,Kochi,Delhi,1371,Bike,Delhivery,Clear,Medium,97.56,4.0,3,72.5,Low,High,19,19,0,No
+SHP0723,2025-04-18,2025-04-20,2025-04-22,Kochi,Kochi,2172,Truck,Ecom Express,Storm,Low,88.56,1.0,12,73.8,High,Low,56,66,10,Yes
+SHP0724,2025-05-25,2025-05-26,2025-05-27,Hyderabad,Mumbai,606,Bike,FedEx,Clear,Medium,101.25,14.0,15,94.6,High,Low,26,26,0,No
+SHP0725,2025-03-30,2025-04-01,2025-04-04,Pune,Delhi,1489,Van,Delhivery,Clear,Medium,98.35,12.0,1,23.5,High,High,72,72,0,No
+SHP0726,2025-01-04,2025-01-05,2025-01-07,Chennai,Bengaluru,531,Truck,Delhivery,Clear,Medium,106.02,18.0,14,60.8,High,Low,58,58,0,No
+SHP0727,2025-06-12,2025-06-13,2025-06-15,Coimbatore,Pune,1995,Van,Blue Dart,Rainy,Low,109.01,3.0,15,14.4,Low,High,41,51,10,Yes
+SHP0728,2025-02-24,2025-02-25,2025-02-28,Hyderabad,Pune,1934,Van,Ecom Express,Rainy,Medium,107.25,14.0,5,21.4,High,High,70,70,0,No
+SHP0729,2025-04-21,2025-04-22,2025-04-24,Chennai,Delhi,1360,Bike,FedEx,Clear,Low,99.46,15.0,11,109.1,High,Medium,65,65,0,No
+SHP0730,2025-03-15,2025-03-17,2025-03-19,Kochi,Pune,488,Truck,Delhivery,Clear,Low,99.94,7.0,13,1.6,High,Low,57,57,0,No
+SHP0731,2025-02-16,2025-02-18,2025-02-20,Coimbatore,Hyderabad,1767,Truck,FedEx,Clear,Medium,96.09,11.0,9,27.0,High,Low,51,51,0,No
+SHP0732,2025-06-24,2025-06-24,2025-06-26,Kochi,Bengaluru,1353,Bike,Blue Dart,Clear,Medium,101.19,11.0,14,32.4,High,High,67,67,0,No
+SHP0733,2025-04-07,2025-04-07,2025-04-08,Mumbai,Kochi,2364,Truck,FedEx,Clear,Medium,95.74,12.0,4,62.2,Low,High,32,32,0,No
+SHP0734,2025-01-11,2025-01-11,2025-01-12,Coimbatore,Kochi,1398,Truck,Ecom Express,Clear,Low,98.59,18.0,11,63.0,High,High,35,35,0,No
+SHP0735,2025-03-31,2025-03-31,2025-03-31,Kochi,Bengaluru,808,Bike,DHL,Rainy,Low,93.31,10.0,9,54.5,High,Low,16,16,0,No
+SHP0736,2025-04-21,2025-04-22,2025-04-22,Mumbai,Pune,545,Truck,FedEx,Foggy,Medium,90.62,13.0,5,80.1,Medium,Low,20,20,0,No
+SHP0737,2025-04-16,2025-04-17,2025-04-18,Bengaluru,Mumbai,1822,Truck,Delhivery,Clear,Medium,88.11,16.0,5,74.9,High,Low,27,27,0,No
+SHP0738,2025-01-26,2025-01-26,2025-01-27,Hyderabad,Chennai,1147,Bike,Blue Dart,Clear,Medium,105.88,13.0,10,7.4,High,High,38,38,0,No
+SHP0739,2025-06-05,2025-06-05,2025-06-07,Coimbatore,Kochi,1218,Truck,Delhivery,Clear,Low,90.0,11.0,5,55.4,High,High,51,51,0,No
+SHP0740,2025-01-19,2025-01-21,2025-01-23,Pune,Coimbatore,2013,Bike,Blue Dart,Rainy,Medium,100.19,20.0,5,35.9,High,Medium,43,43,0,No
+SHP0741,2025-04-20,2025-04-20,2025-04-21,Mumbai,Mumbai,1820,Truck,DHL,Clear,Medium,91.75,19.0,1,81.2,Medium,Low,47,47,0,No
+SHP0742,2025-05-31,2025-05-31,2025-06-02,Coimbatore,Delhi,231,Van,Blue Dart,Clear,Medium,99.57,12.0,12,91.9,Medium,Medium,48,48,0,No
+SHP0743,2025-01-22,2025-01-23,2025-01-23,Delhi,Kochi,1184,Truck,DHL,Clear,Low,89.73,13.0,7,106.9,High,Low,12,12,0,No
+SHP0744,2025-01-23,2025-01-24,2025-01-25,Hyderabad,Kochi,1222,Van,Blue Dart,Rainy,High,88.69,1.0,10,78.2,High,High,33,34,1,Yes
+SHP0745,2025-05-11,2025-05-13,2025-05-15,Pune,Bengaluru,283,Truck,Delhivery,Clear,Low,99.22,14.0,5,30.8,High,Low,57,57,0,No
+SHP0746,2025-01-03,2025-01-05,2025-01-07,Mumbai,Pune,549,Van,Delhivery,Clear,High,108.85,4.0,7,116.4,High,High,63,63,0,No
+SHP0747,2025-05-06,2025-05-08,2025-05-10,Pune,Hyderabad,2101,Truck,Delhivery,Foggy,Low,105.08,9.0,2,13.3,Medium,High,70,70,0,No
+SHP0748,2025-03-23,2025-03-25,2025-03-26,Hyderabad,Pune,752,Truck,Delhivery,Clear,Medium,99.22,16.0,15,79.3,Low,Low,40,40,0,No
+SHP0749,2025-03-02,2025-03-03,2025-03-05,Bengaluru,Bengaluru,2438,Truck,FedEx,Rainy,High,104.08,17.0,15,1.8,Low,Medium,61,69,8,Yes
+SHP0750,2025-06-11,2025-06-13,2025-06-14,Chennai,Kochi,2286,Van,FedEx,Clear,Medium,99.37,12.0,3,99.4,High,Medium,45,45,0,No
+SHP0751,2025-02-28,2025-02-28,2025-03-02,Bengaluru,Pune,877,Van,Blue Dart,Foggy,Medium,96.28,19.0,5,89.0,High,High,61,61,0,No
+SHP0752,2025-04-02,2025-04-03,2025-04-05,Delhi,Delhi,1790,Van,Ecom Express,Rainy,Low,98.21,18.0,10,118.4,Medium,Low,63,63,0,No
+SHP0753,2025-03-20,2025-03-22,2025-03-24,Mumbai,Chennai,2168,Bike,Delhivery,Rainy,High,96.44,17.0,5,107.6,Medium,Medium,55,55,0,No
+SHP0754,2025-01-07,2025-01-08,2025-01-10,Pune,Kochi,681,Bike,Blue Dart,Clear,Medium,93.49,1.0,11,105.3,High,High,69,69,0,No
+SHP0755,2025-04-30,2025-05-01,2025-05-02,Kochi,Hyderabad,900,Truck,Blue Dart,Foggy,Medium,99.22,4.0,15,55.9,Low,High,33,33,0,No
+SHP0756,2025-05-01,2025-05-01,2025-05-02,Mumbai,Delhi,1760,Bike,Blue Dart,Clear,Low,94.87,19.0,2,72.9,High,Medium,36,36,0,No
+SHP0757,2025-03-06,2025-03-07,2025-03-08,Kochi,Mumbai,1628,Truck,Blue Dart,Clear,Medium,98.17,11.0,4,77.0,Low,Medium,39,39,0,No
+SHP0758,2025-01-29,2025-01-29,2025-01-31,Kochi,Bengaluru,2306,Van,Blue Dart,Clear,Low,99.22,11.0,6,96.9,Low,High,54,54,0,No
+SHP0759,2025-04-15,2025-04-16,2025-04-17,Coimbatore,Coimbatore,1547,Bike,FedEx,Clear,Medium,96.9,11.0,8,14.4,Medium,Medium,46,46,0,No
+SHP0760,2025-03-17,2025-03-19,2025-03-20,Coimbatore,Kochi,735,Truck,Blue Dart,Clear,Medium,88.18,17.0,10,115.6,High,Medium,44,44,0,No
+SHP0761,2025-04-03,2025-04-04,2025-04-06,Delhi,Kochi,1956,Bike,FedEx,Clear,Low,98.11,11.0,3,64.7,High,High,62,62,0,No
+SHP0762,2025-03-14,2025-03-15,2025-03-15,Hyderabad,Kochi,1596,Bike,Delhivery,Foggy,Low,89.18,11.0,2,12.2,Medium,High,19,19,0,No
+SHP0763,2025-02-23,2025-02-24,2025-02-24,Mumbai,Pune,974,Van,Delhivery,Clear,Low,94.0,15.0,4,36.8,Medium,Medium,17,17,0,No
+SHP0764,2025-06-11,2025-06-13,2025-06-13,Coimbatore,Pune,236,Bike,Blue Dart,Rainy,Medium,102.12,17.0,1,1.3,High,High,22,22,0,No
+SHP0765,2025-02-06,2025-02-08,2025-02-09,Chennai,Hyderabad,297,Truck,DHL,Rainy,High,98.99,11.0,8,79.8,High,Medium,33,33,0,No
+SHP0766,2025-04-21,2025-04-21,2025-04-23,Mumbai,Delhi,256,Truck,Delhivery,Clear,Medium,94.45,13.0,10,106.4,Medium,Medium,45,45,0,No
+SHP0767,2025-03-19,2025-03-21,2025-03-22,Chennai,Hyderabad,2242,Van,DHL,Clear,Low,99.22,14.0,4,9.9,Medium,High,35,35,0,No
+SHP0768,2025-05-29,2025-05-30,2025-05-31,Bengaluru,Chennai,1240,Truck,FedEx,Clear,Medium,100.2,7.0,4,62.3,Low,Medium,33,33,0,No
+SHP0769,2025-06-14,2025-06-14,2025-06-15,Delhi,Kochi,555,Truck,Ecom Express,Rainy,High,104.44,18.0,6,15.5,Medium,Medium,41,41,0,No
+SHP0770,2025-01-21,2025-01-22,2025-01-24,Bengaluru,Kochi,1320,Bike,DHL,Clear,Medium,88.8,4.0,15,86.6,Medium,Medium,66,66,0,No
+SHP0771,2025-06-05,2025-06-07,2025-06-08,Hyderabad,Hyderabad,1795,Van,Blue Dart,Clear,Low,99.2,11.0,1,7.2,Low,Low,44,44,0,No
+SHP0772,2025-05-25,2025-05-25,2025-05-25,Delhi,Coimbatore,1143,Truck,FedEx,Clear,Medium,90.3,11.0,7,71.8,Medium,High,19,19,0,No
+SHP0773,2025-06-13,2025-06-13,2025-06-15,Chennai,Hyderabad,1152,Van,Blue Dart,Clear,Medium,92.99,14.0,13,41.6,Low,Low,62,62,0,No
+SHP0774,2025-04-03,2025-04-03,2025-04-05,Kochi,Mumbai,653,Truck,Blue Dart,Clear,High,103.13,10.0,7,28.6,High,High,64,64,0,No
+SHP0775,2025-06-08,2025-06-08,2025-06-09,Mumbai,Bengaluru,931,Bike,Delhivery,Clear,Medium,94.48,11.0,3,118.2,Low,Low,35,35,0,No
+SHP0776,2025-06-14,2025-06-14,2025-06-16,Hyderabad,Chennai,615,Van,Delhivery,Foggy,Medium,107.76,16.0,12,77.3,Low,Medium,48,48,0,No
+SHP0777,2025-02-03,2025-02-05,2025-02-06,Delhi,Coimbatore,2160,Truck,Blue Dart,Storm,Low,104.21,18.0,10,101.7,Low,Medium,46,46,0,No
+SHP0778,2025-04-29,2025-04-30,2025-05-02,Chennai,Bengaluru,1097,Van,FedEx,Rainy,Medium,93.23,8.0,7,26.8,Low,Low,63,63,0,No
+SHP0779,2025-04-22,2025-04-24,2025-04-26,Hyderabad,Pune,710,Truck,FedEx,Rainy,Low,94.05,1.0,10,57.7,Medium,Low,60,60,0,No
+SHP0780,2025-04-21,2025-04-22,2025-04-22,Delhi,Bengaluru,758,Van,Delhivery,Clear,Medium,100.69,12.0,4,10.6,High,Medium,22,22,0,No
+SHP0781,2025-04-07,2025-04-09,2025-04-09,Delhi,Kochi,579,Truck,Delhivery,Clear,Medium,94.13,5.0,2,113.8,Low,Low,17,17,0,No
+SHP0782,2025-02-25,2025-02-27,2025-03-01,Pune,Bengaluru,720,Truck,Blue Dart,Rainy,Low,107.57,3.0,6,22.4,Medium,High,49,49,0,No
+SHP0783,2025-06-17,2025-06-19,2025-06-22,Kochi,Hyderabad,1382,Bike,Blue Dart,Clear,Low,109.0,9.0,12,59.7,High,Low,72,72,0,No
+SHP0784,2025-02-20,2025-02-21,2025-02-23,Bengaluru,Coimbatore,2427,Bike,Delhivery,Clear,High,104.74,11.0,13,78.7,High,Low,57,66,9,Yes
+SHP0785,2025-06-08,2025-06-08,2025-06-08,Chennai,Bengaluru,297,Truck,DHL,Clear,Low,89.99,10.0,9,101.7,Medium,Low,13,13,0,No
+SHP0786,2025-02-23,2025-02-24,2025-02-25,Coimbatore,Coimbatore,999,Van,DHL,Rainy,Medium,97.06,3.0,4,70.7,Medium,Low,20,20,0,No
+SHP0787,2025-04-16,2025-04-18,2025-04-19,Delhi,Kochi,144,Truck,Blue Dart,Clear,Low,99.22,2.0,12,18.6,High,High,40,40,0,No
+SHP0788,2025-01-04,2025-01-06,2025-01-08,Delhi,Coimbatore,788,Van,Ecom Express,Rainy,Low,100.69,15.0,15,29.5,Medium,High,66,66,0,No
+SHP0789,2025-05-20,2025-05-20,2025-05-21,Mumbai,Pune,1278,Van,Delhivery,Clear,Medium,88.93,4.0,5,7.7,High,Low,32,32,0,No
+SHP0790,2025-05-03,2025-05-04,2025-05-05,Delhi,Mumbai,853,Van,DHL,Rainy,Medium,93.1,5.0,15,31.3,Medium,High,33,33,0,No
+SHP0791,2025-06-21,2025-06-21,2025-06-24,Coimbatore,Kochi,1010,Bike,Blue Dart,Foggy,Medium,88.61,2.0,15,79.8,Medium,Low,70,70,0,No
+SHP0792,2025-01-19,2025-01-21,2025-01-21,Delhi,Hyderabad,1753,Van,Delhivery,Clear,Low,95.75,6.0,11,88.5,High,Medium,15,15,0,No
+SHP0793,2025-06-04,2025-06-05,2025-06-07,Delhi,Bengaluru,622,Truck,Delhivery,Foggy,Medium,104.29,17.0,1,38.4,Medium,High,48,48,0,No
+SHP0794,2025-01-09,2025-01-11,2025-01-13,Kochi,Mumbai,1446,Van,DHL,Clear,Low,102.1,13.0,1,6.5,High,High,69,69,0,No
+SHP0795,2025-02-17,2025-02-18,2025-02-20,Mumbai,Bengaluru,2495,Truck,Ecom Express,Foggy,Low,106.74,7.0,9,94.2,Medium,Low,57,57,0,No
+SHP0796,2025-05-22,2025-05-22,2025-05-22,Hyderabad,Delhi,835,Truck,Blue Dart,Storm,Medium,94.24,11.0,7,72.8,Low,Low,21,21,0,No
+SHP0797,2025-06-30,2025-06-30,2025-07-02,Chennai,Pune,918,Bike,Ecom Express,Clear,Medium,108.07,3.0,11,95.5,Low,Medium,49,49,0,No
+SHP0798,2025-04-24,2025-04-25,2025-04-26,Hyderabad,Bengaluru,66,Truck,DHL,Clear,Medium,99.22,2.0,13,34.2,High,High,37,37,0,No
+SHP0799,2025-05-17,2025-05-17,2025-05-17,Delhi,Kochi,1378,Van,Delhivery,Clear,Low,105.98,18.0,11,100.2,High,High,19,19,0,No
+SHP0800,2025-01-03,2025-01-03,2025-01-04,Pune,Bengaluru,1968,Truck,DHL,Clear,Low,88.84,1.0,4,45.3,Medium,Low,25,25,0,No
+SHP0801,2025-06-29,2025-06-29,2025-06-30,Chennai,Hyderabad,2223,Truck,Ecom Express,Clear,Low,99.55,4.0,5,6.3,Medium,High,31,31,0,No
+SHP0802,2025-04-26,2025-04-27,2025-04-27,Pune,Chennai,529,Van,Ecom Express,Rainy,Low,109.93,18.0,5,108.3,High,Medium,20,20,0,No
+SHP0803,2025-05-16,2025-05-17,2025-05-18,Coimbatore,Hyderabad,2303,Truck,DHL,Rainy,Low,103.39,12.0,7,66.8,Medium,Medium,44,44,0,No
+SHP0804,2025-05-14,2025-05-14,2025-05-15,Chennai,Coimbatore,972,Van,Ecom Express,Rainy,Low,106.17,13.0,7,98.5,Medium,Medium,45,45,0,No
+SHP0805,2025-01-16,2025-01-17,2025-01-18,Hyderabad,Bengaluru,1104,Bike,DHL,Clear,Medium,99.22,11.0,3,29.5,Low,Medium,26,26,0,No
+SHP0806,2025-06-01,2025-06-03,2025-06-05,Hyderabad,Kochi,748,Bike,Delhivery,Clear,Low,107.07,11.0,15,3.2,Medium,Low,68,68,0,No
+SHP0807,2025-06-08,2025-06-08,2025-06-10,Hyderabad,Chennai,1711,Van,Delhivery,Clear,Low,93.39,19.0,13,112.0,High,Medium,65,65,0,No
+SHP0808,2025-03-11,2025-03-11,2025-03-13,Mumbai,Coimbatore,1384,Truck,Blue Dart,Clear,Low,99.34,9.0,7,111.1,Medium,Low,48,48,0,No
+SHP0809,2025-05-21,2025-05-21,2025-05-23,Mumbai,Bengaluru,172,Bike,FedEx,Clear,Medium,97.49,18.0,3,45.5,High,Medium,52,52,0,No
+SHP0810,2025-04-24,2025-04-24,2025-04-24,Chennai,Kochi,559,Bike,FedEx,Rainy,Low,96.96,8.0,14,106.3,Low,High,12,12,0,No
+SHP0811,2025-04-22,2025-04-24,2025-04-26,Bengaluru,Kochi,1666,Truck,DHL,Rainy,Low,95.69,19.0,5,57.1,Medium,Low,58,58,0,No
+SHP0812,2025-04-22,2025-04-22,2025-04-23,Delhi,Kochi,1744,Van,Ecom Express,Rainy,Medium,96.43,6.0,8,113.7,Medium,Medium,21,21,0,No
+SHP0813,2025-05-11,2025-05-11,2025-05-12,Chennai,Chennai,271,Bike,Ecom Express,Clear,Medium,96.01,16.0,13,40.1,Low,Medium,40,40,0,No
+SHP0814,2025-06-24,2025-06-26,2025-06-27,Chennai,Bengaluru,1080,Van,Delhivery,Clear,Low,106.64,6.0,13,41.6,Medium,Medium,47,47,0,No
+SHP0815,2025-04-27,2025-04-27,2025-04-28,Chennai,Hyderabad,1991,Bike,Delhivery,Clear,Low,109.56,2.0,9,3.7,Medium,High,45,45,0,No
+SHP0816,2025-06-25,2025-06-26,2025-06-27,Kochi,Pune,255,Truck,Blue Dart,Clear,High,109.93,11.0,9,25.8,Low,High,45,45,0,No
+SHP0817,2025-05-16,2025-05-16,2025-05-17,Chennai,Mumbai,1025,Van,Blue Dart,Clear,Medium,93.28,8.0,5,52.0,Low,Low,27,27,0,No
+SHP0818,2025-03-31,2025-03-31,2025-04-02,Coimbatore,Mumbai,1368,Bike,Delhivery,Clear,Low,105.54,9.0,9,51.6,Medium,High,55,55,0,No
+SHP0819,2025-01-14,2025-01-15,2025-01-16,Hyderabad,Mumbai,690,Truck,Ecom Express,Clear,Medium,98.58,11.0,13,59.9,High,High,38,38,0,No
+SHP0820,2025-03-11,2025-03-12,2025-03-14,Delhi,Delhi,1365,Truck,Blue Dart,Clear,Low,91.96,12.0,15,30.4,Low,Low,56,56,0,No
+SHP0821,2025-04-23,2025-04-23,2025-04-24,Coimbatore,Delhi,777,Van,DHL,Clear,High,109.06,2.0,14,111.8,High,High,27,27,0,No
+SHP0822,2025-03-13,2025-03-13,2025-03-14,Hyderabad,Mumbai,246,Bike,FedEx,Clear,Low,99.22,18.0,3,72.0,Low,High,46,46,0,No
+SHP0823,2025-04-01,2025-04-02,2025-04-04,Hyderabad,Coimbatore,1852,Bike,Blue Dart,Rainy,Medium,103.99,18.0,4,110.1,High,Medium,69,69,0,No
+SHP0824,2025-04-06,2025-04-07,2025-04-08,Kochi,Delhi,1863,Van,Ecom Express,Rainy,Low,107.89,15.0,12,29.2,Medium,Medium,43,43,0,No
+SHP0825,2025-03-07,2025-03-07,2025-03-07,Delhi,Pune,1174,Truck,DHL,Rainy,Low,96.31,5.0,7,73.9,Medium,Medium,18,18,0,No
+SHP0826,2025-03-11,2025-03-12,2025-03-13,Mumbai,Delhi,1290,Van,DHL,Clear,Medium,106.99,13.0,15,67.9,Medium,Medium,36,36,0,No
+SHP0827,2025-01-26,2025-01-26,2025-01-28,Hyderabad,Kochi,825,Truck,Delhivery,Clear,High,88.8,16.0,13,60.4,Low,High,71,71,0,No
+SHP0828,2025-03-12,2025-03-14,2025-03-16,Delhi,Mumbai,1600,Truck,DHL,Clear,Low,104.13,11.0,1,22.6,Medium,High,60,71,11,Yes
+SHP0829,2025-06-16,2025-06-18,2025-06-20,Hyderabad,Delhi,1191,Truck,DHL,Clear,Medium,92.61,15.0,2,65.4,Low,Medium,70,70,0,No
+SHP0830,2025-03-17,2025-03-17,2025-03-17,Bengaluru,Chennai,1315,Van,DHL,Rainy,Low,104.81,20.0,6,29.3,Medium,High,18,18,0,No
+SHP0831,2025-05-05,2025-05-07,2025-05-07,Bengaluru,Coimbatore,1574,Truck,Blue Dart,Clear,Low,91.84,15.0,14,25.1,Low,High,17,17,0,No
+SHP0832,2025-03-05,2025-03-07,2025-03-09,Hyderabad,Coimbatore,2295,Truck,Ecom Express,Storm,Low,99.22,7.0,11,57.4,High,Medium,56,58,2,Yes
+SHP0833,2025-05-12,2025-05-12,2025-05-13,Chennai,Delhi,1430,Van,DHL,Clear,Medium,98.11,10.0,3,20.3,Medium,Medium,46,46,0,No
+SHP0834,2025-06-16,2025-06-18,2025-06-18,Chennai,Pune,2321,Bike,Blue Dart,Clear,Medium,99.48,4.0,2,60.3,Low,Medium,17,21,4,Yes
+SHP0835,2025-05-10,2025-05-10,2025-05-11,Coimbatore,Pune,155,Bike,Blue Dart,Clear,Low,103.38,6.0,14,117.7,Medium,Low,31,31,0,No
+SHP0836,2025-02-15,2025-02-17,2025-02-19,Mumbai,Pune,650,Van,FedEx,Clear,Low,98.52,5.0,4,112.6,Medium,Low,63,63,0,No
+SHP0837,2025-05-29,2025-05-30,2025-05-31,Delhi,Delhi,1732,Bike,DHL,Foggy,Medium,97.7,1.0,7,89.2,High,Low,27,27,0,No
+SHP0838,2025-05-23,2025-05-25,2025-05-26,Chennai,Kochi,1705,Bike,FedEx,Clear,Low,94.34,10.0,8,45.0,High,Low,38,38,0,No
+SHP0839,2025-05-08,2025-05-09,2025-05-10,Coimbatore,Coimbatore,2356,Bike,Delhivery,Clear,Medium,88.88,1.0,14,39.2,Medium,Low,41,41,0,No
+SHP0840,2025-02-02,2025-02-04,2025-02-06,Pune,Kochi,570,Bike,Blue Dart,Clear,Medium,102.58,3.0,4,74.5,Medium,Medium,57,57,0,No
+SHP0841,2025-05-05,2025-05-05,2025-05-07,Coimbatore,Chennai,921,Truck,DHL,Clear,Medium,90.02,18.0,10,26.7,Medium,High,63,63,0,No
+SHP0842,2025-01-31,2025-02-02,2025-02-03,Kochi,Delhi,1204,Bike,DHL,Clear,Medium,101.5,11.0,4,80.3,Low,Low,27,27,0,No
+SHP0843,2025-03-24,2025-03-26,2025-03-27,Coimbatore,Pune,1920,Van,Delhivery,Rainy,Low,95.7,20.0,8,19.4,High,High,35,35,0,No
+SHP0844,2025-03-18,2025-03-20,2025-03-21,Chennai,Bengaluru,1636,Van,Blue Dart,Clear,Medium,99.95,11.0,3,92.2,Medium,High,27,27,0,No
+SHP0845,2025-04-15,2025-04-17,2025-04-18,Mumbai,Mumbai,61,Van,FedEx,Clear,Low,109.15,11.0,6,17.4,Low,High,32,32,0,No
+SHP0846,2025-06-22,2025-06-24,2025-06-25,Kochi,Coimbatore,1337,Truck,Delhivery,Clear,Low,102.71,12.0,5,25.2,Low,Medium,33,33,0,No
+SHP0847,2025-03-22,2025-03-23,2025-03-25,Kochi,Mumbai,193,Truck,Blue Dart,Clear,Low,101.2,15.0,14,21.1,High,Medium,62,62,0,No
+SHP0848,2025-06-30,2025-07-01,2025-07-01,Hyderabad,Delhi,310,Truck,Blue Dart,Clear,High,99.29,15.0,7,61.4,Low,Low,12,12,0,No
+SHP0849,2025-04-30,2025-04-30,2025-04-30,Hyderabad,Pune,1883,Bike,Ecom Express,Clear,Medium,92.41,13.0,4,58.2,Medium,Low,12,12,0,No
+SHP0850,2025-05-13,2025-05-15,2025-05-17,Bengaluru,Chennai,1459,Bike,FedEx,Clear,Low,101.32,12.0,9,51.8,High,Medium,51,51,0,No
+SHP0851,2025-02-14,2025-02-16,2025-02-17,Chennai,Chennai,1675,Bike,Blue Dart,Clear,Low,108.73,16.0,12,31.2,High,Medium,45,45,0,No
+SHP0852,2025-01-29,2025-01-31,2025-01-31,Pune,Kochi,347,Truck,DHL,Clear,Low,92.51,20.0,11,38.2,Medium,Low,19,19,0,No
+SHP0853,2025-06-11,2025-06-12,2025-06-13,Mumbai,Mumbai,1217,Bike,Delhivery,Clear,Medium,104.07,15.0,9,51.3,High,Low,34,34,0,No
+SHP0854,2025-04-23,2025-04-24,2025-04-25,Bengaluru,Chennai,1275,Van,DHL,Clear,Medium,90.46,10.0,8,16.1,Medium,Medium,32,32,0,No
+SHP0855,2025-02-01,2025-02-03,2025-02-05,Mumbai,Chennai,1872,Truck,FedEx,Clear,High,108.93,11.0,9,30.1,High,Low,59,60,1,Yes
+SHP0856,2025-03-01,2025-03-02,2025-03-03,Pune,Coimbatore,134,Bike,Delhivery,Clear,Medium,98.16,13.0,10,9.6,High,High,44,44,0,No
+SHP0857,2025-03-05,2025-03-05,2025-03-06,Hyderabad,Hyderabad,1867,Truck,DHL,Clear,Low,92.65,11.0,15,119.9,Low,Medium,31,31,0,No
+SHP0858,2025-06-24,2025-06-25,2025-06-25,Bengaluru,Pune,336,Van,FedEx,Foggy,Medium,95.17,2.0,13,20.0,High,High,13,13,0,No
+SHP0859,2025-04-10,2025-04-12,2025-04-14,Delhi,Coimbatore,359,Bike,Blue Dart,Clear,Medium,100.29,20.0,11,75.2,High,Medium,63,63,0,No
+SHP0860,2025-06-13,2025-06-13,2025-06-15,Bengaluru,Mumbai,945,Truck,FedEx,Clear,Medium,100.33,2.0,9,28.9,Medium,High,57,59,2,Yes
+SHP0861,2025-02-27,2025-03-01,2025-03-02,Coimbatore,Kochi,1109,Bike,Ecom Express,Clear,Medium,104.97,20.0,1,57.6,Medium,Low,38,38,0,No
+SHP0862,2025-02-19,2025-02-20,2025-02-21,Delhi,Delhi,1051,Bike,DHL,Clear,Low,92.9,9.0,15,58.6,Low,Medium,40,40,0,No
+SHP0863,2025-03-18,2025-03-20,2025-03-20,Mumbai,Coimbatore,680,Bike,FedEx,Clear,Medium,107.6,20.0,10,103.2,Medium,High,16,16,0,No
+SHP0864,2025-04-27,2025-04-27,2025-04-29,Kochi,Pune,1576,Truck,DHL,Clear,Medium,97.81,19.0,8,108.9,Medium,Medium,57,57,0,No
+SHP0865,2025-06-10,2025-06-10,2025-06-11,Chennai,Pune,848,Bike,Ecom Express,Clear,Low,90.47,17.0,4,111.2,High,Low,35,35,0,No
+SHP0866,2025-06-17,2025-06-18,2025-06-20,Coimbatore,Coimbatore,194,Bike,Delhivery,Rainy,Low,99.94,9.0,15,14.9,Low,Medium,68,68,0,No
+SHP0867,2025-06-02,2025-06-03,2025-06-04,Coimbatore,Pune,976,Truck,Delhivery,Clear,High,93.55,17.0,3,52.4,Low,High,43,43,0,No
+SHP0868,2025-04-03,2025-04-03,2025-04-04,Hyderabad,Delhi,495,Van,FedEx,Clear,Low,98.2,4.0,13,69.4,Low,High,30,30,0,No
+SHP0869,2025-02-27,2025-02-27,2025-03-01,Pune,Delhi,1416,Bike,Blue Dart,Clear,Medium,103.03,19.0,1,36.2,Medium,High,59,59,0,No
+SHP0870,2025-01-02,2025-01-02,2025-01-03,Mumbai,Delhi,2106,Bike,DHL,Rainy,Medium,91.6,7.0,4,67.8,High,Medium,32,32,0,No
+SHP0871,2025-05-21,2025-05-22,2025-05-24,Pune,Coimbatore,1662,Truck,Ecom Express,Clear,Low,92.04,3.0,12,54.1,High,Medium,42,42,0,No
+SHP0872,2025-05-05,2025-05-07,2025-05-08,Delhi,Chennai,1784,Truck,Blue Dart,Clear,Low,96.5,10.0,12,12.3,High,High,32,32,0,No
+SHP0873,2025-06-16,2025-06-18,2025-06-19,Mumbai,Bengaluru,837,Truck,Ecom Express,Storm,Low,102.53,6.0,4,101.0,Medium,High,23,23,0,No
+SHP0874,2025-02-07,2025-02-08,2025-02-10,Bengaluru,Hyderabad,2151,Bike,DHL,Rainy,High,93.12,11.0,15,36.3,Medium,High,47,47,0,No
+SHP0875,2025-03-28,2025-03-30,2025-03-31,Coimbatore,Delhi,2245,Bike,Delhivery,Clear,Low,97.14,3.0,6,27.1,Medium,High,42,42,0,No
+SHP0876,2025-01-23,2025-01-25,2025-01-26,Bengaluru,Pune,2340,Van,Ecom Express,Foggy,Medium,100.37,17.0,13,87.4,High,Medium,31,39,8,Yes
+SHP0877,2025-04-24,2025-04-25,2025-04-25,Pune,Mumbai,2209,Truck,Ecom Express,Rainy,Medium,104.0,5.0,14,21.5,Low,Low,15,15,0,No
+SHP0878,2025-02-19,2025-02-21,2025-02-21,Delhi,Coimbatore,2312,Bike,FedEx,Clear,Low,107.37,4.0,13,51.5,High,Medium,22,22,0,No
+SHP0879,2025-04-21,2025-04-21,2025-04-22,Hyderabad,Mumbai,119,Truck,FedEx,Rainy,Low,89.16,7.0,11,21.9,Medium,Medium,44,44,0,No
+SHP0880,2025-01-17,2025-01-19,2025-01-21,Bengaluru,Kochi,1355,Truck,DHL,Storm,Medium,107.1,17.0,6,2.3,Medium,Low,37,49,12,Yes
+SHP0881,2025-04-21,2025-04-21,2025-04-24,Chennai,Kochi,2216,Truck,FedEx,Clear,High,98.16,14.0,1,21.5,Low,High,63,75,12,Yes
+SHP0882,2025-01-21,2025-01-21,2025-01-23,Hyderabad,Chennai,1996,Van,Blue Dart,Clear,Medium,90.84,4.0,13,19.3,High,Low,54,54,0,No
+SHP0883,2025-01-04,2025-01-05,2025-01-07,Mumbai,Coimbatore,265,Bike,Delhivery,Clear,Medium,105.8,20.0,5,7.0,Medium,High,63,63,0,No
+SHP0884,2025-05-01,2025-05-03,2025-05-04,Bengaluru,Hyderabad,940,Truck,Blue Dart,Clear,Medium,103.72,11.0,2,65.1,Low,Low,33,33,0,No
+SHP0885,2025-04-02,2025-04-02,2025-04-04,Hyderabad,Coimbatore,1449,Truck,Blue Dart,Clear,Medium,97.7,13.0,5,73.3,Low,High,56,56,0,No
+SHP0886,2025-05-22,2025-05-23,2025-05-25,Pune,Bengaluru,2426,Truck,FedEx,Clear,Low,105.77,17.0,10,62.0,Low,Medium,64,64,0,No
+SHP0887,2025-02-28,2025-03-01,2025-03-03,Pune,Pune,1992,Truck,Ecom Express,Clear,Medium,93.55,7.0,5,77.9,Medium,High,64,64,0,No
+SHP0888,2025-01-30,2025-01-30,2025-02-01,Delhi,Kochi,2324,Truck,Ecom Express,Clear,Low,93.04,10.0,9,30.7,High,Low,60,60,0,No
+SHP0889,2025-06-11,2025-06-11,2025-06-13,Hyderabad,Hyderabad,499,Bike,Delhivery,Clear,Low,108.76,18.0,6,52.6,Low,Low,68,68,0,No
+SHP0890,2025-05-18,2025-05-20,2025-05-20,Hyderabad,Delhi,1783,Truck,Ecom Express,Clear,Low,93.64,20.0,12,80.9,Medium,Low,15,15,0,No
+SHP0891,2025-02-10,2025-02-11,2025-02-13,Kochi,Kochi,2449,Bike,Delhivery,Clear,Low,103.65,16.0,1,78.2,High,Medium,55,55,0,No
+SHP0892,2025-04-21,2025-04-21,2025-04-21,Coimbatore,Delhi,2109,Van,FedEx,Clear,High,104.87,18.0,10,112.1,High,Low,19,19,0,No
+SHP0893,2025-05-20,2025-05-22,2025-05-24,Coimbatore,Mumbai,909,Truck,Delhivery,Rainy,High,109.74,3.0,13,33.1,Medium,High,64,66,2,Yes
+SHP0894,2025-05-21,2025-05-21,2025-05-22,Bengaluru,Pune,122,Truck,FedEx,Rainy,Low,109.7,11.0,3,30.0,High,High,26,26,0,No
+SHP0895,2025-05-06,2025-05-06,2025-05-08,Coimbatore,Pune,448,Bike,Delhivery,Rainy,Medium,100.54,11.0,2,28.3,High,High,64,64,0,No
+SHP0896,2025-01-26,2025-01-28,2025-01-30,Hyderabad,Delhi,1678,Truck,Blue Dart,Clear,Low,92.08,17.0,10,23.4,Low,Low,58,58,0,No
+SHP0897,2025-06-18,2025-06-18,2025-06-18,Chennai,Chennai,267,Bike,DHL,Clear,Medium,100.82,4.0,11,108.9,Low,Medium,16,16,0,No
+SHP0898,2025-02-08,2025-02-08,2025-02-09,Bengaluru,Chennai,243,Bike,Delhivery,Rainy,Low,91.16,6.0,11,7.1,Low,High,24,24,0,No
+SHP0899,2025-05-19,2025-05-20,2025-05-22,Kochi,Kochi,1897,Van,DHL,Clear,Low,94.54,18.0,14,65.5,High,High,60,60,0,No
+SHP0900,2025-03-03,2025-03-03,2025-03-03,Coimbatore,Hyderabad,1618,Truck,DHL,Clear,Medium,103.03,3.0,1,17.2,High,Low,22,22,0,No
+SHP0901,2025-03-14,2025-03-16,2025-03-18,Hyderabad,Kochi,1215,Bike,Ecom Express,Clear,Low,92.34,7.0,10,71.1,Medium,High,61,61,0,No
+SHP0902,2025-03-03,2025-03-03,2025-03-05,Coimbatore,Mumbai,2440,Truck,DHL,Clear,Low,100.87,13.0,7,104.7,High,High,48,48,0,No
+SHP0903,2025-04-30,2025-05-01,2025-05-02,Kochi,Coimbatore,298,Truck,Blue Dart,Clear,High,94.61,7.0,5,113.8,Medium,High,24,24,0,No
+SHP0904,2025-03-23,2025-03-25,2025-03-27,Chennai,Coimbatore,482,Bike,Blue Dart,Foggy,Medium,100.86,14.0,7,95.8,Low,Medium,53,53,0,No
+SHP0905,2025-02-16,2025-02-16,2025-02-17,Kochi,Pune,1957,Van,Ecom Express,Clear,High,97.52,19.0,8,75.0,High,Medium,15,27,12,Yes
+SHP0906,2025-05-03,2025-05-04,2025-05-06,Pune,Pune,1135,Bike,FedEx,Foggy,Low,98.7,6.0,14,93.0,Low,Medium,54,54,0,No
+SHP0907,2025-03-02,2025-03-02,2025-03-04,Kochi,Mumbai,1957,Van,DHL,Foggy,High,91.02,9.0,15,69.2,Medium,High,43,43,0,No
+SHP0908,2025-04-04,2025-04-06,2025-04-06,Chennai,Coimbatore,259,Van,FedEx,Rainy,Medium,93.91,14.0,9,23.3,Low,High,18,18,0,No
+SHP0909,2025-05-12,2025-05-13,2025-05-15,Coimbatore,Delhi,515,Bike,FedEx,Rainy,Low,90.92,2.0,6,35.9,Low,Low,56,56,0,No
+SHP0910,2025-03-11,2025-03-12,2025-03-15,Pune,Kochi,833,Van,Blue Dart,Rainy,Low,107.75,18.0,14,5.3,High,High,72,72,0,No
+SHP0911,2025-03-06,2025-03-07,2025-03-10,Mumbai,Kochi,2404,Truck,Delhivery,Rainy,Medium,97.99,1.0,9,100.5,Low,Medium,68,78,10,Yes
+SHP0912,2025-04-04,2025-04-04,2025-04-06,Chennai,Coimbatore,1693,Van,Blue Dart,Clear,Medium,106.55,2.0,3,24.2,Low,High,65,65,0,No
+SHP0913,2025-04-01,2025-04-02,2025-04-02,Mumbai,Bengaluru,630,Van,Ecom Express,Clear,Low,106.65,11.0,1,93.4,Low,Low,14,14,0,No
+SHP0914,2025-03-24,2025-03-24,2025-03-26,Mumbai,Pune,1041,Truck,DHL,Clear,High,103.11,16.0,6,113.5,Low,Medium,66,66,0,No
+SHP0915,2025-06-29,2025-06-29,2025-07-01,Kochi,Kochi,1100,Bike,Ecom Express,Clear,Low,88.28,3.0,12,16.9,High,Medium,69,69,0,No
+SHP0916,2025-06-30,2025-06-30,2025-07-02,Kochi,Chennai,2447,Bike,Blue Dart,Rainy,Medium,88.3,8.0,1,70.0,High,Medium,63,63,0,No
+SHP0917,2025-03-16,2025-03-18,2025-03-18,Bengaluru,Mumbai,1584,Truck,FedEx,Clear,Low,104.09,11.0,6,68.6,Low,Medium,22,22,0,No
+SHP0918,2025-01-15,2025-01-15,2025-01-17,Coimbatore,Coimbatore,1802,Bike,FedEx,Rainy,Low,95.23,14.0,4,64.3,High,Medium,64,64,0,No
+SHP0919,2025-01-13,2025-01-15,2025-01-17,Pune,Delhi,713,Truck,Ecom Express,Clear,Medium,89.47,17.0,10,26.5,High,Low,70,70,0,No
+SHP0920,2025-03-01,2025-03-03,2025-03-04,Mumbai,Kochi,954,Truck,Delhivery,Rainy,Medium,104.87,6.0,11,105.0,High,Low,26,26,0,No
+SHP0921,2025-06-10,2025-06-10,2025-06-11,Bengaluru,Coimbatore,1090,Truck,FedEx,Clear,Low,93.17,14.0,3,6.6,Medium,Low,24,24,0,No
+SHP0922,2025-02-13,2025-02-14,2025-02-15,Chennai,Chennai,255,Bike,Ecom Express,Rainy,High,96.06,8.0,8,106.9,Low,Low,36,36,0,No
+SHP0923,2025-02-17,2025-02-19,2025-02-20,Hyderabad,Chennai,2413,Van,Ecom Express,Clear,High,103.67,1.0,1,41.7,Medium,High,30,30,0,No
+SHP0924,2025-06-26,2025-06-26,2025-06-27,Chennai,Delhi,2233,Van,Ecom Express,Clear,High,101.1,6.0,12,4.2,Medium,Medium,42,42,0,No
+SHP0925,2025-03-02,2025-03-04,2025-03-06,Kochi,Hyderabad,287,Truck,DHL,Clear,Low,99.22,17.0,6,65.9,High,Low,63,63,0,No
+SHP0926,2025-02-21,2025-02-21,2025-02-24,Hyderabad,Delhi,531,Van,Delhivery,Clear,Medium,95.09,16.0,12,97.4,High,High,72,72,0,No
+SHP0927,2025-03-13,2025-03-15,2025-03-17,Hyderabad,Pune,1462,Van,Ecom Express,Clear,Low,104.34,20.0,3,85.3,High,High,62,62,0,No
+SHP0928,2025-05-02,2025-05-02,2025-05-04,Pune,Bengaluru,567,Van,DHL,Clear,Low,107.98,18.0,8,27.8,High,Low,65,65,0,No
+SHP0929,2025-05-16,2025-05-17,2025-05-17,Coimbatore,Chennai,2335,Van,Delhivery,Clear,Low,96.3,10.0,5,80.1,High,Medium,17,17,0,No
+SHP0930,2025-06-03,2025-06-03,2025-06-04,Chennai,Bengaluru,1182,Bike,DHL,Clear,Low,92.21,17.0,11,35.5,Low,High,24,24,0,No
+SHP0931,2025-03-17,2025-03-18,2025-03-19,Bengaluru,Coimbatore,2037,Van,Blue Dart,Rainy,Low,95.89,11.0,14,111.7,Low,Medium,36,36,0,No
+SHP0932,2025-05-04,2025-05-05,2025-05-06,Pune,Bengaluru,2011,Van,Blue Dart,Rainy,Low,100.78,8.0,4,117.7,Medium,High,46,46,0,No
+SHP0933,2025-03-09,2025-03-11,2025-03-13,Delhi,Hyderabad,1326,Truck,Blue Dart,Clear,Medium,109.83,2.0,3,71.1,Low,High,57,57,0,No
+SHP0934,2025-02-17,2025-02-17,2025-02-18,Hyderabad,Pune,2438,Van,Blue Dart,Rainy,Medium,101.84,14.0,11,81.8,High,Medium,33,33,0,No
+SHP0935,2025-03-03,2025-03-04,2025-03-06,Coimbatore,Hyderabad,2494,Van,Blue Dart,Foggy,Medium,108.19,20.0,11,114.0,High,High,62,62,0,No
+SHP0936,2025-04-03,2025-04-03,2025-04-04,Mumbai,Kochi,799,Truck,DHL,Clear,Low,99.22,3.0,10,69.4,High,High,47,47,0,No
+SHP0937,2025-05-07,2025-05-07,2025-05-09,Delhi,Mumbai,1514,Bike,FedEx,Clear,Low,109.17,1.0,7,44.7,Low,Low,40,48,8,Yes
+SHP0938,2025-03-20,2025-03-21,2025-03-23,Bengaluru,Delhi,72,Bike,Ecom Express,Clear,Low,97.45,3.0,12,32.6,Medium,Low,42,50,8,Yes
+SHP0939,2025-06-20,2025-06-21,2025-06-22,Coimbatore,Kochi,887,Bike,Blue Dart,Clear,Medium,108.31,19.0,6,72.7,Medium,High,36,36,0,No
+SHP0940,2025-05-17,2025-05-17,2025-05-18,Mumbai,Mumbai,185,Van,Delhivery,Storm,Medium,103.79,6.0,13,95.2,Low,Low,26,26,0,No
+SHP0941,2025-01-10,2025-01-10,2025-01-11,Coimbatore,Hyderabad,2484,Bike,Blue Dart,Clear,Medium,97.54,11.0,7,21.2,Low,High,33,33,0,No
+SHP0942,2025-02-26,2025-02-28,2025-03-01,Delhi,Hyderabad,94,Bike,DHL,Clear,Medium,89.44,12.0,8,34.6,Medium,High,38,38,0,No
+SHP0943,2025-06-11,2025-06-11,2025-06-13,Pune,Kochi,585,Truck,Blue Dart,Rainy,Low,96.21,11.0,14,64.7,Low,Low,63,63,0,No
+SHP0944,2025-05-30,2025-05-30,2025-05-31,Chennai,Chennai,276,Truck,Blue Dart,Clear,Low,94.09,6.0,15,80.1,Low,Low,32,32,0,No
+SHP0945,2025-06-22,2025-06-24,2025-06-26,Mumbai,Kochi,358,Bike,Ecom Express,Clear,Low,92.34,11.0,6,82.2,Low,High,63,63,0,No
+SHP0946,2025-04-28,2025-04-30,2025-05-02,Pune,Delhi,398,Van,Ecom Express,Clear,Medium,105.13,11.0,9,22.6,High,High,54,54,0,No
+SHP0947,2025-04-06,2025-04-07,2025-04-10,Delhi,Hyderabad,1655,Truck,DHL,Foggy,High,95.02,19.0,15,84.3,Low,Medium,72,75,3,Yes
+SHP0948,2025-04-29,2025-04-30,2025-05-02,Delhi,Hyderabad,1562,Van,Blue Dart,Rainy,Low,104.3,15.0,5,28.6,High,Low,58,58,0,No
+SHP0949,2025-05-01,2025-05-02,2025-05-04,Kochi,Bengaluru,648,Bike,DHL,Clear,Medium,106.5,15.0,15,7.9,Low,Low,51,51,0,No
+SHP0950,2025-05-07,2025-05-08,2025-05-10,Kochi,Coimbatore,1708,Van,FedEx,Clear,Low,99.33,9.0,10,22.8,Low,Low,71,71,0,No
+SHP0951,2025-01-12,2025-01-12,2025-01-14,Pune,Mumbai,261,Van,Ecom Express,Rainy,Medium,101.31,7.0,11,7.3,Low,Medium,63,63,0,No
+SHP0952,2025-05-22,2025-05-24,2025-05-26,Delhi,Mumbai,990,Bike,FedEx,Clear,Low,101.05,3.0,4,89.3,Medium,Low,68,68,0,No
+SHP0953,2025-01-06,2025-01-08,2025-01-09,Delhi,Delhi,1229,Van,DHL,Clear,Medium,96.91,11.0,5,47.3,Medium,Medium,30,30,0,No
+SHP0954,2025-05-22,2025-05-24,2025-05-25,Chennai,Chennai,1808,Bike,Blue Dart,Clear,High,94.3,4.0,7,10.0,Medium,Low,31,31,0,No
+SHP0955,2025-02-18,2025-02-20,2025-02-22,Coimbatore,Mumbai,2280,Truck,FedEx,Clear,Low,102.81,20.0,7,50.6,High,Medium,51,51,0,No
+SHP0956,2025-02-23,2025-02-25,2025-02-26,Bengaluru,Delhi,1323,Van,FedEx,Clear,High,96.9,11.0,6,69.1,Medium,Medium,39,39,0,No
+SHP0957,2025-02-21,2025-02-21,2025-02-23,Delhi,Hyderabad,180,Van,Ecom Express,Foggy,Medium,106.21,14.0,2,90.7,High,Low,63,63,0,No
+SHP0958,2025-06-01,2025-06-03,2025-06-04,Pune,Kochi,2016,Bike,Ecom Express,Clear,Low,109.14,1.0,3,110.1,High,Low,32,35,3,Yes
+SHP0959,2025-01-06,2025-01-06,2025-01-07,Hyderabad,Mumbai,376,Bike,DHL,Rainy,Low,91.07,13.0,6,83.7,Low,Medium,26,26,0,No
+SHP0960,2025-04-09,2025-04-11,2025-04-13,Pune,Pune,1291,Van,DHL,Rainy,Low,99.56,19.0,9,91.8,Low,High,53,53,0,No
+SHP0961,2025-02-01,2025-02-01,2025-02-02,Coimbatore,Delhi,624,Truck,Delhivery,Clear,Low,101.66,11.0,15,89.7,Medium,Low,26,26,0,No
+SHP0962,2025-03-25,2025-03-27,2025-03-29,Bengaluru,Mumbai,565,Truck,Blue Dart,Clear,Medium,94.45,5.0,15,53.7,Medium,Medium,71,71,0,No
+SHP0963,2025-06-21,2025-06-23,2025-06-25,Pune,Kochi,627,Van,Blue Dart,Clear,Medium,97.07,6.0,12,87.2,Low,Low,65,65,0,No
+SHP0964,2025-05-17,2025-05-19,2025-05-19,Bengaluru,Bengaluru,1880,Van,FedEx,Rainy,Medium,91.2,5.0,10,103.2,Medium,Low,19,19,0,No
+SHP0965,2025-04-24,2025-04-24,2025-04-25,Mumbai,Kochi,596,Bike,Blue Dart,Clear,Medium,105.87,16.0,8,5.4,Low,Medium,37,37,0,No
+SHP0966,2025-02-18,2025-02-18,2025-02-20,Bengaluru,Hyderabad,2484,Bike,Delhivery,Rainy,Medium,94.79,19.0,10,15.4,Low,High,44,50,6,Yes
+SHP0967,2025-05-12,2025-05-14,2025-05-14,Chennai,Chennai,501,Van,FedEx,Clear,High,88.92,19.0,13,102.7,Medium,Low,18,18,0,No
+SHP0968,2025-03-08,2025-03-09,2025-03-10,Pune,Chennai,1900,Truck,Delhivery,Storm,Low,94.1,4.0,11,115.7,Medium,Medium,31,38,7,Yes
+SHP0969,2025-05-30,2025-05-31,2025-06-02,Chennai,Mumbai,196,Van,Blue Dart,Clear,Low,89.62,8.0,1,104.5,High,Medium,70,70,0,No
+SHP0970,2025-02-28,2025-02-28,2025-03-01,Mumbai,Pune,1621,Van,FedEx,Clear,Medium,96.7,1.0,11,8.4,Low,Low,40,40,0,No
+SHP0971,2025-04-02,2025-04-02,2025-04-03,Kochi,Bengaluru,1606,Van,Ecom Express,Clear,Low,109.84,10.0,5,105.3,Low,Medium,36,36,0,No
+SHP0972,2025-06-19,2025-06-21,2025-06-21,Chennai,Hyderabad,298,Bike,FedEx,Clear,High,89.94,9.0,6,55.6,High,High,17,17,0,No
+SHP0973,2025-06-19,2025-06-21,2025-06-22,Delhi,Hyderabad,1397,Van,Blue Dart,Rainy,Low,92.6,13.0,5,97.2,High,High,45,45,0,No
+SHP0974,2025-03-04,2025-03-04,2025-03-06,Chennai,Bengaluru,1770,Van,Delhivery,Clear,High,95.87,11.0,4,4.2,High,High,66,66,0,No
+SHP0975,2025-06-22,2025-06-24,2025-06-26,Mumbai,Mumbai,2393,Van,Ecom Express,Clear,Medium,99.22,18.0,7,26.0,Low,Low,56,56,0,No
+SHP0976,2025-02-12,2025-02-14,2025-02-16,Chennai,Chennai,1384,Van,DHL,Clear,Medium,94.49,8.0,1,87.8,High,High,67,67,0,No
+SHP0977,2025-06-01,2025-06-01,2025-06-01,Coimbatore,Kochi,1114,Bike,Delhivery,Clear,Medium,99.79,8.0,1,83.6,Medium,High,12,12,0,No
+SHP0978,2025-03-09,2025-03-09,2025-03-10,Coimbatore,Pune,2100,Van,Delhivery,Storm,Low,105.08,14.0,4,108.0,Low,Medium,38,43,5,Yes
+SHP0979,2025-06-12,2025-06-12,2025-06-14,Bengaluru,Kochi,1903,Truck,DHL,Clear,High,89.87,20.0,8,44.7,High,Low,60,60,0,No
+SHP0980,2025-05-05,2025-05-07,2025-05-08,Mumbai,Pune,2248,Truck,Delhivery,Rainy,High,99.22,8.0,2,2.7,Medium,Medium,32,33,1,Yes
+SHP0981,2025-05-08,2025-05-09,2025-05-11,Mumbai,Coimbatore,288,Van,FedEx,Clear,Low,103.68,10.0,6,34.3,Low,Low,56,56,0,No
+SHP0982,2025-04-19,2025-04-21,2025-04-22,Chennai,Bengaluru,803,Van,Blue Dart,Clear,Medium,105.55,18.0,9,22.2,High,Medium,25,25,0,No
+SHP0983,2025-05-19,2025-05-19,2025-05-20,Hyderabad,Coimbatore,544,Bike,Blue Dart,Clear,High,108.99,10.0,14,23.2,Medium,Low,40,40,0,No
+SHP0984,2025-04-18,2025-04-19,2025-04-21,Pune,Bengaluru,1601,Van,FedEx,Storm,Medium,92.68,4.0,10,29.0,High,Low,44,44,0,No
+SHP0985,2025-05-06,2025-05-06,2025-05-07,Delhi,Bengaluru,1258,Truck,FedEx,Clear,Low,98.56,16.0,10,37.7,Low,Low,42,42,0,No
+SHP0986,2025-02-02,2025-02-03,2025-02-03,Mumbai,Bengaluru,167,Bike,FedEx,Clear,High,99.22,14.0,9,24.0,Medium,Medium,22,22,0,No
+SHP0987,2025-01-02,2025-01-03,2025-01-04,Delhi,Delhi,143,Truck,Delhivery,Clear,Medium,90.84,7.0,12,107.0,Medium,Low,41,41,0,No
+SHP0988,2025-02-07,2025-02-08,2025-02-10,Delhi,Pune,1230,Van,Delhivery,Clear,Medium,103.57,17.0,9,56.2,Low,Medium,60,60,0,No
+SHP0989,2025-05-07,2025-05-09,2025-05-10,Bengaluru,Kochi,2219,Van,DHL,Foggy,Medium,98.94,3.0,3,118.6,Low,Low,43,47,4,Yes
+SHP0990,2025-04-25,2025-04-27,2025-04-28,Mumbai,Pune,277,Van,Blue Dart,Clear,Low,95.46,12.0,6,29.6,High,Medium,41,46,5,Yes
+SHP0991,2025-01-12,2025-01-13,2025-01-14,Mumbai,Chennai,420,Truck,FedEx,Clear,Low,96.24,3.0,9,71.5,High,Low,28,28,0,No
+SHP0992,2025-06-24,2025-06-24,2025-06-26,Kochi,Kochi,1977,Van,Delhivery,Foggy,Low,106.54,11.0,9,100.3,Low,High,49,49,0,No
+SHP0993,2025-03-26,2025-03-28,2025-03-29,Kochi,Kochi,1192,Van,FedEx,Rainy,Medium,102.25,3.0,6,107.7,High,Medium,41,41,0,No
+SHP0994,2025-03-18,2025-03-20,2025-03-20,Pune,Pune,430,Van,Ecom Express,Rainy,Medium,99.22,2.0,2,49.6,Medium,Medium,15,15,0,No
+SHP0995,2025-01-26,2025-01-26,2025-01-27,Bengaluru,Kochi,1877,Truck,FedEx,Clear,Low,100.6,11.0,13,119.5,Medium,Medium,28,28,0,No
+SHP0996,2025-01-07,2025-01-08,2025-01-08,Chennai,Hyderabad,1488,Bike,Blue Dart,Foggy,Medium,98.61,6.0,13,52.9,High,High,12,12,0,No
+SHP0997,2025-05-13,2025-05-15,2025-05-16,Chennai,Chennai,214,Bike,Blue Dart,Clear,Low,106.02,18.0,12,67.0,Medium,Medium,43,43,0,No
+SHP0998,2025-06-28,2025-06-29,2025-06-30,Delhi,Kochi,1971,Truck,Delhivery,Clear,Medium,107.77,2.0,5,95.3,High,High,29,29,0,No
+SHP0999,2025-01-05,2025-01-07,2025-01-09,Pune,Kochi,2138,Truck,FedEx,Clear,Low,99.22,18.0,11,11.4,Medium,Medium,62,62,0,No
+SHP1000,2025-02-11,2025-02-13,2025-02-15,Hyderabad,Coimbatore,2198,Truck,DHL,Rainy,Low,100.01,2.0,9,17.2,Medium,Medium,66,66,0,No

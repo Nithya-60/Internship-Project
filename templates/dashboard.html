@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - AI Supply Chain Digital Twin</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* ===== Global ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0b1120;
+            color: #e2e8f0;
+            display: flex;
+            min-height: 100vh;
+        }
+        /* ===== Sidebar ===== */
+        .sidebar {
+            width: 260px;
+            background: #111b2c;
+            border-right: 1px solid #1e2a3a;
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            padding: 1.5rem 1rem;
+            display: flex;
+            flex-direction: column;
+            flex-shrink: 0;
+        }
+        .sidebar-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 2rem;
+            padding-left: 0.5rem;
+        }
+        .sidebar-brand i {
+            color: #4facfe;
+            font-size: 1.75rem;
+        }
+        .sidebar-nav {
+            list-style: none;
+            padding: 0;
+            flex: 1;
+        }
+        .sidebar-nav li {
+            margin-bottom: 0.25rem;
+        }
+        .sidebar-nav a {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.7rem 1rem;
+            border-radius: 12px;
+            color: #94a3b8;
+            text-decoration: none;
+            transition: all 0.15s;
+        }
+        .sidebar-nav a:hover,
+        .sidebar-nav a.active {
+            background: #1e2a3a;
+            color: #fff;
+        }
+        .sidebar-nav a i {
+            width: 1.5rem;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+        .sidebar-nav a.active {
+            background: linear-gradient(135deg, #1e2a3a, #2a3a4a);
+            border-left: 3px solid #4facfe;
+        }
+        .sidebar-footer {
+            border-top: 1px solid #1e2a3a;
+            padding-top: 1rem;
+            margin-top: auto;
+        }
+        .sidebar-footer a {
+            color: #94a3b8;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.5rem 1rem;
+            border-radius: 12px;
+        }
+        .sidebar-footer a:hover {
+            background: #1e2a3a;
+            color: #fff;
+        }
+
+        /* ===== Main Content ===== */
+        .main-content {
+            flex: 1;
+            padding: 1.5rem 2rem 2rem 2rem;
+            overflow-y: auto;
+            min-height: 100vh;
+        }
+        /* Top bar */
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #1e2a3a;
+            margin-bottom: 1.5rem;
+        }
+        .topbar h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        .topbar-right {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+        .topbar-right .badge-notif {
+            background: #1e2a3a;
+            padding: 0.5rem 0.75rem;
+            border-radius: 30px;
+            color: #94a3b8;
+            font-size: 0.85rem;
+        }
+        .topbar-right .badge-notif i {
+            color: #4facfe;
+            margin-right: 0.4rem;
+        }
+        .avatar {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            color: #0b1120;
+        }
+
+        /* ===== KPI Cards ===== */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        .kpi-card {
+            background: #13202e;
+            padding: 1.25rem 1rem;
+            border-radius: 16px;
+            border: 1px solid #1e2a3a;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .kpi-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px -8px rgba(0,0,0,0.4);
+        }
+        .kpi-card .kpi-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #94a3b8;
+            font-weight: 500;
+        }
+        .kpi-card .kpi-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0.25rem 0 0.1rem 0;
+        }
+        .kpi-card .kpi-change {
+            font-size: 0.75rem;
+            color: #34d399;
+        }
+        .kpi-card .kpi-change.negative {
+            color: #f87171;
+        }
+        .kpi-icon {
+            float: right;
+            font-size: 2rem;
+            opacity: 0.3;
+        }
+
+        /* ===== Charts Row ===== */
+        .charts-row {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .chart-card {
+            background: #13202e;
+            border-radius: 16px;
+            border: 1px solid #1e2a3a;
+            padding: 1.25rem 1.25rem 0.5rem 1.25rem;
+        }
+        .chart-card h5 {
+            color: #cbd5e1;
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 0.75rem;
+        }
+        .chart-container {
+            position: relative;
+            height: 220px;
+        }
+
+        /* ===== Tables ===== */
+        .table-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        .table-card {
+            background: #13202e;
+            border-radius: 16px;
+            border: 1px solid #1e2a3a;
+            padding: 1.25rem;
+        }
+        .table-card h5 {
+            color: #cbd5e1;
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 0.75rem;
+        }
+        .table-card table {
+            color: #e2e8f0;
+            font-size: 0.85rem;
+            margin-bottom: 0;
+        }
+        .table-card table th {
+            color: #94a3b8;
+            font-weight: 500;
+            border-bottom: 1px solid #1e2a3a;
+        }
+        .table-card table td {
+            border-bottom: 1px solid #1a2636;
+            padding: 0.5rem 0.25rem;
+        }
+        .table-card table tr:last-child td {
+            border-bottom: none;
+        }
+        .badge-delay {
+            background: #f87171;
+            color: #0b1120;
+            font-weight: 600;
+            padding: 0.25rem 0.6rem;
+            border-radius: 30px;
+        }
+        .badge-ontime {
+            background: #34d399;
+            color: #0b1120;
+            font-weight: 600;
+            padding: 0.25rem 0.6rem;
+            border-radius: 30px;
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .sidebar {
+                width: 80px;
+                padding: 1rem 0.5rem;
+            }
+            .sidebar-brand span,
+            .sidebar-nav a span,
+            .sidebar-footer a span {
+                display: none;
+            }
+            .sidebar-nav a {
+                justify-content: center;
+                padding: 0.7rem;
+            }
+            .sidebar-brand i {
+                font-size: 1.5rem;
+            }
+            .sidebar-footer a {
+                justify-content: center;
+            }
+            .main-content {
+                padding: 1rem;
+            }
+            .charts-row,
+            .table-section {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 600px) {
+            .kpi-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== SIDEBAR ===== -->
+    <nav class="sidebar">
+        <div class="sidebar-brand">
+            <i class="fas fa-cubes"></i>
+            <span>SupplyChain AI</span>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a href="/dashboard" class="active"><i class="fas fa-chart-pie"></i><span>Dashboard</span></a></li>
+            <li><a href="/predict"><i class="fas fa-truck"></i><span>Predict Delay</span></a></li>
+            <li><a href="/forecast"><i class="fas fa-chart-line"></i><span>Demand Forecast</span></a></li>
+            <li><a href="/inventory"><i class="fas fa-boxes"></i><span>Inventory</span></a></li>
+            <li><a href="/suppliers"><i class="fas fa-handshake"></i><span>Suppliers</span></a></li>
+            <li><a href="/digital_twin"><i class="fas fa-microchip"></i><span>Digital Twin</span></a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <a href="#"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="main-content">
+        <!-- Top Bar -->
+        <div class="topbar">
+            <h1>Dashboard</h1>
+            <div class="topbar-right">
+                <span class="badge-notif"><i class="fas fa-bell"></i> 3 alerts</span>
+                <span class="badge-notif"><i class="fas fa-calendar-alt"></i> {{ now.strftime('%b %d, %Y') if now else 'Today' }}</span>
+                <div class="avatar">JD</div>
+            </div>
+        </div>
+
+        <!-- KPI Grid -->
+        <div class="kpi-grid" id="kpiGrid">
+            <!-- Values will be injected by JavaScript from the API, or rendered directly -->
+            <!-- We'll render initial values from the context; then update via JS -->
+            <div class="kpi-card">
+                <div class="kpi-icon"><i class="fas fa-dollar-sign"></i></div>
+                <div class="kpi-label">Total Revenue</div>
+                <div class="kpi-value" id="kpiRevenue">${{ "{:,.0f}".format(kpis.total_revenue) if kpis else '0' }}</div>
+                <div class="kpi-change"><i class="fas fa-arrow-up"></i> 12%</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-icon"><i class="fas fa-shopping-cart"></i></div>
+                <div class="kpi-label">Total Orders</div>
+                <div class="kpi-value" id="kpiOrders">{{ kpis.total_orders if kpis else 0 }}</div>
+                <div class="kpi-change"><i class="fas fa-arrow-up"></i> 8%</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-icon"><i class="fas fa-chart-line"></i></div>
+                <div class="kpi-label">Profit</div>
+                <div class="kpi-value" id="kpiProfit">${{ "{:,.0f}".format(kpis.total_profit) if kpis else '0' }}</div>
+                <div class="kpi-change"><i class="fas fa-arrow-up"></i> 5%</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-icon"><i class="fas fa-clock"></i></div>
+                <div class="kpi-label">Delayed Shipments</div>
+                <div class="kpi-value" id="kpiDelayed">{{ kpis.delayed_shipments if kpis else 0 }}</div>
+                <div class="kpi-change negative"><i class="fas fa-arrow-down"></i> 3% (better)</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-icon"><i class="fas fa-hourglass-half"></i></div>
+                <div class="kpi-label">Avg Delay (hrs)</div>
+                <div class="kpi-value" id="kpiAvgDelay">{{ "{:.1f}".format(kpis.average_delay_hours) if kpis else '0.0' }}</div>
+                <div class="kpi-change negative"><i class="fas fa-arrow-down"></i> 0.5hrs</div>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-icon"><i class="fas fa-bullseye"></i></div>
+                <div class="kpi-label">Forecast Accuracy</div>
+                <div class="kpi-value" id="kpiAccuracy">{{ "{:.0%}".format(kpis.forecast_accuracy) if kpis else '0%' }}</div>
+                <div class="kpi-change"><i class="fas fa-arrow-up"></i> 2%</div>
+            </div>
+        </div>
+
+        <!-- Charts Row -->
+        <div class="charts-row">
+            <div class="chart-card">
+                <h5><i class="fas fa-chart-bar me-2" style="color:#4facfe;"></i> Shipment Trends (Last 30 Days)</h5>
+                <div class="chart-container">
+                    <canvas id="trendChart"></canvas>
+                </div>
+            </div>
+            <div class="chart-card">
+                <h5><i class="fas fa-circle me-2" style="color:#34d399;"></i> Inventory Status</h5>
+                <div class="chart-container">
+                    <canvas id="inventoryChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tables Section -->
+        <div class="table-section">
+            <!-- Carrier Performance -->
+            <div class="table-card">
+                <h5><i class="fas fa-truck me-2" style="color:#4facfe;"></i> Carrier Performance</h5>
+                <div style="max-height:250px; overflow-y:auto;">
+                    <table class="table table-borderless">
+                        <thead>
+                            <tr><th>Carrier</th><th>Shipments</th><th>On-Time %</th><th>Avg Delay (hrs)</th></tr>
+                        </thead>
+                        <tbody id="carrierTableBody">
+                            {% if carriers %}
+                                {% for c in carriers %}
+                                <tr>
+                                    <td>{{ c.carrier }}</td>
+                                    <td>{{ c.total_shipments }}</td>
+                                    <td>{{ "{:.0%}".format(c.on_time_rate) if c.on_time_rate is not none else 'N/A' }}</td>
+                                    <td>{{ "{:.1f}".format(c.avg_delay_hours) if c.avg_delay_hours is not none else '0.0' }}</td>
+                                </tr>
+                                {% endfor %}
+                            {% else %}
+                                <tr><td colspan="4" class="text-center text-muted">No data</td></tr>
+                            {% endif %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Recent Shipments -->
+            <div class="table-card">
+                <h5><i class="fas fa-list me-2" style="color:#facc15;"></i> Recent Shipments</h5>
+                <div style="max-height:250px; overflow-y:auto;">
+                    <table class="table table-borderless">
+                        <thead>
+                            <tr><th>ID</th><th>Origin</th><th>Destination</th><th>Status</th></tr>
+                        </thead>
+                        <tbody>
+                            <!-- We'll populate via JS from API -->
+                            <tr><td colspan="4" class="text-center text-muted" id="recentShipmentsPlaceholder">Loading...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer note -->
+        <div class="mt-4 text-center text-muted" style="font-size:0.75rem; border-top:1px solid #1e2a3a; padding-top:1rem;">
+            &copy; 2026 SupplyChain Digital Twin v1.0.0 &nbsp;|&nbsp; Data refreshed automatically
+        </div>
+    </div>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // =====================
+        // Load data from API and render charts / tables
+        // =====================
+
+        // Helper to format currency
+        function formatCurrency(val) {
+            if (!val && val !== 0) return '$0';
+            return '$' + Number(val).toLocaleString('en-US', { maximumFractionDigits: 0 });
+        }
+
+        // Fetch and update KPIs
+        async function fetchKPIs() {
+            try {
+                const res = await fetch('/api/dashboard/kpis');
+                const data = await res.json();
+                if (data.success !== false) {
+                    const k = data;
+                    document.getElementById('kpiRevenue').innerText = formatCurrency(k.total_revenue);
+                    document.getElementById('kpiOrders').innerText = k.total_orders;
+                    document.getElementById('kpiProfit').innerText = formatCurrency(k.total_profit);
+                    document.getElementById('kpiDelayed').innerText = k.delayed_shipments;
+                    document.getElementById('kpiAvgDelay').innerText = (k.average_delay_hours || 0).toFixed(1);
+                    document.getElementById('kpiAccuracy').innerText = ((k.forecast_accuracy || 0) * 100).toFixed(0) + '%';
+                }
+            } catch (e) { console.warn('KPI fetch error', e); }
+        }
+
+        // Fetch recent shipments
+        async function fetchRecentShipments() {
+            try {
+                const res = await fetch('/api/shipments?limit=5');
+                const shipments = await res.json();
+                const tbody = document.querySelector('#recentShipmentsPlaceholder')?.closest('tbody');
+                if (!tbody) return;
+                if (shipments.length === 0) {
+                    tbody.innerHTML = '<tr><td colspan="4" class="text-center text-muted">No shipments</td></tr>';
+                    return;
+                }
+                let html = '';
+                shipments.forEach(s => {
+                    const status = s.delay_status === 'Yes' ? '<span class="badge-delay">Delayed</span>' : '<span class="badge-ontime">On Time</span>';
+                    html += `<tr>
+                        <td>${s.shipment_id}</td>
+                        <td>${s.origin_city}</td>
+                        <td>${s.destination_city}</td>
+                        <td>${status}</td>
+                    </tr>`;
+                });
+                tbody.innerHTML = html;
+            } catch (e) { console.warn('Shipments fetch error', e); }
+        }
+
+        // Chart.js: Trend chart
+        async function renderTrendChart() {
+            try {
+                const res = await fetch('/api/dashboard/trends?days=30');
+                const data = await res.json();
+                const labels = data.map(d => d.date);
+                const shipments = data.map(d => d.shipments);
+                const delayed = data.map(d => d.delayed);
+
+                const ctx = document.getElementById('trendChart').getContext('2d');
+                new Chart(ctx, {
+                    type: 'line',
+                    data: {
+                        labels: labels,
+                        datasets: [
+                            {
+                                label: 'Total Shipments',
+                                data: shipments,
+                                borderColor: '#4facfe',
+                                backgroundColor: 'rgba(79,172,254,0.1)',
+                                fill: true,
+                                tension: 0.3,
+                                pointRadius: 2,
+                            },
+                            {
+                                label: 'Delayed',
+                                data: delayed,
+                                borderColor: '#f87171',
+                                backgroundColor: 'rgba(248,113,113,0.1)',
+                                fill: true,
+                                tension: 0.3,
+                                pointRadius: 2,
+                            }
+                        ]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                labels: { color: '#94a3b8', boxWidth: 12, padding: 10 }
+                            }
+                        },
+                        scales: {
+                            x: { ticks: { color: '#94a3b8', maxTicksLimit: 15 }, grid: { color: '#1e2a3a' } },
+                            y: { ticks: { color: '#94a3b8' }, grid: { color: '#1e2a3a' } }
+                        }
+                    }
+                });
+            } catch (e) { console.warn('Trend chart error', e); }
+        }
+
+        // Chart.js: Inventory status (doughnut)
+        async function renderInventoryChart() {
+            try {
+                const res = await fetch('/api/dashboard/kpis');
+                const data = await res.json();
+                const status = data.inventory_status || { 'In Stock': 0, 'Low Stock': 0, 'Critical': 0 };
+                const ctx = document.getElementById('inventoryChart').getContext('2d');
+                new Chart(ctx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['In Stock', 'Low Stock', 'Critical'],
+                        datasets: [{
+                            data: [status['In Stock'] || 0, status['Low Stock'] || 0, status['Critical'] || 0],
+                            backgroundColor: ['#34d399', '#facc15', '#f87171'],
+                            borderColor: '#13202e',
+                            borderWidth: 2,
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                                labels: { color: '#94a3b8', boxWidth: 12, padding: 10 }
+                            }
+                        },
+                        cutout: '65%',
+                    }
+                });
+            } catch (e) { console.warn('Inventory chart error', e); }
+        }
+
+        // Initial load
+        document.addEventListener('DOMContentLoaded', function() {
+            fetchKPIs();
+            fetchRecentShipments();
+            renderTrendChart();
+            renderInventoryChart();
+
+            // Optional: refresh every 60 seconds
+            setInterval(() => {
+                fetchKPIs();
+                fetchRecentShipments();
+            }, 60000);
+        });
+    </script>
+</body>
+</html>
