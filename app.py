@@ -68,6 +68,15 @@ templates_dir = Path(__file__).parent / "templates"
 templates_dir.mkdir(exist_ok=True)
 templates = Jinja2Templates(directory=str(templates_dir))
 
+
+def render_template(request: Request, name: str, context: dict):
+    """Render a Jinja template using the current Starlette-compatible signature."""
+    return templates.TemplateResponse(
+        request=request,
+        name=name,
+        context=context,
+    )
+
 # ==============================
 # Database Initialization & Data Loading
 # ==============================
@@ -190,18 +199,18 @@ async def startup_event():
 
 @app.get("/", response_class=HTMLResponse)
 async def home(request: Request):
-    return templates.TemplateResponse("login.html", {"request": request, "now": datetime.now()})
+    return render_template(request, "login.html", {"request": request, "now": datetime.now()})
 
 @app.get("/login", response_class=HTMLResponse)
 async def login_page(request: Request):
-    return templates.TemplateResponse("login.html", {"request": request, "now": datetime.now()})
+    return render_template(request, "login.html", {"request": request, "now": datetime.now()})
 
 @app.get("/dashboard", response_class=HTMLResponse)
 async def dashboard_page(request: Request, db: Session = Depends(get_db)):
     kpis = get_kpis(db)
     trends = get_shipment_trends(db)
     carriers = get_carrier_performance(db)
-    return templates.TemplateResponse("dashboard.html", {
+    return render_template(request, "dashboard.html", {
         "request": request,
         "kpis": kpis,
         "trends": trends,
@@ -211,13 +220,13 @@ async def dashboard_page(request: Request, db: Session = Depends(get_db)):
 
 @app.get("/predict", response_class=HTMLResponse)
 async def predict_page(request: Request):
-    return templates.TemplateResponse("predict.html", {"request": request, "now": datetime.now()})
+    return render_template(request, "predict.html", {"request": request, "now": datetime.now()})
 
 @app.get("/forecast", response_class=HTMLResponse)
 async def forecast_page(request: Request, db: Session = Depends(get_db)):
     products = get_products(db)
     warehouses = get_warehouses(db)
-    return templates.TemplateResponse("forecast.html", {
+    return render_template(request, "forecast.html", {
         "request": request,
         "products": products,
         "warehouses": warehouses,
@@ -228,7 +237,7 @@ async def forecast_page(request: Request, db: Session = Depends(get_db)):
 async def inventory_page(request: Request, db: Session = Depends(get_db)):
     inventory = get_inventory(db)
     alerts = get_low_stock_alerts(db)
-    return templates.TemplateResponse("inventory.html", {
+    return render_template(request, "inventory.html", {
         "request": request,
         "inventory": inventory,
         "alerts": alerts,
@@ -239,7 +248,7 @@ async def inventory_page(request: Request, db: Session = Depends(get_db)):
 async def suppliers_page(request: Request, db: Session = Depends(get_db)):
     suppliers = get_suppliers(db)
     risk_scores = score_suppliers(db)
-    return templates.TemplateResponse("suppliers.html", {
+    return render_template(request, "suppliers.html", {
         "request": request,
         "suppliers": suppliers,
         "risk_scores": risk_scores,
@@ -248,11 +257,11 @@ async def suppliers_page(request: Request, db: Session = Depends(get_db)):
 
 @app.get("/digital_twin", response_class=HTMLResponse)
 async def digital_twin_page(request: Request):
-    return templates.TemplateResponse("digital_twin.html", {"request": request, "now": datetime.now()})
+    return render_template(request, "digital_twin.html", {"request": request, "now": datetime.now()})
 
 @app.get("/register", response_class=HTMLResponse)
 async def register_page(request: Request):
-    return templates.TemplateResponse("register.html", {"request": request, "now": datetime.now()})
+    return render_template(request, "register.html", {"request": request, "now": datetime.now()})
 
 # ==============================
 # API Endpoints (unchanged)
